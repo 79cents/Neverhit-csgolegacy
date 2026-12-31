@@ -44,6 +44,8 @@ Neverlose CS:GO legacy 核心（资源 **BINARY/101**）的静态逆向重建进
   - 本地分析时 commit：`d25ac418a222ed565ef8e57042651f94b86dab2c`
   - `Neverlose/recovered/PROVENANCE.json` 明确标注为 analyst-authored bounded semantic projections，**不是原版产品源码**。
 - **neverwin-src**、**Deadlock-GameSDK**：仅作为 newer CS2/其他平台语义参考，与资源 101 身份不同。
+- **rifk7s/neverlose_csgo**（Lua 脚本/API 文档/Nade helper 镜像，commit `2710f7c6d42282a29cf18bb998fd880c9ede3b3e`）：<https://gitlab.com/rifk7s/neverlose_csgo>，仅作 Lua API/事件/字段语义辅助，不是核心源码。
+- **ntduckien1/neverlose-support**（NightSense Lua 项目，commit `f30ee0c9a5c730b46e5a39bf778c289349f28eb4`）：<https://gitlab.com/ntduckien1/neverlose-support>，仅包含 `nightsense.lua`，不是核心源码或 PDB。
 
 ## 未包含的大文件
 

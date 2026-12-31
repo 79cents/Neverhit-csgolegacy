@@ -118,6 +118,7 @@ History matrix 2 个：
   - FemboyLose：`neverlose/bins/nl.bin` 与资源 101 逐字节相同（55,578,624 字节，SHA-256 一致）。
   - Neverlose-Blue-cheat-reconstructed：包含 `source_core_reference` 明确指向同一 SHA/base 的地址级重建，但文档明确不是原版产品源码。
 - 当前所有 `.c` 都是 Ghidra 反编译/重建结果，不应标注为原版源码。
+- 另已审计 GitLab `rifk7s/neverlose_csgo`（commit `2710f7c6d42282a29cf18bb998fd880c9ede3b3e`）与 `ntduckien1/neverlose-support`（commit `f30ee0c9a5c730b46e5a39bf778c289349f28eb4`）：均为 Lua 脚本/API 文档/配置，无核心源码、PDB、DLL、目标 SHA 或 `0x41xxxxxx` 核心地址；仅可作为 Lua 事件与 Game/Schema FFI 字段的辅助参考。详见 `docs/SOURCE_AUDIT_GITLAB_RIFK7S_NTDUCKIEN1_2026-12-31.md`。
 
 ## 继续工作建议
 
