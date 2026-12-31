@@ -6,13 +6,29 @@
 ## Canonical strict 表
 
 - 文件：`docs/CORE_CONTROL_GRAPH_2026-12-31.md`
-- 唯一函数数：**239**
+- 唯一函数数：**250**
 - 验证：
-  - `table rows 239 unique addrs 239`
+  - `table rows 250 unique addrs 250`
   - `problems 0`
-  - `rows 239 unique 239`
-  - `sec2 rows 241 unique 241`
-- 这 239 个函数在 Ghidra 日志中均无 `pcode error` / `decompile failed` / `overlaps instruction` / `Bad instruction` / `Could not follow`。
+  - `rows 250 unique 250`
+  - `sec2 rows 252 unique 252`
+- 这 250 个函数在 Ghidra 日志中均无 `pcode error` / `decompile failed` / `overlaps instruction` / `Bad instruction` / `Could not follow`。
+
+## Round 22 新并入（11 个）
+
+- `0x412A25C0` pointer-vector destruction
+- `0x41394770` callback-result cleanup
+- `0x41927920` member-registration visitor
+- `0x41A241F0` selector-1 writer descriptor
+- `0x41A39380` wider writer registrar（six metatable variants）
+- `0x41B7FCA0` filter constructor
+- `0x41B89800` property lookup outer entry
+- `0x41DA7C6A` TLS epoch wait/acquire
+- `0x41DA7CE4` TLS epoch publish
+- `0x41DA7E70` candidate stack probe
+- `0x41E02A10` math exception frame（仅保留 stackbase/global overlap 警告）
+
+对应报告：`docs/CORE_AUX_WRITER_RUNTIME_HELPERS_ROUND22_2026-12-31.md`。
 
 ## Round 20 新并入（18 个）
 
@@ -105,7 +121,7 @@ History matrix 2 个：
 
 ## 继续工作建议
 
-1. 继续补齐 Blue 文档中尚未覆盖的函数，例如 `0x41A39380`、`0x41927920`、`0x41394770` 等 writer/注册器/清理回调。
+1. 继续补齐 Blue 文档中尚未覆盖的函数以及其他 core candidate 函数，进一步扩展 `core_functions.csv` 中的重建覆盖。
 2. 处理 6 个 partial 中剩余的跳转表与重叠指令。
 3. 核对 point construction/ray trace 与 point calculator 之间的字段/调用契约。
 4. 继续检索原版源码/PDB，但只把验证过的材料当作原码。

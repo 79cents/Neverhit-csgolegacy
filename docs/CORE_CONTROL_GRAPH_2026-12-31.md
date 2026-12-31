@@ -2,7 +2,7 @@
 
 日期：2026-12-31  
 身份：资源 101，55,578,624 字节，`682ce73b371349f87da6fd9365f8550e240dcdb97951e80445e70286275ad96e`，基址 `0x412A0000`。  
-说明：本图只记录已经通过原始字节 / 反编译伪代码 / 直接调用点交叉确认的关系；二百三十九个唯一已拆函数的伪代码严格清理掉了 pcode error，但字段命名与部分分支语义仍需继续确认。另 `0x42050725`、`0x41B71C70`、`0x4200C9A0`、`0x41559570`、`0x41B70900`、`0x41B71C00` 作为部分完成记录，不计入严格表。
+说明：本图只记录已经通过原始字节 / 反编译伪代码 / 直接调用点交叉确认的关系；二百五十个唯一已拆函数的伪代码严格清理掉了 pcode error，但字段命名与部分分支语义仍需继续确认。另 `0x42050725`、`0x41B71C70`、`0x4200C9A0`、`0x41559570`、`0x41B70900`、`0x41B71C00` 作为部分完成记录，不计入严格表。
 
 ## 1. 顶层调用图
 
@@ -359,6 +359,17 @@ client.dll ClientMode slot 24 (外部调用)
 | `0x415730C0` Translated matrix（107 rows） | `core_5730c0_415730c0_deobf0.c`，48 行；函数 487 字节，无 pcode error；无 patch；Euler→3×4 rotation + 平移列 |
 | `0x41573520` Angles to matrix（98 rows） | `core_573520_41573520_deobf0.c`，45 行；函数 449 字节，无 pcode error；无 patch；Euler→3×4 rotation（平移 0） |
 | `0x41574990` Matrix to angles（82 rows） | `core_574990_41574990_deobf0.c`，41 行；函数 374 字节，无 pcode error；无 patch；atan2/sqrt 提取 pitch/yaw/roll |
+| `0x412A25C0` Pointer-vector destruction（27 rows） | `core_2a25c0_412a25c0_deobf0.c`，34 行；函数 77 字节，无 pcode error；无 patch；处理 0xFFF 边界、header+0x23 与释放后清零 |
+| `0x41394770` Callback-result cleanup | `core_394770_41394770_deobf0.c`，42 行；函数 114 字节，无 pcode error；无 patch；调用 `0x41DB9040`×3、`0x41DB9050`、`0x41DB9110` |
+| `0x41927920` Member-registration visitor | `core_927920_41927920_deobf0.c`，55 行；函数 310 字节，无 pcode error；无 patch；0x10000/0x8000000 metatable 与 `__gc` 回调分支 |
+| `0x41A241F0` Selector-1 writer descriptor | `core_a241f0_41a241f0_deobf0.c`，37 行；函数 209 字节，无 pcode error；无 patch；lazy-once 后返回 `0x425114D4` |
+| `0x41A39380` Wider writer registrar（6 variants） | `core_a39380_41a39380_deobf0.c`，255 行；函数 1,513 字节，无 pcode error；无 patch；76 次调用、29 个唯一目标 |
+| `0x41B7FCA0` Filter constructor（11 rows） | `core_b7fca0_41b7fca0_deobf0.c`，15 行；函数 34 字节，无 pcode error；无 patch；vtable `0x4206D2C4` + 3 个参数 |
+| `0x41B89800` Property lookup outer（31 rows） | `core_b89800_41b89800_deobf0.c`，24 行；函数 65 字节，无 pcode error；无 patch；遍历 stride 0x2C 并调用递归 child `0x41B89240` |
+| `0x41DA7C6A` TLS epoch wait/acquire | `core_da7c6a_41da7c6a_deobf0.c`，27 行；函数 79 字节，无 pcode error；无 patch；`0x4251853C` 锁、TLS `+8` epoch、`0x41DA7D35` 等待 |
+| `0x41DA7CE4` TLS epoch publish | `core_da7ce4_41da7ce4_deobf0.c`，19 行；函数 81 字节，无 pcode error；无 patch；递增 `_DAT_422626EC` 并发布到 `*param_1`/TLS |
+| `0x41DA7E70` Candidate stack probe（19 rows） | `core_da7e70_41da7e70_deobf0.c`，20 行；函数 43 字节，无 pcode error；无 patch；向下按 0x400 页探栈并触碰目标页 |
+| `0x41E02A10` Math exception frame（21 instr / 69 bytes） | `core_e02a10_41e02a10_deobf0.c`，27 行；函数 69 字节，无 pcode error；无 patch；仅保留 spacebase/global overlap 警告；7 PUSH/checked RET0 |
 
 另：`0x41B71C70` 的 33 字节主体已在 `CORE_FEEDBACK_COMPACT_370D00_FE770_B71C70_2026-12-31.md` 中按原始汇编记录；它尾跳 `0x41B6CF80`，直接以本地址 seed 时 Ghidra 会混入其他函数，因此不计入严格清洁表。
 
@@ -564,6 +575,17 @@ client.dll ClientMode slot 24 (外部调用)
 - `0x415730C0`：translated matrix；angles*`0x4206D040` → sin/cos ×3 → 3×4 rotation matrix，并把 `param_3` 写入 `+0xC/+0x1C/+0x2C`。
 - `0x41573520`：angles to matrix；与 `0x415730C0` 相同 rotation，但平移列为 0。
 - `0x41574990`：matrix to angles；sqrt/atan2 分支提取 pitch/yaw/roll。
+- `0x412A25C0`：pointer-vector destruction；`size>0xFFF` 时读 header、校验对齐差、加 0x23，再调用 `0x41DA7BE5` 释放并清三字段。
+- `0x41394770`：callback-result cleanup；根据 count/offset/len 用 `0x41DB9050` 清范围或 `0x41DB9110` 逐项清理，保留 wrap 处理。
+- `0x41927920`：member-registration visitor；flag 0x10000 路径用 `__gc` `0x41952740`，0x8000000 路径用 `0x41A573E0`，更新 `+0xC8` 标志位。
+- `0x41A241F0`：selector-1 writer descriptor；lazy-once `_DAT_42513880` 初始化，串联 `0x4131BFF0`/`0x419F5040`/`0x412D42F0`/`0x4130EC50`/`0x412CE5F0`，返回 `0x425114D4`。
+- `0x41A39380`：wider writer registrar；`switch(param_2-1)` 在 `0x41A241F0`、`0x41944660`、`0x41A6C9A0`、`0x41936F10`、`0x4194ED70`、`0x41945730` 之间选择，case 0/2/4 跳过 generic `__gc`，`param_2==5` 走专用 finalizer 路径。
+- `0x41B7FCA0`：filter constructor；写 vtable `0x4206D2C4` 并保存 `param_1..3` 到 `+4/+8/+C`。
+- `0x41B89800`：property lookup outer；以 stride 0x2C 遍历 pair，调用 `0x41B89240` 递归查找，未命中返回 0。
+- `0x41DA7C6A`：TLS epoch wait/acquire；`0x4251853C` 锁下处理 slot 0/-1/其他值，-1 调 `0x41DA7D35` 等待，其他值写 TLS+8 epoch。
+- `0x41DA7CE4`：TLS epoch publish；锁下递增 `_DAT_422626EC`，写 `*param_1` 与 TLS+8，释放锁和 `0x421B8FBC`。
+- `0x41DA7E70`：candidate stack probe；按页基向下以 0x400 步进探栈并向目标地址写入当前栈 DWORD。
+- `0x41E02A10`：math exception frame；按 `param_2` 重定位栈偏移，保存 EBX/ESI/EDI/cookie/return address 和 FS0，无 CALL/FP。
 - `0x414B8160`：按 `in_ECX+0x18*0x44` 查 `_DAT_424B1C98`，遍历条目并把 `+8` 与 `in_ECX+0x1C` 比较，命中后调用 `0x414BB630`。
 - `0x414C4A50`：logger 浮点字段写入，调用 `0x4135F5F0`/`0x41DB9040` 处理时间戳，`0x41DB97B0` 写 double，`0x41DB9E10` 记录时间。
 - `0x413DA5D0`：对 vector 做 `0xC` 字节记录插入，容量按 `max(2C, N+1)` 计算，分配后调用 `0x4200C9A0` 复制并更新 begin/end/capacity；被 `0x414C0590` 第 70 行调用。
@@ -660,9 +682,9 @@ client.dll ClientMode slot 24 (外部调用)
 4. `0x41595380` 其余调用目标分类。
 5. 继续检索并核验可能存在的原始源码/PDB，但不把重建代码冒充原码。
 
-## 5. 二百三十九个唯一函数的 CFG 清理验证
+## 5. 二百五十个唯一函数的 CFG 清理验证
 
-已对二百三十九个唯一函数的 Ghidra 日志逐项检索 `pcode error`、`decompile failed`、`overlaps instruction`、`Bad instruction`、`Could not follow`，结果均为 0 行。旧表存在 `0x413FE770` 重复行，此前已去掉重复项，计数按唯一函数统计。  
+已对二百五十个唯一函数的 Ghidra 日志逐项检索 `pcode error`、`decompile failed`、`overlaps instruction`、`Bad instruction`、`Could not follow`，结果均为 0 行。旧表存在 `0x413FE770` 重复行，此前已去掉重复项，计数按唯一函数统计。  
 这些分析副本都只从官方资源 101 派生，没有写回目标 DLL。
 
 | 函数 | 分析副本 | SHA-256 | 伪代码 |
@@ -872,6 +894,17 @@ client.dll ClientMode slot 24 (外部调用)
 | `0x415730C0` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_5730c0_415730c0_deobf0.c`（48 行） |
 | `0x41573520` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_573520_41573520_deobf0.c`（45 行） |
 | `0x41574990` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_574990_41574990_deobf0.c`（41 行） |
+| `0x412A25C0` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_2a25c0_412a25c0_deobf0.c`（34 行） |
+| `0x41394770` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_394770_41394770_deobf0.c`（42 行） |
+| `0x41927920` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_927920_41927920_deobf0.c`（55 行） |
+| `0x41A241F0` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_a241f0_41a241f0_deobf0.c`（37 行） |
+| `0x41A39380` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_a39380_41a39380_deobf0.c`（255 行） |
+| `0x41B7FCA0` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_b7fca0_41b7fca0_deobf0.c`（15 行） |
+| `0x41B89800` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_b89800_41b89800_deobf0.c`（24 行） |
+| `0x41DA7C6A` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_da7c6a_41da7c6a_deobf0.c`（27 行） |
+| `0x41DA7CE4` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_da7ce4_41da7ce4_deobf0.c`（19 行） |
+| `0x41DA7E70` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_da7e70_41da7e70_deobf0.c`（20 行） |
+| `0x41E02A10` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_e02a10_41e02a10_deobf0.c`（27 行） |
 | `0x414E20F0` | `target_core_e20f0_deobf2.bin` | `CD1A678E7DEFAD3D816E07E6B16F46B323B05FE33D37A4D9F6FF80727AF8CAB6` | `core_e20f0_414e20f0_deobf2.c`（161 行） |
 | `0x41343200` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_43200_41343200_deobf0.c`（323 行） |
 | `0x4146B2E0` | `target_core_6b2e0_deobf4.bin` | `F33B1D3FDC892326CF106B0ED2F4493D70261DF13073A5E2C9221E7D70CA862` | `core_6b2e0_4146b2e0_deobf4.c`（1257 行） |
