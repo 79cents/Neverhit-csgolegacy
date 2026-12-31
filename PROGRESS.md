@@ -6,13 +6,24 @@
 ## Canonical strict 表
 
 - 文件：`docs/CORE_CONTROL_GRAPH_2026-12-31.md`
-- 唯一函数数：**250**
+- 唯一函数数：**277**
 - 验证：
-  - `table rows 250 unique addrs 250`
+  - `table rows 277 unique addrs 277`
   - `problems 0`
-  - `rows 250 unique 250`
-  - `sec2 rows 252 unique 252`
-- 这 250 个函数在 Ghidra 日志中均无 `pcode error` / `decompile failed` / `overlaps instruction` / `Bad instruction` / `Could not follow`。
+  - `rows 277 unique 277`
+  - `sec2 rows 279 unique 279`
+- 这 277 个函数在 Ghidra 日志中均无 `pcode error` / `decompile failed` / `overlaps instruction` / `Bad instruction` / `Could not follow`。
+
+## Round 23 新并入（27 个）
+
+按 250 个 strict 函数的未覆盖 callee 调用频率新增：
+
+- runtime/allocator/exception：`0x412A24C0`、`0x412A3500`、`0x4200A118`、`0x42028CEF`、`0x41DA7B7C`、`0x41DA7BE5`、`0x41DA7BF3`、`0x41DA7E9B`、`0x41DA8AFC`、`0x41DA8D0D`、`0x41DAA472`、`0x41DAA4A4`、`0x41DAC0C0`、`0x41DB9040`、`0x41DB91F0`、`0x41DB9E10`、`0x41DBD620`、`0x42033BB0`
+- aim/feedback/math：`0x4137B6B0`、`0x4148E8E0`、`0x414BF4F0`、`0x41B45ED0`、`0x41B739D0`、`0x41BC0660`、`0x42030390`、`0x42032780`、`0x420338D0`
+
+对应报告：`docs/CORE_RUNTIME_CALLEES_AND_AIM_SUPPORT_ROUND23_2026-12-31.md`。
+
+保留 partial：`0x41615F60`（对象解析 helper，多次 patch 后仍在 `0x41616010` 附近 overlap）。
 
 ## Round 22 新并入（11 个）
 
