@@ -1,0 +1,105 @@
+SEED 41370710 function=FUN_41370710 size=625
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+float10 FUN_41370710(int param_1,int param_2,float param_3)
+
+{
+  float *pfVar1;
+  int iVar2;
+  int *unaff_FS_OFFSET;
+  float10 fVar3;
+  float fStack_34;
+  float fStack_30;
+  float fStack_28;
+  int *piStack_24;
+  undefined1 *puStack_20;
+  int aiStack_1c [3];
+  
+  puStack_20 = (undefined1 *)&fStack_34;
+  aiStack_1c[2] = 0xffffffff;
+  aiStack_1c[1] = 0x4136f1c0;
+  aiStack_1c[0] = *unaff_FS_OFFSET;
+  *unaff_FS_OFFSET = (int)aiStack_1c;
+  pfVar1 = &fStack_34;
+  if ((param_2 != 1) && (pfVar1 = &fStack_34, _DAT_42500a10 != (int *)0x0)) {
+    iVar2 = (**(code **)(*_DAT_42500a10 + 0x34))();
+    fStack_34 = 0.0;
+    pfVar1 = (float *)puStack_20;
+    if (iVar2 != 0) goto LAB_41370a98;
+  }
+  puStack_20 = (undefined1 *)pfVar1;
+  if ((*(int *)(*(int *)(unaff_FS_OFFSET[0xb] + _DAT_42518540 * 4) + 8) < _DAT_424fdd98) &&
+     (func_0x41da7c6a(&DAT_424fdd98), _DAT_424fdd98 == -1)) {
+    if ((*(int *)(*(int *)(unaff_FS_OFFSET[0xb] + _DAT_42518540 * 4) + 8) < _DAT_424b1c50) &&
+       (func_0x41da7c6a(&DAT_424b1c50), _DAT_424b1c50 == -1)) {
+      _DAT_424f4b04 = 0;
+      _DAT_424f4b08 = 0;
+      _DAT_424f4b0c = 0;
+      func_0x41da7e9b(0x412e8b30);
+      func_0x41da7ce4(&DAT_424b1c50);
+    }
+    aiStack_1c[2] = 0;
+    _DAT_424fddbc = func_0x41b89800(0x66a47c54,0x44294a51,0);
+    func_0x41da7ce4(&DAT_424fdd98);
+  }
+  iVar2 = *(int *)(_DAT_424fddbc + param_1);
+  if (iVar2 == 3) {
+    piStack_24 = (int *)0x2e1980d8;
+  }
+  else {
+    piStack_24 = (int *)0x2e1981a8;
+  }
+  aiStack_1c[2] = 0xffffffff;
+  fVar3 = (float10)(**(code **)(*piStack_24 + 0x30))();
+  fStack_34 = (float)fVar3;
+  switch(param_2) {
+  case 1:
+    if (iVar2 == 3) {
+      piStack_24 = (int *)0x2e198140;
+    }
+    else {
+      piStack_24 = (int *)0x2e198210;
+    }
+    fVar3 = (float10)(**(code **)(*piStack_24 + 0x30))();
+    fStack_28 = (float)fVar3;
+    if ((*(int *)(*(int *)(unaff_FS_OFFSET[0xb] + _DAT_42518540 * 4) + 8) < iRam42500884) &&
+       (fStack_30 = fStack_28, func_0x41da7c6a(0x42500884), iRam42500884 == -1)) {
+      if ((*(int *)(*(int *)(unaff_FS_OFFSET[0xb] + _DAT_42518540 * 4) + 8) < _DAT_424b1c50) &&
+         (func_0x41da7c6a(&DAT_424b1c50), _DAT_424b1c50 == -1)) {
+        _DAT_424f4b04 = 0;
+        _DAT_424f4b08 = 0;
+        _DAT_424f4b0c = 0;
+        func_0x41da7e9b(0x412e8b30);
+        func_0x41da7ce4(&DAT_424b1c50);
+      }
+      aiStack_1c[2] = 1;
+      iRam42500850 = func_0x41b89800(0x72822e7f,0x358ec3ad,0);
+      func_0x41da7ce4(0x42500884);
+    }
+    if (*(char *)(iRam42500850 + param_1) != '\0') {
+      fStack_28 = fStack_28 * fRam4205a518;
+    }
+    fStack_34 = fStack_28 * param_3;
+    break;
+  case 2:
+  case 4:
+  case 5:
+  case 8:
+    break;
+  case 3:
+    fStack_34 = fStack_34 * fRam4206db5c;
+    break;
+  case 6:
+  case 7:
+    fStack_34 = fStack_34 * fRam4206db58;
+    break;
+  default:
+    fStack_34 = _DAT_4205a554;
+  }
+LAB_41370a98:
+  *unaff_FS_OFFSET = aiStack_1c[0];
+  return (float10)fStack_34;
+}
+
+

@@ -1,0 +1,15 @@
+﻿def ror32(x,n): n&=31; return ((x>>n)|(x<<(32-n)))&0xffffffff
+def rol32(x,n): n&=31; return ((x<<n)|(x>>(32-n)))&0xffffffff
+x=0x73aab1c6
+x=ror32(x,0x15); print("ror15",hex(x))
+x=(x+0x6d19be79)&0xffffffff; print("add",hex(x))
+x=(x+0x28103c3b)&0xffffffff; print("add",hex(x))
+x=rol32(x,0x18); print("rol18",hex(x))
+x=(x-0x5c956de3)&0xffffffff; print("sub",hex(x))
+x=rol32(x,0x17); print("rol17",hex(x))
+x=(x-0x25faaa85)&0xffffffff; print("sub",hex(x),"dec",x)
+y=0xb344fb1b
+y^=0x59bdfa52; print("y xor",hex(y))
+y=(y+0x6410a8df)&0xffffffff; print("y add",hex(y))
+y^=0x05ad2391; print("y xor2",hex(y))
+y=(y+0x08814a2f)&0xffffffff; print("y add2",hex(y),hex(y), y)

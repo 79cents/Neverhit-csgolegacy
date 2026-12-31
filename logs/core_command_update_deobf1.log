@@ -1,0 +1,105 @@
+2026-12-31 13:56:28 INFO  (LoggingInitialization) Using log config file: jar:file:/D:/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-31 13:56:28 INFO  (LoggingInitialization) Using log file: D:\nl\neverlose_dll_analysis\core_command_update_deobf1.log  
+2026-12-31 13:56:29 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-31 13:56:29 INFO  (Preferences) Loading user preferences: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences  
+2026-12-31 13:56:29 INFO  (ClassSearcher) Searching for classes...  
+2026-12-31 13:56:29 INFO  (ClassSearcher) Class search complete (794 ms)  
+2026-12-31 13:56:29 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-31 13:56:29 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-31 13:56:29 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-12-31 13:56:30 INFO  (DefaultTrustManagerFactory) Loaded 50 trusted CA certificates from the OS trust store.  
+2026-12-31 13:56:30 INFO  (DefaultTrustManagerFactory) Loaded 118 trusted CA certificates from the Java default trust store.  
+2026-12-31 13:56:31 DEBUG (SleighLanguage) Took 259ms (113ms inside lock) to initialize language D:\ghidra_12.2_PUBLIC\Ghidra\Processors\x86\data\languages\x86.slaspec -> D:\ghidra_12.2_PUBLIC\Ghidra\Processors\x86\data\languages\x86.sla  
+2026-12-31 13:56:32 INFO  (AnalyzeHeadless) Headless startup complete (3844 ms)  
+2026-12-31 13:56:32 INFO  (ClassSearcher) Class searcher loaded 96 extension points (47 false positives)  
+2026-12-31 13:56:32 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\Swift\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    D:\nl\neverlose_dll_analysis\core_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts  
+2026-12-31 13:56:32 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-12-31 13:56:32 INFO  (HeadlessAnalyzer) Creating project: D:\nl\neverlose_dll_analysis\core_deobf_ghidra\deobf1  
+2026-12-31 13:56:32 INFO  (DefaultProject) Creating project: D:\nl\neverlose_dll_analysis\core_deobf_ghidra\deobf1  
+2026-12-31 13:56:32 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-12-31 13:56:32 INFO  (HeadlessAnalyzer)      project: D:\nl\neverlose_dll_analysis\core_deobf_ghidra\deobf1  
+2026-12-31 13:56:32 INFO  (HeadlessAnalyzer) IMPORTING: file:///D:/nl/neverlose_dll_analysis/target_core_deobf1.bin  
+2026-12-31 13:56:32 INFO  (ProgramLoader) Successfully applied "-loader-baseAddr" to "Base Address" (old: "null", new: "0x412A0000")  
+2026-12-31 13:56:32 INFO  (ProgramLoader) Using Loader: Raw Binary  
+2026-12-31 13:56:32 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:32:default:windows  
+2026-12-31 13:56:32 INFO  (ProgramLoader) Using Library Search Path: [., C:\Windows\SysWOW64, D:\GhidraTools\jdk-25.0.5+8\bin, C:\Windows\Sun\Java\bin, C:\Windows\system32, C:\Windows, C:\Windows\System32\Wbem, C:\Windows\System32\WindowsPowerShell\v1.0\, C:\Windows\System32\OpenSSH\, C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR, C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common, C:\Program Files\dotnet\, C:\Program Files\WSL\, C:\Program Files\Git\cmd, C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\, c:\Users\Administrator\.vscode\extensions\ms-dotnettools.csdevkit-11.12.10-win32-x64\out\dotnetup, C:\Users\Administrator\.cargo\bin, C:\Users\Administrator\AppData\Local\Microsoft\WindowsApps, D:\逆向\bin, C:\Users\Administrator\.dotnet\tools, D:\code\Microsoft VS Code\bin, D:\code\Microsoft VS Code\bin\copilot-shim, C:\Users\Administrator\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-9.1-full_build\bin]  
+2026-12-31 13:56:33 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-12-31 13:56:33 INFO  (HeadlessAnalyzer) REPORT: Execute script: DumpOneCoreSeed.java 'D:\nl\neverlose_dll_analysis\core_command_update_deobf1.c' '0x41595380'   
+2026-12-31 13:56:34 ERROR (HeadlessAnalyzer) DumpOneCoreSeed.java:1: error: illegal character: '\ufeff'
+﻿import ghidra.app.script.GhidraScript;
+^
+DumpOneCoreSeed.java:1: error: class, interface, annotation type, enum, record, method or field expected
+﻿import ghidra.app.script.GhidraScript;
+        ^
+DumpOneCoreSeed.java:2: error: class, interface, annotation type, enum, record, method or field expected
+import ghidra.app.decompiler.*;
+^
+DumpOneCoreSeed.java:3: error: class, interface, annotation type, enum, record, method or field expected
+import ghidra.program.model.listing.*;
+^
+DumpOneCoreSeed.java:4: error: class, interface, annotation type, enum, record, method or field expected
+import ghidra.program.model.address.*;
+^
+DumpOneCoreSeed.java:5: error: class, interface, annotation type, enum, record, method or field expected
+import ghidra.app.cmd.disassemble.DisassembleCommand;
+^
+DumpOneCoreSeed.java:6: error: class, interface, annotation type, enum, record, method or field expected
+import ghidra.app.decompiler.DecompileOptions;
+^
+DumpOneCoreSeed.java:7: error: class, interface, annotation type, enum, record, method or field expected
+import java.io.*;
+^
+DumpOneCoreSeed.java:8: error: class, interface, annotation type, enum, record, method or field expected
+import java.nio.charset.StandardCharsets;
+^
+skipping D:\nl\neverlose_dll_analysis\core_scripts\DumpOneCoreSeed.java
+  
+2026-12-31 13:56:34 ERROR (HeadlessAnalyzer) REPORT SCRIPT ERROR: DumpOneCoreSeed.java : The class could not be found. It must be the public class of the .java file: DumpOneCoreSeed not found by e0ac2c37 [1] ghidra.app.script.GhidraScriptLoadException: The class could not be found. It must be the public class of the .java file: DumpOneCoreSeed not found by e0ac2c37 [1]
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:114)
+	at ghidra.app.util.headless.HeadlessAnalyzer.runScriptsList(HeadlessAnalyzer.java:929)
+	at ghidra.app.util.headless.HeadlessAnalyzer.analyzeProgram(HeadlessAnalyzer.java:1107)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFileWithImport(HeadlessAnalyzer.java:1606)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithLoader(HeadlessAnalyzer.java:1770)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1705)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1795)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:464)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:211)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:78)
+	at ghidra.Ghidra.main(Ghidra.java:41)
+Caused by: java.lang.ClassNotFoundException: DumpOneCoreSeed not found by e0ac2c37 [1]
+	at org.apache.felix.framework.BundleWiringImpl.findClassOrResourceByDelegation(BundleWiringImpl.java:1591)
+	at org.apache.felix.framework.BundleWiringImpl.access$300(BundleWiringImpl.java:79)
+	at org.apache.felix.framework.BundleWiringImpl$BundleClassLoader.loadClass(BundleWiringImpl.java:1976)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:490)
+	at org.apache.felix.framework.Felix.loadBundleClass(Felix.java:2116)
+	at org.apache.felix.framework.BundleImpl.loadClass(BundleImpl.java:986)
+	at ghidra.app.script.JavaScriptProvider.loadClass(JavaScriptProvider.java:166)
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
+	... 10 more
+ 
+2026-12-31 13:56:34 INFO  (LocalFileSystem) /target_core_deobf1.bin: file created (Administrator)  
+2026-12-31 13:56:34 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /target_core_deobf1.bin (deobf1:/target_core_deobf1.bin)  
+2026-12-31 13:56:34 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  

@@ -1,0 +1,17 @@
+﻿from pathlib import Path
+import hashlib
+base=0x412A0000; orig=Path(r"D:\nl\neverlose_dll_analysis\v153_resources\res_BINARY_101.bin").read_bytes(); b=bytearray(orig)
+addrs=[0x41496E22,0x41496E99,0x41497712,0x41497D97,0x41497E33,0x41497EC7,0x41497F6C,0x41498002,0x414980A1,
+0x41497767,0x41497826,0x414978CF,0x41497ACD,
+0x414982DD,0x41498C82,0x41498D2F,0x41498DE9,0x41498EB8,0x41498F78,0x41499035,0x414990C5,0x414991FF,0x41499296,0x41499340,0x414993ED,0x41499488,0x4149953E,0x414995ED,0x4149967E,0x41499711,0x414997B6,0x4149985C,0x41499904,0x414999BF,0x41499A60,0x41499AF6,
+0x41499BDD,0x41499CCC,0x41499DBD,0x41499EC5,0x41499FD2,0x4149A067,0x4149A166,0x4149A201,0x4149A354,0x4149A44F,0x4149A4EB,0x4149A5F5,0x4149BD94,0x4149BE3C]
+print("count",len(addrs))
+for a in addrs:
+    o=a-base; op=b[o]
+    if a==0x41497712:
+        assert op==0x72,(hex(a),hex(op))
+    else:
+        assert op==0x77,(hex(a),hex(op))
+    b[o]=0xEB
+out=Path(r"D:\nl\neverlose_dll_analysis\target_core_496db0_deobf3.bin"); out.write_bytes(b)
+print("wrote",out.name,hashlib.sha256(b).hexdigest())

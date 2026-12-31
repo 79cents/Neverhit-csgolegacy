@@ -1,0 +1,10 @@
+{
+  "pid": 22912,
+  "patch_addr": "0x4149581C",
+  "cave": "0x1A4E0000",
+  "counter": "0x1A4E0100",
+  "original_hex": "8b4c241c31e1",
+  "resume_addr": "0x41495822",
+  "installed_at": "2026-12-31 12:15:54",
+  "purpose": "add BL (0/1) at angular-gate tail to count accepted points"
+}

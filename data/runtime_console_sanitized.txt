@@ -1,0 +1,232 @@
+[+] MainThread started (hModule=0x5F4E0000)                                                                             
+[*] Starting embedded server...                                                                                         
+[alcatraz-server] Embedded WSS Server listening on 127.0.0.1:30030                                                      
+[+] Embedded server started                                                                                             
+[*] Calling map()...                                                                                                    
+[+] map() done (base=0x412A0000)                                                                                        
+[*] Waiting for serverbrowser.dll...                                                                                    
+Created D3D9Ex device successfully                                                                                      
+Using breakpad minidump system 730/13881.2100000.JC                                                                     
+Using breakpad crash handler                                                                                            
+Setting breakpad minidump AppID = 730                                                                                   
+Forcing breakpad minidump interfaces to load                                                                            
+Looking up breakpad interfaces from steamclient                                                                         
+Calling BreakpadMiniDumpSystemInit                                                                                      
+Looking up breakpad interfaces from steamclient                                                                         
+Calling BreakpadMiniDumpSystemInit                                                                                      
+SteamInternal_SetMinidumpSteamID:  Caching Steam ID:  76561199397952729 [API loaded yes]                                
+SteamInternal_SetMinidumpSteamID:  Setting Steam ID:  76561199397952729                                                 
+Initialized low level socket/threading support.                                                                         
+Set SteamNetworkingSockets P2P_STUN_ServerList to '103.28.54.187:3478' as per SteamNetworkingSocketsSerialized          
+Got ISteamNetworkingSockets user interfaces from standalone lib                                                         
+Pending ping measurement until network config is obtained.                                                              
+SDR RelayNetworkStatus:  avail=Attempting  config=Attempting  anyrelay=Waiting   (Attempt #1 to fetch config from https://api.steampowered.com/ISteamApps/GetSDRConfig/v1?appid=730)                                                            
+AuthStatus (steamid:76561199397952729):  Attempting  (Requesting cert)                                                  
+USRLOCAL path using Steam profile data folder:                                                                          
+D:\\steam\\userdata\\1437687001\\730\\local                                                                                  
+RESZ NOT SUPPORTED!                                                                                                     
+INTZ SUPPORTED!                                                                                                         
+RESZ NOT SUPPORTED!                                                                                                     
+INTZ SUPPORTED!                                                                                                         
+Timed out waiting for game mapping!                                                                                     
+Filesystem successfully switched to safe whitelist mode                                                                 
+CClientSteamContext logged on = 1                                                                                       
+Game.dll loaded for \"Counter-Strike: Global Offensive\"                                                                  
+CGameEventManager::AddListener: event 'server_pre_shutdown' unknown.                                                    
+CGameEventManager::AddListener: event 'game_newmap' unknown.                                                            
+CGameEventManager::AddListener: event 'finale_start' unknown.                                                           
+CGameEventManager::AddListener: event 'round_start' unknown.                                                            
+CGameEventManager::AddListener: event 'round_end' unknown.                                                              
+CGameEventManager::AddListener: event 'difficulty_changed' unknown.                                                     
+CGameEventManager::AddListener: event 'player_death' unknown.                                                           
+CGameEventManager::AddListener: event 'hltv_replay' unknown.                                                            
+CGameEventManager::AddListener: event 'player_connect' unknown.                                                         
+CGameEventManager::AddListener: event 'player_disconnect' unknown.                                                      
+GameTypes: missing mapgroupsSP entry for game type/mode (custom/custom).                                                
+GameTypes: missing mapgroupsSP entry for game type/mode (cooperative/cooperative).                                      
+GameTypes: missing mapgroupsSP entry for game type/mode (cooperative/coopmission).                                      
+Fontconfig warning: \"d:\\steam\\steamapps\\common\\counter-strike global offensive\\csgo\\panorama\\fonts\\conf.d/41-repl-os-win.conf\", line 148: Having multiple values in <test> isn't supported and may not work as expected                         
+Fontconfig warning: \"d:\\steam\\steamapps\\common\\counter-strike global offensive\\csgo\\panorama\\fonts\\conf.d/41-repl-os-win.conf\", line 160: Having multiple values in <test> isn't supported and may not work as expected                         
+****loading serverbrowser.dll                                                                                           
+[+] serverbrowser.dll loaded                                                                                            
+[*] Calling fix_dump()...                                                                                               
+  [fix_dump] fix_imports()...                                                                                           
+  [fix_dump] fix_imports() done                                                                                         
+  [fix_dump] spoof_peb()...                                                                                             
+  [fix_dump] spoof_peb() done                                                                                           
+  [fix_dump] spoof_kusd()...                                                                                            
+  [fix_dump] spoof_kusd() done                                                                                          
+  [fix_dump] spoof_cpuid()...                                                                                           
+  [fix_dump] spoof_cpuid() done                                                                                         
+  [fix_dump] fix_interfaces()...                                                                                        
+  [fix_dump] fix_interfaces() done                                                                                      
+  [fix_dump] fix_cvars()...                                                                                             
+  [fix_dump] fix_cvars() done                                                                                           
+  [fix_dump] fix_signatures()...                                                                                        
+    [fix_sig] scanning 247 signatures...                                                                                
+    [fix_sig] scanning 73 derefed signatures...                                                                         
+    [fix_sig] done                                                                                                      
+  [fix_dump] fix_signatures() done                                                                                      
+  [fix_dump] nop patching (2366 addrs)...                                                                               
+  [fix_dump] nop patching done                                                                                          
+  [fix_dump] fix_mem_dispatcher()...                                                                                    
+  [fix_dump] fix_mem_dispatcher() done                                                                                  
+  [fix_dump] flow fix patching (103 addrs)...                                                                           
+  [fix_dump] flow fix patching done                                                                                     
+  [fix_dump] fix_sha256()...                                                                                            
+  [fix_dump] fix_sha256() done                                                                                          
+  [fix_dump] hijack_requestor()...                                                                                      
+  [fix_dump] hijack_requestor() done                                                                                    
+  [fix_dump] last_resort_fixes()...                                                                                     
+Allocated at 734B0000                                                                                                   
+  [fix_dump] last_resort_fixes() done                                                                                   
+  [fix_dump] install_crypto_capture()...                                                                                
+[crypto_capture] Installing hooks...                                                                                    
+[crypto_capture] Hooked SetKey          @ 0x41E528A0                                                                    
+[crypto_capture] Hooked cipher_dispatch @ 0x41E51970                                                                    
+[crypto_capture] Hooked STFilter         @ 0x41E55D10                                                                   
+[crypto_capture] Log: %TEMP%\\crypto_capture.log                                                                         
+  [fix_dump] install_crypto_capture() done                                                                              
+[+] fix_dump() done                                                                                                     
+[*] Calling set_veh()...                                                                                                
+[+] set_veh() done                                                                                                      
+[*] Calling setup_hooks()...                                                                                            
+[+] setup_hooks() done                                                                                                  
+[*] Calling spoof()...                                                                                                  
+[+] spoof() done                                                                                                        
+[*] Calling entry()...                                                                                                  
+[+] entry() returned                                                                                                    
+----------------------------------                                                                                      
+Built on: Jul 14 2024 00:57:08                                                                                          
+Starting on 30.12.2026 22:43:35.                                                                                        
+Waiting for modules...                                                                                                  
+Modules found...                                                                                                        
+...                                                                                                                     
+user...                                                                                                                 
+...1                                                                                                                    
+[0x0000A7DC] 0x42BBD11D GetAdaptersInfo                                                                                 
+...2                                                                                                                    
+Spoofed Disk info!                                                                                                      
+Spoofed Disk info!                                                                                                      
+[0x0000A7DC] 0x4320FBD1 GetAdaptersInfo                                                                                 
+[0x0000A7DC] 0x42AED671 GetAdaptersInfo                                                                                 
+...21                                                                                                                   
+[0x0000A7DC] 0x41580042 Requestor::Instance                                                                             
+[GetSerial] called from 0x41580057                                                                                      
+[GetSerial] request: {\"params\":{\"hash\":\"N9xnoBk9JkbYQ66WTtgAALCOQroUAAEA1LLcVgAAAAA=\",\"hash2\":\"hKV0t4nFfArnSatdohvL8nJXRuIWjzJCUnQidy4ttcjiAa4N6nUi2Q==\"},\"type\":4}                                                                             
+[GetSerial] hash:  N9xnoBk9JkbYQ66WTtgAALCOQroUAAEA1LLcVgAAAAA=                                                         
+[GetSerial] hash2: hKV0t4nFfArnSatdohvL8nJXRuIWjzJCUnQidy4ttcjiAa4N6nUi2Q==                                             
+[GetSerial] returned serial (684 bytes)                                                                                 
+...3                                                                                                                    
+...4                                                                                                                    
+...5                                                                                                                    
+...6                                                                                                                    
+[0x0000A7DC] 0x42BBD11D GetAdaptersInfo                                                                                 
+...7                                                                                                                    
+...8                                                                                                                    
+...9                                                                                                                    
+s...                                                                                                                    
+Initializing...                                                                                                         
+0_0....                                                                                                                 
+1_0....                                                                                                                 
+WS 1                                                                                                                    
+1_0_1....                                                                                                               
+1_0_2....                                                                                                               
+[0x00007010] getaddrinfo(api.neverlose.cc, 443)                                                                         
+[server_emu] Accepted new TCP connection!                                                                               
+[server_emu] ClientThread spawned for socket 8676                                                                       
+[server_emu] Starting TLS handshake...                                                                                  
+[server_emu] TLS handshake SUCCESS                                                                                      
+[server_emu] HTTP Request:                                                                                              
+GET /ws-dev/ HTTP/1.1                                                                                                   
+Connection: Upgrade                                                                                                     
+Host: api.neverlose.cc                                                                                                  
+Sec-WebSocket-Key: XwTGYuJk7xoWdyCVPVgX6w==                                                                             
+Sec-WebSocket-Version: 13                                                                                               
+Upgrade: websocket                                                                                                      
+User-Agent: WebSocket++/0.8.2                                                                                           
+                                                                                                                        
+                                                                                                                        
+[server_emu] Sent 101 Switching Protocols                                                                               
+connected                                                                                                               
+[0x00009F9C] 0x4158B27B client::send_wrap(0x63FE227C, 0x2C)                                                             
+[crypto_capture] Log: C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\crypto_capture.log                                           
+--- STACK TRACE: SetKey ---                                                                                             
+  [ 0] 0x5F4E8627                                                                                                       
+[CRYPTO] SetKey from 0x41E529C0: keyLen=16 key=643831562A4B0F652559061470494A7D                                         
+--- STACK TRACE: SetKey ---                                                                                             
+  [ 0] 0x5F4E8627                                                                                                       
+[CRYPTO] SetKey from 0x41E69157: keyLen=16 key=643831562A4B0F652559061470494A7D                                         
+[CRYPTO] STFilter: padding=5                                                                                            
+[server_emu] Payloads sent successfully, keeping connection alive...                                                    
+--- STACK TRACE: SetKey ---                                                                                             
+  [ 0] 0x5F4E8627                                                                                                       
+[CRYPTO] SetKey from 0x41E529C0: keyLen=16 key=643831562A4B0F652559061470494A7D                                         
+--- STACK TRACE: SetKey ---                                                                                             
+  [ 0] 0x5F4E8627                                                                                                       
+[CRYPTO] SetKey from 0x41E69157: keyLen=16 key=643831562A4B0F652559061470494A7D                                         
+[CRYPTO] STFilter: padding=5                                                                                            
+welcome msg 1                                                                                                           
+welcome msg 2                                                                                                           
+welcome msg 3                                                                                                           
+welcome msg 4                                                                                                           
+[0x00009F9C] 0x4153C3EA client::send_wrap(0x6CBAB1E4, 0x14)                                                             
+--- STACK TRACE: SetKey ---                                                                                             
+  [ 0] 0x5F4E8627                                                                                                       
+[CRYPTO] SetKey from 0x41E529C0: keyLen=16 key=643831562A4B0F652559061470494A7D                                         
+--- STACK TRACE: SetKey ---                                                                                             
+  [ 0] 0x5F4E8627                                                                                                       
+[CRYPTO] SetKey from 0x41E69157: keyLen=16 key=643831562A4B0F652559061470494A7D                                         
+[CRYPTO] STFilter: padding=5                                                                                            
+--- STACK TRACE: SetKey ---                                                                                             
+  [ 0] 0x5F4E8627                                                                                                       
+[CRYPTO] SetKey from 0x41E529C0: keyLen=16 key=643831562A4B0F652559061470494A7D                                         
+--- STACK TRACE: SetKey ---                                                                                             
+  [ 0] 0x5F4E8627                                                                                                       
+[CRYPTO] SetKey from 0x41E69157: keyLen=16 key=643831562A4B0F652559061470494A7D                                         
+[CRYPTO] STFilter: padding=5                                                                                            
+[0x00009F9C] 0x42BBD11D GetAdaptersInfo                                                                                 
+1_1....                                                                                                                 
+1_2....                                                                                                                 
+1_3....                                                                                                                 
+2...                                                                                                                    
+2_1...                                                                                                                  
+2_1_1...                                                                                                                
+2_1_2...                                                                                                                
+3...                                                                                                                    
+4...                                                                                                                    
+5...                                                                                                                    
+6...                                                                                                                    
+7...                                                                                                                    
+7.5...                                                                                                                  
+7.51...                                                                                                                 
+8...                                                                                                                    
+[0x0000A7DC] 0x41589112 Requestor::Instance                                                                             
+[0x0000A7DC] 0x4158936B MakeRequest(api/getavatar?size=100&token=<REDACTED_LICENSE_TOKEN>, 0x0, 0x0) spoofed                                                                                                        
+9...                                                                                                                    
+c: 3                                                                                                                    
+t 14 | u 18                                                                                                             
+10...                                                                                                                   
+10_111...                                                                                                               
+10...1                                                                                                                  
+10...1/1                                                                                                                
+10...1/2                                                                                                                
+10...2                                                                                                                  
+10 000DD184                                                                                                             
+10...a2                                                                                                                 
+10...b2                                                                                                                 
+10...c2                                                                                                                 
+10...d2                                                                                                                 
+10.5...                                                                                                                 
+11...                                                                                                                   
+12...                                                                                                                   
+Finished.                                                                                                               
+--- STACK TRACE: SetKey ---                                                                                             
+  [ 0] 0x5F4E8627                                                                                                       
+[CRYPTO] SetKey from 0x41E529C0: keyLen=16 key=7939727537653359385845376D677641                                         
+--- STACK TRACE: SetKey ---                                                                                             
+  [ 0] 0x5F4E8627                                                                                                       
+[CRYPTO] SetKey from 0x41E69157: keyLen=16 key=7939727537653359385845376D677641                                         
+[CRYPTO] STFilter: padding=5                                                                                            
+[0x000088A0] 0x41E5671B Throwed(0x422369B0): StreamTransformationFilter: ciphertext length is not a multiple of block size                                                                                                                      
+                                                                                                                        

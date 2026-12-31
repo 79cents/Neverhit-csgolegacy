@@ -1,0 +1,11 @@
+{
+  "pid": 22912,
+  "patch_addr": "0x4149C740",
+  "cave": "0x012A0000",
+  "counter": "0x012A0100",
+  "original_entry_hex": "5589e553575683e4f081ec7002000089",
+  "resume_addr": "0x4149C745",
+  "protect_old": 64,
+  "installed_at": "2026-12-31 12:02:08",
+  "note": "counter increments on each call to 0x4149C740 (ordinary point calculator)"
+}

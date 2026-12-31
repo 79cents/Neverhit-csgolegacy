@@ -1,0 +1,92 @@
+2026-12-31 13:06:23 INFO  (LoggingInitialization) Using log config file: jar:file:/D:/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-31 13:06:23 INFO  (LoggingInitialization) Using log file: D:\nl\neverlose_dll_analysis\core_ghidra_seed_after_analysis.log  
+2026-12-31 13:06:23 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-31 13:06:23 INFO  (Preferences) Loading user preferences: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences  
+2026-12-31 13:06:23 INFO  (ClassSearcher) Searching for classes...  
+2026-12-31 13:06:24 INFO  (ClassSearcher) Class search complete (783 ms)  
+2026-12-31 13:06:24 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-31 13:06:24 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-31 13:06:24 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-12-31 13:06:24 INFO  (DefaultTrustManagerFactory) Loaded 50 trusted CA certificates from the OS trust store.  
+2026-12-31 13:06:24 INFO  (DefaultTrustManagerFactory) Loaded 118 trusted CA certificates from the Java default trust store.  
+2026-12-31 13:06:24 INFO  (AnalyzeHeadless) Headless startup complete (1780 ms)  
+2026-12-31 13:06:24 INFO  (ClassSearcher) Class searcher loaded 60 extension points (19 false positives)  
+2026-12-31 13:06:25 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\Swift\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    D:\nl\neverlose_dll_analysis\core_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    D:\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts  
+2026-12-31 13:06:25 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-12-31 13:06:25 INFO  (HeadlessAnalyzer) Opening existing project: D:\nl\neverlose_dll_analysis\core_ghidra\core  
+2026-12-31 13:06:25 INFO  (HeadlessProject) Opening project: D:\nl\neverlose_dll_analysis\core_ghidra\core  
+2026-12-31 13:06:26 DEBUG (SleighLanguage) Took 242ms (101ms inside lock) to initialize language D:\ghidra_12.2_PUBLIC\Ghidra\Processors\x86\data\languages\x86.slaspec -> D:\ghidra_12.2_PUBLIC\Ghidra\Processors\x86\data\languages\x86.sla  
+2026-12-31 13:06:27 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /res_BINARY_101.bin  
+2026-12-31 13:06:27 INFO  (HeadlessAnalyzer) REPORT: Execute script: DumpCoreSeeds.java 'D:\nl\neverlose_dll_analysis\core_frontier_decompiled_after_analysis.c' '180'   
+2026-12-31 13:06:27 INFO  (HeadlessAnalyzer) SCRIPT: D:\nl\neverlose_dll_analysis\core_scripts\DumpCoreSeeds.java  
+2026-12-31 13:06:27 INFO  (GhidraScript) DumpCoreSeeds.java> seed 0x41360E20 done, size=887  
+2026-12-31 13:06:27 WARN  (DecompileCallback) Decompiling 413611c0, pcode error at 41361413: Unable to resolve constructor at 41361413  
+2026-12-31 13:06:27 WARN  (DecompileCallback) Decompiling 413611c0, pcode error at 41361525: Unable to resolve constructor at 41361525  
+2026-12-31 13:06:27 WARN  (DecompileCallback) Decompiling 413611c0, pcode error at 4136165b: Unable to resolve constructor at 4136165b  
+2026-12-31 13:06:27 WARN  (DecompileCallback) Decompiling 413611c0, pcode error at 413616cc: Unable to resolve constructor at 413616cc  
+2026-12-31 13:06:27 INFO  (GhidraScript) DumpCoreSeeds.java> seed 0x413611C0 done, size=239  
+2026-12-31 13:06:27 WARN  (DecompileCallback) Decompiling 41362a50, pcode error at 413631e5: Unable to resolve constructor at 413631e5  
+2026-12-31 13:06:28 INFO  (GhidraScript) DumpCoreSeeds.java> seed 0x41362A50 done, size=4613  
+2026-12-31 13:06:28 INFO  (GhidraScript) DumpCoreSeeds.java> seed 0x41365CF0 done, size=504  
+2026-12-31 13:06:28 WARN  (DecompileCallback) Decompiling 41367250, pcode error at 41367ce8: Unable to resolve constructor at 41367ce8  
+2026-12-31 13:06:28 WARN  (DecompileCallback) Decompiling 41367250, pcode error at 4136854c: Unable to resolve constructor at 4136854c  
+2026-12-31 13:06:28 WARN  (DecompileCallback) Decompiling 41367250, pcode error at 0166ae68: Could not follow disassembly flow into non-existing memory at 0166ae68  
+2026-12-31 13:06:28 INFO  (GhidraScript) DumpCoreSeeds.java> seed 0x41367250 done, size=441  
+2026-12-31 13:06:28 WARN  (DecompileCallback) Decompiling 413fe970, pcode error at 413ff330: Unable to resolve constructor at 413ff330  
+2026-12-31 13:06:28 INFO  (GhidraScript) DumpCoreSeeds.java> seed 0x413FE970 done, size=4607  
+2026-12-31 13:06:28 WARN  (DecompileCallback) Decompiling 4147a2a0, pcode error at 4147a41d: Unable to resolve constructor at 4147a41d  
+2026-12-31 13:06:28 WARN  (DecompileCallback) Decompiling 4147a2a0, pcode error at 4147a6ba: Unable to resolve constructor at 4147a6ba  
+2026-12-31 13:06:28 INFO  (GhidraScript) DumpCoreSeeds.java> seed 0x4147A2A0 done, size=8356  
+2026-12-31 13:06:28 WARN  (DecompileCallback) Decompiling 41493c80, pcode error at 4149412e: Unable to resolve constructor at 4149412e  
+2026-12-31 13:06:28 WARN  (DecompileCallback) Decompiling 41493c80, pcode error at 414945e1: Unable to resolve constructor at 414945e1  
+2026-12-31 13:06:28 INFO  (GhidraScript) DumpCoreSeeds.java> seed 0x41493C80 done, size=2872  
+2026-12-31 13:06:28 WARN  (DecompileCallback) Decompiling 4149c740, pcode error at 23bfb876: Could not follow disassembly flow into non-existing memory at 23bfb876  
+2026-12-31 13:06:28 INFO  (GhidraScript) DumpCoreSeeds.java> seed 0x4149C740 done, size=4840  
+2026-12-31 13:06:28 INFO  (GhidraScript) DumpCoreSeeds.java> seed 0x4149E790 done, size=1186  
+2026-12-31 13:06:28 WARN  (DecompileCallback) Decompiling 414a5530, pcode error at b254ad1a: Could not follow disassembly flow into non-existing memory at b254ad1a  
+2026-12-31 13:06:28 WARN  (DecompileCallback) Decompiling 414a5530, pcode error at 414a64c5: Unable to resolve constructor at 414a64c5  
+2026-12-31 13:06:28 WARN  (DecompileCallback) Decompiling 414a5530, pcode error at 6f2567cb: Could not follow disassembly flow into non-existing memory at 6f2567cb  
+2026-12-31 13:06:28 INFO  (GhidraScript) DumpCoreSeeds.java> seed 0x414A5530 done, size=13918  
+2026-12-31 13:06:28 WARN  (DecompileCallback) Decompiling 414ae770, pcode error at 414ae7b7: Unable to resolve constructor at 414ae7b7  
+2026-12-31 13:06:28 WARN  (DecompileCallback) Decompiling 414ae770, pcode error at 414ae8e9: Failed to resolve varnode <Sreg>, index=7  
+2026-12-31 13:06:28 INFO  (GhidraScript) DumpCoreSeeds.java> seed 0x414AE770 done, size=124  
+2026-12-31 13:06:28 INFO  (GhidraScript) DumpCoreSeeds.java> seed 0x414B6A00 done, size=4860  
+2026-12-31 13:06:28 WARN  (DecompileCallback) Decompiling 414ba1e0, pcode error at 414ba547: Unable to resolve constructor at 414ba547  
+2026-12-31 13:06:28 WARN  (DecompileCallback) Decompiling 414ba1e0, pcode error at 414ba794: Unable to resolve constructor at 414ba794  
+2026-12-31 13:06:28 INFO  (GhidraScript) DumpCoreSeeds.java> seed 0x414BA1E0 done, size=1741  
+2026-12-31 13:06:28 INFO  (GhidraScript) DumpCoreSeeds.java> seed 0x414BAD30 done, size=1042  
+2026-12-31 13:06:28 INFO  (GhidraScript) DumpCoreSeeds.java> seed 0x414C02F0 done, size=475  
+2026-12-31 13:06:28 INFO  (GhidraScript) DumpCoreSeeds.java> seed 0x414C0590 done, size=808  
+2026-12-31 13:06:29 WARN  (DecompileCallback) Decompiling 414c0a50, pcode error at 0000d168: Could not follow disassembly flow into non-existing memory at 0000d168  
+2026-12-31 13:06:31 INFO  (GhidraScript) DumpCoreSeeds.java> seed 0x414C0A50 done, size=11498  
+2026-12-31 13:06:31 WARN  (DecompileCallback) Decompiling 4157105e, pcode error at 41571942: Unable to resolve constructor at 41571942  
+2026-12-31 13:06:31 WARN  (DecompileCallback) Decompiling 4157105e, pcode error at db342409: Could not follow disassembly flow into non-existing memory at db342409  
+2026-12-31 13:06:31 INFO  (GhidraScript) DumpCoreSeeds.java> seed 0x4157105E done, size=3914  
+2026-12-31 13:06:31 WARN  (DecompileCallback) Decompiling 41595380, pcode error at 95eb87e2: Could not follow disassembly flow into non-existing memory at 95eb87e2  
+2026-12-31 13:06:31 WARN  (DecompileCallback) Decompiling 41595380, pcode error at 41595a6c: Unable to resolve constructor at 41595a6c  
+2026-12-31 13:06:31 INFO  (GhidraScript) DumpCoreSeeds.java> seed 0x41595380 done, size=3695  
+2026-12-31 13:06:31 INFO  (GhidraScript) DumpCoreSeeds.java> seed 0x415AB8E0 done, size=23  
+2026-12-31 13:06:31 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /res_BINARY_101.bin  

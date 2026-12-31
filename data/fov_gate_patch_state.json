@@ -1,0 +1,8 @@
+{
+  "pid": 22912,
+  "patch_addr": "0x41495814",
+  "original_hex": "7704",
+  "patched_hex": "9090",
+  "purpose": "disable initial FOV limit in point angular gate 0x41495740",
+  "installed_at": "2026-12-31 12:16:04"
+}

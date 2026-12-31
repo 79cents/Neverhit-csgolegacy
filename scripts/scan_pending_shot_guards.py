@@ -1,0 +1,32 @@
+﻿import capstone,re
+p=r"D:\nl\neverlose_dll_analysis\v153_resources\res_BINARY_101.bin"
+b=open(p,"rb").read(); base=0x412A0000
+md=capstone.Cs(capstone.CS_ARCH_X86,capstone.CS_MODE_32); md.detail=True
+lo,hi=0x414BA1E0,0x414BA8E5; magic={0x3ffff,0xfffedefe,0xfff,0x2ffff}; rows=[]; jbs=[]; memje=[]
+for a in range(lo,hi):
+    o=a-base
+    if b[o] not in (0x38,0x39,0x3b,0x3d,0x81,0x83): continue
+    ins=next(md.disasm(b[o:o+15],a,1),None)
+    if not ins or ins.mnemonic!="cmp": continue
+    nxt=next(md.disasm(b[o+ins.size:o+ins.size+15],a+ins.size,1),None)
+    if not nxt: continue
+    if len(ins.operands)==2 and ins.operands[1].type==capstone.x86.X86_OP_IMM:
+        imm=ins.operands[1].imm&0xffffffff
+        if nxt.mnemonic=="ja" and imm in magic: rows.append((a,ins.op_str,nxt.address,imm))
+        if nxt.mnemonic=="jb" and imm in (0x41,0x40,0x1f,0xd0,0xfff): jbs.append((a,ins.op_str,nxt.address,imm))
+    if nxt.mnemonic in ("je","jz") and ins.operands[0].type==capstone.x86.X86_OP_MEM and ins.operands[1].type==capstone.x86.X86_OP_REG:
+        memje.append((a,ins.op_str,nxt.address,b[nxt.address+len(nxt.bytes)-base:nxt.address+len(nxt.bytes)-base+8].hex()))
+print("magic ja",len(rows))
+for r in rows: print("JA",hex(r[0]),r[1],"->",hex(r[2]),hex(r[3]))
+print("magic jb",len(jbs))
+for r in jbs: print("JB",hex(r[0]),r[1],"->",hex(r[2]),hex(r[3]))
+print("mem,reg; je",len(memje))
+for r in memje: print("MEMJE",hex(r[0]),r[1],"je",hex(r[2]),"ft",r[3])
+pebs=sorted({lo+m.start() for m in re.finditer(re.escape(b"\x64\xa1\x30\x00\x00\x00"),b[lo-base:hi-base])})
+print("PEB loads",len(pebs),[hex(x) for x in pebs])
+for pva in pebs:
+    insns=list(md.disasm(b[pva-base:pva-base+200],pva))[:40]; prev=None
+    for ins in insns:
+        if ins.mnemonic in ("je","jz") and prev and prev.mnemonic=="cmp" and len(prev.operands)==2 and prev.operands[0].type==capstone.x86.X86_OP_MEM and prev.operands[1].type==capstone.x86.X86_OP_REG:
+            print("PEBGUARD",hex(pva),"je",hex(ins.address),ins.bytes.hex(),"tgt",hex(ins.operands[0].imm)); break
+        prev=ins

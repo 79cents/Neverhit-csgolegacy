@@ -1,2 +1,64 @@
 # Neverhit-csgolegacy
-blue DLL
+
+Neverlose CS:GO legacy 核心（资源 **BINARY/101**）的静态逆向重建进度备份。
+
+## 身份锚点
+
+| 项 | 值 |
+| --- | --- |
+| 核心资源 | `BINARY/101`（Neverlose v1.5.3） |
+| 大小 | `55,578,624` 字节 |
+| SHA-256 | `682ce73b371349f87da6fd9365f8550e240dcdb97951e80445e70286275ad96e` |
+| 映像基址 | `0x412A0000` |
+| 形态 | 32 位 x86 原始映射镜像，无 PE 头、无 PDB |
+
+本仓库只保存静态分析所得的报告、Ghidra 重建伪代码、分析脚本与日志，不包含原版核心源码或 PDB。
+
+## 当前进度
+
+- 严格 CFG 清洁函数：**221 个唯一函数**，见 [`docs/CORE_CONTROL_GRAPH_2026-12-31.md`](docs/CORE_CONTROL_GRAPH_2026-12-31.md)。
+- 验证结果：`table rows 221 unique addrs 221`、`problems 0`。
+- 全部 221 个函数日志中无 `pcode error` / `decompile failed` / `overlaps instruction` / `Bad instruction` / `Could not follow`。
+- 剩余 partial（未计入严格表）：`0x42050725`、`0x41B71C70`、`0x4200C9A0`、`0x41559570`、`0x41B70900`、`0x41B71C00`。
+- 仓库中还保存了 Round 20 新生成的 **17 个已清洁 `.c` 函数**（尚未合并入 canonical graph）以及 1 个待修复的 `0x414AB0B0` 失败尝试；详见 [`PROGRESS.md`](PROGRESS.md)。
+
+## 目录
+
+| 路径 | 内容 |
+| --- | --- |
+| `docs/` | 所有分析报告、字段核对、来源审计和 `CORE_CONTROL_GRAPH_2026-12-31.md` |
+| `pseudocode/` | Ghidra 生成的 `.c` 伪代码；包含历史失败/多次尝试，不能冒充原版源码 |
+| `scripts/` | Python 扫描、补丁、验证和 Ghidra 批处理脚本 |
+| `ghidra_scripts/` | Ghidra headless 使用的 Java postScript |
+| `logs/` | 对应的 Ghidra 日志 |
+| `data/` | `core_functions.csv`、扫描文本、状态 JSON 等中间数据 |
+| `PROGRESS.md` | 本轮与最近批次的进度、待办、重建说明 |
+
+## 参考材料（不属于原始核心源码）
+
+- **FemboyLose**（原始 `nl.bin` 与宿主/包装器源码）：<https://gitlab.com/luvettee/FemboyLose>
+  - 本地分析时 commit：`a26a70627e941200cb453ff69d79d56baad62724`
+  - 其 `neverlose/bins/nl.bin` 为 `55,578,624` 字节，SHA-256 与上表完全相同。
+  - 这是目前找到的与资源 101 完全一致的原版二进制来源；其宿主源码仅用于核对钩子/字段，不是核心闭源源码。
+- **Neverlose-Blue-cheat-reconstructed**（地址级重建/测试参考）：<https://github.com/sofiettes/Neverlose-Blue-cheat-reconstructed>
+  - 本地分析时 commit：`d25ac418a222ed565ef8e57042651f94b86dab2c`
+  - `Neverlose/recovered/PROVENANCE.json` 明确标注为 analyst-authored bounded semantic projections，**不是原版产品源码**。
+- **neverwin-src**、**Deadlock-GameSDK**：仅作为 newer CS2/其他平台语义参考，与资源 101 身份不同。
+
+## 未包含的大文件
+
+以下内容因体积过大或可由脚本重新生成，未提交：
+
+- `v153_resources/res_BINARY_101.bin` 原版核心（53 MB）及所有 `target_core_*.bin` 分析副本；
+- Ghidra 项目目录（`*.gbf`、`*.gpr` 等，单个项目可达数百 MB）；
+- `sources/` 下第三方参考仓库克隆；
+- 重复的 `.bak`、临时工程文件。
+
+需要恢复分析时，请使用同 SHA 的资源 101 或 FemboyLose `neverlose/bins/nl.bin`，再按 `scripts/` 中的补丁脚本生成分析副本。
+
+## 重建说明
+
+- `pseudocode/*.c` 是 Ghidra 12.2 的反编译伪代码，不等同于 Neverlose 原始 C/C++ 源码。
+- `CORE_CONTROL_GRAPH_2026-12-31.md` 中记录的地址、字段偏移、调用关系和语义，均来自原始字节、反编译伪代码或直接调用点交叉核验。
+- 补丁仅存在于 `target_core_*` 分析副本，未修改资源 101 原文件。
+- 未注入游戏进程、未使用 Frida、未修改原版 DLL。

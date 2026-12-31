@@ -1,0 +1,314 @@
+[0x00008578] hijack_requestor installing raw thunk hooks
+[0x00008578] raw hSession=0x6B5049E8 hConnection=0x1C303AB0
+[0x00008578] hijack_requestor leaving QueryLuaLibrary unhooked
+[0x00008578] hijack_requestor installed raw thunk hooks
+[0x00006DA4] 0x4158936B raw MakeRequest(api/getavatar?size=100&token=<REDACTED>, 0x0, 0x0)
+[0x00006DA4] raw MakeRequest returned 173729 bytes: �PNG
+
+
+[0x0000A3AC] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=pui, 0x0, 0x0)
+[0x0000A3AC] raw MakeRequest returned 638529 bytes: {"succ":true,"closure":0,"name":"pui","type":"library","content":"\n\n\n-- perfect user interfac
+[0x0000A3AC] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=base64, 0x0, 0x0)
+[0x0000A3AC] raw MakeRequest returned 78081 bytes: {"succ":true,"closure":0,"name":"base64","type":"library","content":"local shl, shr, band = bit.
+[0x0000A3AC] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=clipboard, 0x0, 0x0)
+[0x0000A3AC] raw MakeRequest returned 17013 bytes: {"succ":true,"closure":0,"name":"clipboard","type":"library","content":"local char_array = ffi.t
+[0x00009940] hijack_requestor installing raw thunk hooks
+[0x00009940] raw hSession=0x6A619940 hConnection=0x688FB4E0
+[0x00009940] hijack_requestor leaving QueryLuaLibrary unhooked
+[0x00009940] hijack_requestor installed raw thunk hooks
+[0x00009A0C] 0x4158936B raw MakeRequest(api/getavatar?size=100&token=<REDACTED>, 0x0, 0x0)
+[0x00009A0C] raw MakeRequest returned 173729 bytes: �PNG
+
+
+[0x00009B90] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=pui, 0x0, 0x0)
+[0x00009B90] raw MakeRequest returned 638529 bytes: {"succ":true,"closure":0,"name":"pui","type":"library","content":"\n\n\n-- perfect user interfac
+[0x00009B90] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=base64, 0x0, 0x0)
+[0x00009B90] raw MakeRequest returned 78081 bytes: {"succ":true,"closure":0,"name":"base64","type":"library","content":"local shl, shr, band = bit.
+[0x00009B90] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=clipboard, 0x0, 0x0)
+[0x00009B90] raw MakeRequest returned 17013 bytes: {"succ":true,"closure":0,"name":"clipboard","type":"library","content":"local char_array = ffi.t
+[0x000044CC] hijack_requestor installing raw thunk hooks
+[0x000044CC] raw hSession=0x6B323080 hConnection=0x1C247D98
+[0x000044CC] hijack_requestor leaving QueryLuaLibrary unhooked
+[0x000044CC] hijack_requestor installed raw thunk hooks
+[0x0000A6E4] 0x4158936B raw MakeRequest(api/getavatar?size=100&token=<REDACTED>, 0x0, 0x0)
+[0x0000A6E4] raw MakeRequest returned 173729 bytes: �PNG
+
+
+[0x000096EC] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=pui, 0x0, 0x0)
+[0x000096EC] raw MakeRequest returned 638529 bytes: {"succ":true,"closure":0,"name":"pui","type":"library","content":"\n\n\n-- perfect user interfac
+[0x000096EC] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=base64, 0x0, 0x0)
+[0x000096EC] raw MakeRequest returned 78081 bytes: {"succ":true,"closure":0,"name":"base64","type":"library","content":"local shl, shr, band = bit.
+[0x000096EC] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=clipboard, 0x0, 0x0)
+[0x000096EC] raw MakeRequest returned 17013 bytes: {"succ":true,"closure":0,"name":"clipboard","type":"library","content":"local char_array = ffi.t
+[0x000099B0] hijack_requestor installing raw thunk hooks
+[0x000099B0] raw hSession=0x69C27D70 hConnection=0x1CDF59A8
+[0x000099B0] hijack_requestor leaving QueryLuaLibrary unhooked
+[0x000099B0] hijack_requestor installed raw thunk hooks
+[0x00009A00] 0x4158936B raw MakeRequest(api/getavatar?size=100&token=<REDACTED>, 0x0, 0x0)
+[0x00009A00] raw MakeRequest returned 173729 bytes: �PNG
+
+
+[0x000094F8] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=pui, 0x0, 0x0)
+[0x000094F8] raw MakeRequest returned 638529 bytes: {"succ":true,"closure":0,"name":"pui","type":"library","content":"\n\n\n-- perfect user interfac
+[0x000094F8] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=base64, 0x0, 0x0)
+[0x000094F8] raw MakeRequest returned 78081 bytes: {"succ":true,"closure":0,"name":"base64","type":"library","content":"local shl, shr, band = bit.
+[0x000094F8] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=clipboard, 0x0, 0x0)
+[0x000094F8] raw MakeRequest returned 17013 bytes: {"succ":true,"closure":0,"name":"clipboard","type":"library","content":"local char_array = ffi.t
+[0x00008854] hijack_requestor installing raw thunk hooks
+[0x00008854] raw hSession=0x6BAA14D0 hConnection=0x1BB35B28
+[0x00008854] hijack_requestor leaving QueryLuaLibrary unhooked
+[0x00008854] hijack_requestor installed raw thunk hooks
+[0x00009670] 0x4158936B raw MakeRequest(api/getavatar?size=100&token=<REDACTED>, 0x0, 0x0)
+[0x00009670] raw MakeRequest returned 173729 bytes: �PNG
+
+
+[0x00001098] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=pui, 0x0, 0x0)
+[0x00001098] raw MakeRequest returned 638529 bytes: {"succ":true,"closure":0,"name":"pui","type":"library","content":"\n\n\n-- perfect user interfac
+[0x00001098] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=base64, 0x0, 0x0)
+[0x00001098] raw MakeRequest returned 78081 bytes: {"succ":true,"closure":0,"name":"base64","type":"library","content":"local shl, shr, band = bit.
+[0x00001098] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=clipboard, 0x0, 0x0)
+[0x00001098] raw MakeRequest returned 17013 bytes: {"succ":true,"closure":0,"name":"clipboard","type":"library","content":"local char_array = ffi.t
+[0x00003A1C] hijack_requestor installing raw thunk hooks
+[0x00003A1C] raw hSession=0x69740278 hConnection=0x1C0EC400
+[0x00003A1C] hijack_requestor leaving QueryLuaLibrary unhooked
+[0x00003A1C] hijack_requestor installed raw thunk hooks
+[0x0000A1DC] 0x4158936B raw MakeRequest(api/getavatar?size=100&token=<REDACTED>, 0x0, 0x0)
+[0x0000A1DC] raw MakeRequest returned 173729 bytes: �PNG
+
+
+[0x0000B174] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=pui, 0x0, 0x0)
+[0x0000B174] raw MakeRequest returned 638529 bytes: {"succ":true,"closure":0,"name":"pui","type":"library","content":"\n\n\n-- perfect user interfac
+[0x0000B174] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=base64, 0x0, 0x0)
+[0x0000B174] raw MakeRequest returned 78081 bytes: {"succ":true,"closure":0,"name":"base64","type":"library","content":"local shl, shr, band = bit.
+[0x0000B174] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=clipboard, 0x0, 0x0)
+[0x0000B174] raw MakeRequest returned 17013 bytes: {"succ":true,"closure":0,"name":"clipboard","type":"library","content":"local char_array = ffi.t
+[0x0000120C] hijack_requestor installing raw thunk hooks
+[0x0000120C] raw hSession=0x68AE81E8 hConnection=0x3B125180
+[0x0000120C] hijack_requestor leaving QueryLuaLibrary unhooked
+[0x0000120C] hijack_requestor installed raw thunk hooks
+[0x00009648] 0x4158936B raw MakeRequest(api/getavatar?size=100&token=<REDACTED>, 0x0, 0x0)
+[0x00009648] raw MakeRequest returned 173729 bytes: �PNG
+
+
+[0x00009284] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=pui, 0x0, 0x0)
+[0x00009284] raw MakeRequest returned 638529 bytes: {"succ":true,"closure":0,"name":"pui","type":"library","content":"\n\n\n-- perfect user interfac
+[0x00009284] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=base64, 0x0, 0x0)
+[0x00009284] raw MakeRequest returned 78081 bytes: {"succ":true,"closure":0,"name":"base64","type":"library","content":"local shl, shr, band = bit.
+[0x00009284] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=clipboard, 0x0, 0x0)
+[0x00009284] raw MakeRequest returned 17013 bytes: {"succ":true,"closure":0,"name":"clipboard","type":"library","content":"local char_array = ffi.t
+[0x000097D8] hijack_requestor installing raw thunk hooks
+[0x000097D8] raw hSession=0x6B110A48 hConnection=0x34B06960
+[0x000097D8] hijack_requestor leaving QueryLuaLibrary unhooked
+[0x000097D8] hijack_requestor installed raw thunk hooks
+[0x00008FE4] 0x4158936B raw MakeRequest(api/getavatar?size=100&token=<REDACTED>, 0x0, 0x0)
+[0x00008FE4] raw MakeRequest returned 173729 bytes: �PNG
+
+
+[0x0000C8C8] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=pui, 0x0, 0x0)
+[0x0000C8C8] raw MakeRequest returned 638529 bytes: {"succ":true,"closure":0,"name":"pui","type":"library","content":"\n\n\n-- perfect user interfac
+[0x0000C8C8] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=base64, 0x0, 0x0)
+[0x0000C8C8] raw MakeRequest returned 78081 bytes: {"succ":true,"closure":0,"name":"base64","type":"library","content":"local shl, shr, band = bit.
+[0x0000C8C8] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=clipboard, 0x0, 0x0)
+[0x0000C8C8] raw MakeRequest returned 17013 bytes: {"succ":true,"closure":0,"name":"clipboard","type":"library","content":"local char_array = ffi.t
+[0x0000CCD4] hijack_requestor installing raw thunk hooks
+[0x0000CCD4] raw hSession=0x6B678D60 hConnection=0x1C776518
+[0x0000CCD4] hijack_requestor leaving QueryLuaLibrary unhooked
+[0x0000CCD4] hijack_requestor installed raw thunk hooks
+[0x0000D1B8] 0x4158936B raw MakeRequest(api/getavatar?size=100&token=<REDACTED>, 0x0, 0x0)
+[0x0000D1B8] raw MakeRequest returned 173729 bytes: �PNG
+
+
+[0x00009178] hijack_requestor installing raw thunk hooks
+[0x00009178] raw hSession=0x6B297D38 hConnection=0x1C835358
+[0x00009178] hijack_requestor leaving QueryLuaLibrary unhooked
+[0x00009178] hijack_requestor installed raw thunk hooks
+[0x00003300] 0x4158936B raw MakeRequest(api/getavatar?size=100&token=<REDACTED>, 0x0, 0x0)
+[0x00003300] raw MakeRequest returned 173729 bytes: �PNG
+
+
+[0x0000C974] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=pui, 0x0, 0x0)
+[0x0000C974] raw MakeRequest returned 638529 bytes: {"succ":true,"closure":0,"name":"pui","type":"library","content":"\n\n\n-- perfect user interfac
+[0x0000C974] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=base64, 0x0, 0x0)
+[0x0000C974] raw MakeRequest returned 78081 bytes: {"succ":true,"closure":0,"name":"base64","type":"library","content":"local shl, shr, band = bit.
+[0x0000C974] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=clipboard, 0x0, 0x0)
+[0x0000C974] raw MakeRequest returned 17013 bytes: {"succ":true,"closure":0,"name":"clipboard","type":"library","content":"local char_array = ffi.t
+[0x00004150] hijack_requestor installing raw thunk hooks
+[0x00004150] raw hSession=0x6BEA1038 hConnection=0x681E46C0
+[0x00004150] hijack_requestor leaving QueryLuaLibrary unhooked
+[0x00004150] hijack_requestor installed raw thunk hooks
+[0x00005BDC] 0x4158936B raw MakeRequest(api/getavatar?size=100&token=<REDACTED>, 0x0, 0x0)
+[0x00005BDC] raw MakeRequest returned 173729 bytes: �PNG
+
+
+[0x00007A80] hijack_requestor installing raw thunk hooks
+[0x00007A80] raw hSession=0x6D42AC78 hConnection=0x1D895268
+[0x00007A80] hijack_requestor leaving QueryLuaLibrary unhooked
+[0x00007A80] hijack_requestor installed raw thunk hooks
+[0x00007A14] 0x4158936B raw MakeRequest(api/getavatar?size=100&token=<REDACTED>, 0x0, 0x0)
+[0x00007A14] raw MakeRequest returned 173729 bytes: �PNG
+
+
+[0x00007A08] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=base64, 0x0, 0x0)
+[0x00007A08] raw MakeRequest returned 78081 bytes: {"succ":true,"closure":0,"name":"base64","type":"library","content":"local shl, shr, band = bit.
+[0x00007A08] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=clipboard, 0x0, 0x0)
+[0x00007A08] raw MakeRequest returned 17013 bytes: {"succ":true,"closure":0,"name":"clipboard","type":"library","content":"local char_array = ffi.t
+[0x00007A08] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=gradient, 0x0, 0x0)
+[0x00007A08] raw MakeRequest returned 227849 bytes: {"succ":true,"closure":0,"name":"gradient","type":"library","content":"local reloaded_0_0 = \"[%
+[0x00007A08] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=mtools, 0x0, 0x0)
+[0x00007A08] raw MakeRequest returned 1760181 bytes: {"succ":true,"closure":0,"name":"mtools","type":"library","content":"local reloaded_0_0 = requir
+[0x00007A08] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=vmt_hook, 0x0, 0x0)
+[0x00007A08] raw MakeRequest returned 80949 bytes: {"succ":true,"closure":0,"name":"vmt_hook","type":"library","content":"ffi.cdef[[\n    int Virtu
+[0x00007A08] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=drag_system, 0x0, 0x0)
+[0x00007A08] raw MakeRequest returned 73861 bytes: {"succ":true,"closure":0,"name":"drag_system","type":"library","content":"--- @region: is_menu_v
+[0x00007A08] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=csgo_weapons, 0x0, 0x0)
+[0x00007A08] raw MakeRequest returned 293725 bytes: {"succ":true,"closure":0,"name":"csgo_weapons","type":"library","content":"local ffi = require \
+[0x00007A08] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=indicators, 0x0, 0x0)
+[0x00007A08] raw MakeRequest returned 63677 bytes: {"succ":true,"closure":0,"name":"indicators","type":"library","content":"local reloaded_0_0 = {\
+[0x00007A08] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=pui, 0x0, 0x0)
+[0x00007A08] raw MakeRequest returned 638529 bytes: {"succ":true,"closure":0,"name":"pui","type":"library","content":"\n\n\n-- perfect user interfac
+[0x00007A08] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=inspect, 0x0, 0x0)
+[0x00007A08] raw MakeRequest returned 258025 bytes: {"succ":true,"closure":0,"name":"inspect","type":"library","content":"local reloaded_0_0 = {\r\r
+[0x000096B4] hijack_requestor installing raw thunk hooks
+[0x000096B4] raw hSession=0x69BD0750 hConnection=0x1CEFA498
+[0x000096B4] hijack_requestor leaving QueryLuaLibrary unhooked
+[0x000096B4] hijack_requestor installed raw thunk hooks
+[0x00009E68] 0x4158936B raw MakeRequest(api/getavatar?size=100&token=<REDACTED>, 0x0, 0x0)
+[0x00009E68] raw MakeRequest returned 173729 bytes: �PNG
+
+
+[0x00007118] hijack_requestor installing raw thunk hooks
+[0x00007118] raw hSession=0x694E1860 hConnection=0x6587F170
+[0x00007118] hijack_requestor leaving QueryLuaLibrary unhooked
+[0x00007118] hijack_requestor installed raw thunk hooks
+[0x0000768C] 0x4158936B raw MakeRequest(api/getavatar?size=100&token=<REDACTED>, 0x0, 0x0)
+[0x0000768C] raw MakeRequest returned 173729 bytes: �PNG
+
+
+[0x00001324] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=pui, 0x0, 0x0)
+[0x00001324] raw MakeRequest returned 638529 bytes: {"succ":true,"closure":0,"name":"pui","type":"library","content":"\n\n\n-- perfect user interfac
+[0x00001324] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=base64, 0x0, 0x0)
+[0x00001324] raw MakeRequest returned 78081 bytes: {"succ":true,"closure":0,"name":"base64","type":"library","content":"local shl, shr, band = bit.
+[0x00001324] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=clipboard, 0x0, 0x0)
+[0x00001324] raw MakeRequest returned 17013 bytes: {"succ":true,"closure":0,"name":"clipboard","type":"library","content":"local char_array = ffi.t
+[0x00001324] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=inspect, 0x0, 0x0)
+[0x00001324] raw MakeRequest returned 258025 bytes: {"succ":true,"closure":0,"name":"inspect","type":"library","content":"local reloaded_0_0 = {\r\r
+[0x000071A8] hijack_requestor installing raw thunk hooks
+[0x000071A8] raw hSession=0x6C0F6DC0 hConnection=0x1CA52470
+[0x000071A8] hijack_requestor leaving QueryLuaLibrary unhooked
+[0x000071A8] hijack_requestor installed raw thunk hooks
+[0x00006F54] 0x4158936B raw MakeRequest(api/getavatar?size=100&token=<REDACTED>, 0x0, 0x0)
+[0x00006F54] raw MakeRequest returned 173729 bytes: �PNG
+
+
+[0x000071A4] hijack_requestor installing raw thunk hooks
+[0x000071A4] raw hSession=0x348160D8 hConnection=0x34C63988
+[0x000071A4] hijack_requestor leaving QueryLuaLibrary unhooked
+[0x000071A4] hijack_requestor installed raw thunk hooks
+[0x00001770] 0x4158936B raw MakeRequest(api/getavatar?size=100&token=<REDACTED>, 0x0, 0x0)
+[0x00001770] raw MakeRequest returned 173729 bytes: �PNG
+
+
+[0x000074B0] hijack_requestor installing raw thunk hooks
+[0x000074B0] raw hSession=0x32B4FEF0 hConnection=0x69F1B650
+[0x000074B0] hijack_requestor leaving QueryLuaLibrary unhooked
+[0x000074B0] hijack_requestor installed raw thunk hooks
+[0x00007A88] 0x4158936B raw MakeRequest(api/getavatar?size=100&token=<REDACTED>, 0x0, 0x0)
+[0x00007A88] raw MakeRequest returned 173729 bytes: �PNG
+
+
+[0x00002DCC] hijack_requestor installing raw thunk hooks
+[0x00002DCC] raw hSession=0x4D3E0858 hConnection=0x1BA26CF8
+[0x00002DCC] hijack_requestor leaving QueryLuaLibrary unhooked
+[0x00002DCC] hijack_requestor installed raw thunk hooks
+[0x00000904] 0x4158936B raw MakeRequest(api/getavatar?size=100&token=<REDACTED>, 0x0, 0x0)
+[0x00000904] raw MakeRequest returned 173729 bytes: �PNG
+
+
+[0x00002F8C] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=clipboard, 0x0, 0x0)
+[0x00002F8C] raw MakeRequest returned 17013 bytes: {"succ":true,"closure":0,"name":"clipboard","type":"library","content":"local char_array = ffi.t
+[0x00002F8C] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=ui_handler, 0x0, 0x0)
+[0x00002F8C] raw MakeRequest returned 83717 bytes: {"succ":true,"closure":0,"name":"ui_handler","type":"library","content":"local reloaded_0_0 = re
+[0x00002F8C] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=base64, 0x0, 0x0)
+[0x00002F8C] raw MakeRequest returned 78081 bytes: {"succ":true,"closure":0,"name":"base64","type":"library","content":"local shl, shr, band = bit.
+[0x00002F8C] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=gradient, 0x0, 0x0)
+[0x00002F8C] raw MakeRequest returned 227849 bytes: {"succ":true,"closure":0,"name":"gradient","type":"library","content":"local reloaded_0_0 = \"[%
+[0x00002F8C] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=csgo_weapons, 0x0, 0x0)
+[0x00002F8C] raw MakeRequest returned 293725 bytes: {"succ":true,"closure":0,"name":"csgo_weapons","type":"library","content":"local ffi = require \
+[0x00002F8C] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=events, 0x0, 0x0)
+[0x00002F8C] raw MakeRequest returned 74821 bytes: {"succ":true,"closure":0,"name":"events","type":"library","content":"local reloaded_0_0 = ffi.ca
+[0x00002F8C] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=get_lc, 0x0, 0x0)
+[0x00002F8C] raw MakeRequest returned 26021 bytes: {"succ":true,"closure":0,"name":"get_lc","type":"library","content":"local reloaded_0_0 = {}\r\r
+[0x0000135C] hijack_requestor installing raw thunk hooks
+[0x0000135C] raw hSession=0x4E8F6BD8 hConnection=0x1BE3D100
+[0x0000135C] hijack_requestor leaving QueryLuaLibrary unhooked
+[0x0000135C] hijack_requestor installed raw thunk hooks
+[0x00005924] 0x4158936B raw MakeRequest(api/getavatar?size=100&token=<REDACTED>, 0x0, 0x0)
+[0x00005924] raw MakeRequest returned 173729 bytes: �PNG
+
+
+[0x00004430] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=clipboard, 0x0, 0x0)
+[0x00004430] raw MakeRequest returned 17013 bytes: {"succ":true,"closure":0,"name":"clipboard","type":"library","content":"local char_array = ffi.t
+[0x00004430] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=ui_handler, 0x0, 0x0)
+[0x00004430] raw MakeRequest returned 83717 bytes: {"succ":true,"closure":0,"name":"ui_handler","type":"library","content":"local reloaded_0_0 = re
+[0x00004430] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=base64, 0x0, 0x0)
+[0x00004430] raw MakeRequest returned 78081 bytes: {"succ":true,"closure":0,"name":"base64","type":"library","content":"local shl, shr, band = bit.
+[0x00004430] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=gradient, 0x0, 0x0)
+[0x00004430] raw MakeRequest returned 227849 bytes: {"succ":true,"closure":0,"name":"gradient","type":"library","content":"local reloaded_0_0 = \"[%
+[0x00004430] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=csgo_weapons, 0x0, 0x0)
+[0x00004430] raw MakeRequest returned 293725 bytes: {"succ":true,"closure":0,"name":"csgo_weapons","type":"library","content":"local ffi = require \
+[0x00004430] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=events, 0x0, 0x0)
+[0x00004430] raw MakeRequest returned 74821 bytes: {"succ":true,"closure":0,"name":"events","type":"library","content":"local reloaded_0_0 = ffi.ca
+[0x00004430] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=get_lc, 0x0, 0x0)
+[0x00004430] raw MakeRequest returned 26021 bytes: {"succ":true,"closure":0,"name":"get_lc","type":"library","content":"local reloaded_0_0 = {}\r\r
+[0x00007DD4] hijack_requestor installing raw thunk hooks
+[0x00007DD4] raw hSession=0x6C32B1A8 hConnection=0x1B7E6808
+[0x00007DD4] hijack_requestor leaving QueryLuaLibrary unhooked
+[0x00007DD4] hijack_requestor installed raw thunk hooks
+[0x00003194] 0x4158936B raw MakeRequest(api/getavatar?size=100&token=<REDACTED>, 0x0, 0x0)
+[0x00003194] raw MakeRequest returned 173729 bytes: �PNG
+
+
+[0x00001B84] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=clipboard, 0x0, 0x0)
+[0x00001B84] raw MakeRequest returned 17013 bytes: {"succ":true,"closure":0,"name":"clipboard","type":"library","content":"local char_array = ffi.t
+[0x00001B84] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=ui_handler, 0x0, 0x0)
+[0x00001B84] raw MakeRequest returned 83717 bytes: {"succ":true,"closure":0,"name":"ui_handler","type":"library","content":"local reloaded_0_0 = re
+[0x00001B84] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=base64, 0x0, 0x0)
+[0x00001B84] raw MakeRequest returned 78081 bytes: {"succ":true,"closure":0,"name":"base64","type":"library","content":"local shl, shr, band = bit.
+[0x00001B84] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=gradient, 0x0, 0x0)
+[0x00001B84] raw MakeRequest returned 227849 bytes: {"succ":true,"closure":0,"name":"gradient","type":"library","content":"local reloaded_0_0 = \"[%
+[0x00001B84] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=csgo_weapons, 0x0, 0x0)
+[0x00001B84] raw MakeRequest returned 293725 bytes: {"succ":true,"closure":0,"name":"csgo_weapons","type":"library","content":"local ffi = require \
+[0x00001B84] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=events, 0x0, 0x0)
+[0x00001B84] raw MakeRequest returned 74821 bytes: {"succ":true,"closure":0,"name":"events","type":"library","content":"local reloaded_0_0 = ffi.ca
+[0x00001B84] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=get_lc, 0x0, 0x0)
+[0x00001B84] raw MakeRequest returned 26021 bytes: {"succ":true,"closure":0,"name":"get_lc","type":"library","content":"local reloaded_0_0 = {}\r\r
+[0x000088A0] hijack_requestor installing raw thunk hooks
+[0x000088A0] raw hSession=0x691DC288 hConnection=0x6330E648
+[0x000088A0] hijack_requestor leaving QueryLuaLibrary unhooked
+[0x000088A0] hijack_requestor installed raw thunk hooks
+[0x00001494] 0x4158936B raw MakeRequest(api/getavatar?size=100&token=<REDACTED>, 0x0, 0x0)
+[0x00001494] raw MakeRequest returned 173729 bytes: �PNG
+
+
+[0x00008C98] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=clipboard, 0x0, 0x0)
+[0x00008C98] raw MakeRequest returned 17013 bytes: {"succ":true,"closure":0,"name":"clipboard","type":"library","content":"local char_array = ffi.t
+[0x00008C98] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=ui_handler, 0x0, 0x0)
+[0x00008C98] raw MakeRequest returned 83717 bytes: {"succ":true,"closure":0,"name":"ui_handler","type":"library","content":"local reloaded_0_0 = re
+[0x00008C98] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=base64, 0x0, 0x0)
+[0x00008C98] raw MakeRequest returned 78081 bytes: {"succ":true,"closure":0,"name":"base64","type":"library","content":"local shl, shr, band = bit.
+[0x00008C98] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=gradient, 0x0, 0x0)
+[0x00008C98] raw MakeRequest returned 227849 bytes: {"succ":true,"closure":0,"name":"gradient","type":"library","content":"local reloaded_0_0 = \"[%
+[0x00008C98] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=csgo_weapons, 0x0, 0x0)
+[0x00008C98] raw MakeRequest returned 293725 bytes: {"succ":true,"closure":0,"name":"csgo_weapons","type":"library","content":"local ffi = require \
+[0x00008C98] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=events, 0x0, 0x0)
+[0x00008C98] raw MakeRequest returned 74821 bytes: {"succ":true,"closure":0,"name":"events","type":"library","content":"local reloaded_0_0 = ffi.ca
+[0x00008C98] 0x42C3D5A9 raw MakeRequest(api/reqitem?token=<REDACTED>&cheat=csgo&name=get_lc, 0x0, 0x0)
+[0x00008C98] raw MakeRequest returned 26021 bytes: {"succ":true,"closure":0,"name":"get_lc","type":"library","content":"local reloaded_0_0 = {}\r\r
+[0x00006704] hijack_requestor installing raw thunk hooks
+[0x00006704] raw hSession=0x1C61CA28 hConnection=0x3CABAE80
+[0x00006704] hijack_requestor leaving QueryLuaLibrary unhooked
+[0x00006704] hijack_requestor installed raw thunk hooks
+[0x00008480] 0x4158936B raw MakeRequest(api/getavatar?size=100&token=<REDACTED>, 0x0, 0x0)
+[0x00008480] raw MakeRequest returned 173729 bytes: �PNG
+
+

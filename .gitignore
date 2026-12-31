@@ -1,0 +1,19 @@
+# Large binaries and regenerable analysis copies
+*.bin
+*.gbf
+*.gpr
+*.rep
+*.lock
+*.bak
+target_core_*
+*_ghidra*/
+sources/
+v153_resources/
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+__pycache__/
+*.pyc
