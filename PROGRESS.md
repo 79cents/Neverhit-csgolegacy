@@ -6,26 +6,47 @@
 ## Canonical strict 表
 
 - 文件：`docs/CORE_CONTROL_GRAPH_2026-12-31.md`
-- 唯一函数数：**221**
+- 唯一函数数：**239**
 - 验证：
-  - `table rows 221 unique addrs 221`
+  - `table rows 239 unique addrs 239`
   - `problems 0`
-  - `rows 221 unique 221`
-  - `sec2 rows 223 unique 223`
-- 这 221 个函数在 Ghidra 日志中均无 `pcode error` / `decompile failed` / `overlaps instruction` / `Bad instruction` / `Could not follow`。
+  - `rows 239 unique 239`
+  - `sec2 rows 241 unique 241`
+- 这 239 个函数在 Ghidra 日志中均无 `pcode error` / `decompile failed` / `overlaps instruction` / `Bad instruction` / `Could not follow`。
 
-## 最近完成的关键链
+## Round 20 新并入（18 个）
 
-### Round 18（8 个）
+### Point construction / ray trace / worker
 
-- `0x4136DF20` point scalar / `fc_point_scalar`
-- `0x4136F1D0` without-target trace / `fc_scalar_trace` secondary
-- `0x4136FFA0` primary trace / `fc_scalar_trace` primary
-- `0x413715B0` exit finding / `fc_point_scalar_exit`
-- `0x41371D00` scalar loss / `fc_point_scalar_loss`
-- `0x413724B0` target/point gate / `fc_point_scalar_target_gate`
-- `0x4149C000` candidate population body（252 rows）
-- `0x414B4220` candidate entry collection/filtering（349 rows）
+- `0x412A6C90` point sample bank initializer（256×24 sample rows）
+- `0x41478390` default point insertion/vector growth（136 rows）
+- `0x41490890` point policy adjustment（调用 `0x414F62C0`×5）
+- `0x41490FA0` reference-driven point generation（404 rows）
+- `0x41495330` transformed-box point generation（251 rows）
+- `0x4149C450` endpoint point generation（154 rows）
+- `0x4149F0B0` capsule helper（493-row capsule/ray arithmetic）
+- `0x414AC630` capsule-point generation（645 rows）
+- `0x414B3FC0` worker collision probe helper（138 rows）
+- `0x414F2240` candidate worker condition（26 rows）
+- `0x414F3560` primitive ray helper
+- `0x414F62C0` point-ray test
+
+### Storage / eligibility / matrix
+
+- `0x4148EB00` nested four-vector destruction（76 rows）
+- `0x4149DE20` nested four-vector move assignment（118 rows）
+- `0x414AB0B0` eligibility gates and raw return（91 rows）
+  - 修复过程：`0x414AB1BF`、`0x414AB2E0`、`0x414AB37C`、`0x414AB0F0`、`0x414AB41A` 五处 branch/guard；并把 `0x414AB140` junk block 改写为 `jmp 0x414AB268` 的 false-return 路径。
+- `0x415730C0` translated matrix（107 rows）
+- `0x41573520` angles to matrix（98 rows）
+- `0x41574990` matrix to angles（82 rows）
+
+对应报告：
+
+- `docs/CORE_POINT_CONSTRUCTION_RAY_TRACE_ROUND20_2026-12-31.md`
+- `docs/CORE_STORAGE_ELIGIBILITY_MATRIX_ROUND20_2026-12-31.md`
+
+## 更早完成的关键链
 
 ### Round 19（16 个）
 
@@ -54,33 +75,16 @@ History matrix 2 个：
 - `0x413F4620` special translation/rotation wrapper（23 rows）
 - `0x413F4A00` matrix adjustment（201 rows）
 
-## Round 20 最新产物（尚未合并进 canonical graph）
+### Round 18（8 个）
 
-以下 **17 个**函数已成功生成无 overlap/jumptable 警告的 `.c` 文件，日志无 pcode error；但目前 canonical graph 仍停留在 221，待下一轮统一更新：
-
-- `0x412A6C90` point sample bank initializer
-- `0x41478390` default point insertion and vector growth
-- `0x4148EB00` nested four-vector destruction
-- `0x41490890` point policy adjustment
-- `0x41490FA0` reference-driven point generation
-- `0x41495330` transformed-box point generation
-- `0x4149C450` endpoint point generation
-- `0x4149DE20` nested four-vector move assignment
-- `0x4149F0B0` capsule helper（ray trace transforms）
-- `0x414AC630` capsule-point generation
-- `0x414B3FC0` worker probe helper
-- `0x414F2240` candidate worker condition
-- `0x414F3560` primitive helper
-- `0x414F62C0` point-ray test
-- `0x415730C0` translated matrix
-- `0x41573520` angles to matrix
-- `0x41574990` matrix to angles
-
-待修复：
-
-- `0x414AB0B0` eligibility gates：已 patch 3 个 guard，但当前反编译仍报 `pcode error ... Could not follow disassembly flow`，需继续诊断。对应失败输出为 `pseudocode/core_4ab0b0_414ab0b0_deobf1.c`。
-
-完成上述 17+1 后严格函数数预计达到 239（仍需以实际验证结果为准）。
+- `0x4136DF20` point scalar / `fc_point_scalar`
+- `0x4136F1D0` without-target trace / `fc_scalar_trace` secondary
+- `0x4136FFA0` primary trace / `fc_scalar_trace` primary
+- `0x413715B0` exit finding / `fc_point_scalar_exit`
+- `0x41371D00` scalar loss / `fc_point_scalar_loss`
+- `0x413724B0` target/point gate / `fc_point_scalar_target_gate`
+- `0x4149C000` candidate population body（252 rows）
+- `0x414B4220` candidate entry collection/filtering（349 rows）
 
 ## 剩余 partial（不计入 strict 表）
 
@@ -97,11 +101,11 @@ History matrix 2 个：
 - 已核验的最强一手参考：
   - FemboyLose：`neverlose/bins/nl.bin` 与资源 101 逐字节相同（55,578,624 字节，SHA-256 一致）。
   - Neverlose-Blue-cheat-reconstructed：包含 `source_core_reference` 明确指向同一 SHA/base 的地址级重建，但文档明确不是原版产品源码。
-- 因此当前所有 `.c` 都是 Ghidra 反编译/重建结果，不应标注为原版源码。
+- 当前所有 `.c` 都是 Ghidra 反编译/重建结果，不应标注为原版源码。
 
 ## 继续工作建议
 
-1. 修复 `0x414AB0B0`，再统一把 18 个 Round 20 函数写入 canonical graph 并运行验证。
-2. 继续补齐 Blue 文档中尚未覆盖的函数，例如 `0x4149F0B0`、`0x414AC630` 等 point construction/ray trace 链，以及 `0x41A39380`、`0x41927920` 等外部 writer/注册器。
-3. 处理 6 个 partial 中可见的未恢复跳转表/重叠指令。
+1. 继续补齐 Blue 文档中尚未覆盖的函数，例如 `0x41A39380`、`0x41927920`、`0x41394770` 等 writer/注册器/清理回调。
+2. 处理 6 个 partial 中剩余的跳转表与重叠指令。
+3. 核对 point construction/ray trace 与 point calculator 之间的字段/调用契约。
 4. 继续检索原版源码/PDB，但只把验证过的材料当作原码。
