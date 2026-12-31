@@ -16,11 +16,11 @@ Neverlose CS:GO legacy 核心（资源 **BINARY/101**）的静态逆向重建进
 
 ## 当前进度
 
-- 严格 CFG 清洁函数：**277 个唯一函数**，见 [`docs/CORE_CONTROL_GRAPH_2026-12-31.md`](docs/CORE_CONTROL_GRAPH_2026-12-31.md)。
-- 验证结果：`table rows 277 unique addrs 277`、`problems 0`。
-- 全部 277 个函数日志中无 `pcode error` / `decompile failed` / `overlaps instruction` / `Bad instruction` / `Could not follow`。
+- 严格 CFG 清洁函数：**294 个唯一函数**，见 [`docs/CORE_CONTROL_GRAPH_2026-12-31.md`](docs/CORE_CONTROL_GRAPH_2026-12-31.md)。
+- 验证结果：`table rows 294 unique addrs 294`、`problems 0`。
+- 全部 294 个函数日志中无 `pcode error` / `decompile failed` / `overlaps instruction` / `Bad instruction` / `Could not follow`。
 - 剩余 partial（未计入严格表）：`0x42050725`、`0x41B71C70`、`0x4200C9A0`、`0x41559570`、`0x41B70900`、`0x41B71C00`。
-- Round 23 又补入 27 个高频缺失 callee（runtime/allocator/Lua/CRT 与 aim/feedback 支持函数），当前 277 个 strict 函数；详见 [`PROGRESS.md`](PROGRESS.md)。
+- Round 24 再补入 17 个 feedback/command/Lua/math 支持函数，当前 294 个 strict 函数；另有 3 个新 partial 记录；详见 [`PROGRESS.md`](PROGRESS.md)。
 
 ## 目录
 

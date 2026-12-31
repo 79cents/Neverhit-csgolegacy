@@ -6,13 +6,37 @@
 ## Canonical strict 表
 
 - 文件：`docs/CORE_CONTROL_GRAPH_2026-12-31.md`
-- 唯一函数数：**277**
+- 唯一函数数：**294**
 - 验证：
-  - `table rows 277 unique addrs 277`
+  - `table rows 294 unique addrs 294`
   - `problems 0`
-  - `rows 277 unique 277`
-  - `sec2 rows 279 unique 279`
-- 这 277 个函数在 Ghidra 日志中均无 `pcode error` / `decompile failed` / `overlaps instruction` / `Bad instruction` / `Could not follow`。
+  - `rows 294 unique 294`
+  - `sec2 rows 296 unique 296`
+- 这 294 个函数在 Ghidra 日志中均无 `pcode error` / `decompile failed` / `overlaps instruction` / `Bad instruction` / `Could not follow`。
+
+## Round 24 新并入（17 个）
+
+- `0x413999E0` actor state snapshot/copy
+- `0x41459880` Lua table setup helper
+- `0x41479120` Lua table/vector formatting helper
+- `0x4148B150` interval/geometry helper
+- `0x414AC330` lazy `client.dll` signature resolver
+- `0x4150A130` command/actor helper
+- `0x41573E80` 2D angular difference/metric
+- `0x41575380` angle-to-direction vector helper
+- `0x4159F590` command/event helper
+- `0x41B86230` entity array getter
+- `0x41DA7BAC` lock/initialization wait helper
+- `0x41DA7CB9` TLS slot clear
+- `0x41DB9910` Lua stack/table register helper
+- `0x41DB9BE0` Lua stack/table write helper
+- `0x41DB9EB0` Lua userdata/table helper
+- `0x4200D2F0` `strstr` implementation（drop writer 使用）
+- `0x42030090` CRT floating-point math routine
+
+对应报告：`docs/CORE_FEEDBACK_COMMAND_MATH_SUPPORT_ROUND24_2026-12-31.md`。
+
+新 partial（未计入 strict）：`0x41407940`（jumptable）、`0x414B4E50`（overlap/pcode error）、`0x414DDBC0`（jumptable）。
 
 ## Round 23 新并入（27 个）
 
@@ -121,6 +145,10 @@ History matrix 2 个：
 - `0x41559570`
 - `0x41B70900`
 - `0x41B71C00`
+- `0x41615F60`
+- `0x41407940`
+- `0x414B4E50`
+- `0x414DDBC0`
 
 ## 原版源码/PDB 状态
 
