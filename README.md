@@ -31,6 +31,9 @@ Neverlose CS:GO legacy 核心（资源 **BINARY/101**）的静态逆向重建进
 - [`baseline/N1_function_universe.csv`](baseline/N1_function_universe.csv)：全映像函数索引（11767 个 CSV 起点 + 14 个已知缺失 strict 起点，合并分母 11781）。
 - [`baseline/N1_code_region_map.csv`](baseline/N1_code_region_map.csv)：按函数区间间隔 > 0x4000 聚合的 209 个代码区域。
 - [`baseline/N1_coverage_summary.md`](baseline/N1_coverage_summary.md)：覆盖率汇总与未分类目标统计。
+- [`baseline/N2_module_function_map.csv`](baseline/N2_module_function_map.csv)：321 strict + 17 pending_clean 的候选模块归类（证据与置信度列）。
+- [`baseline/N2_module_dependency_graph.md`](baseline/N2_module_dependency_graph.md)：已映射模块间的直接调用依赖与未映射目标统计。
+- [`baseline/N2_unknown_module_gaps.md`](baseline/N2_unknown_module_gaps.md)：未分类函数、模块边界风险和覆盖缺口。
 
 ## 目录
 

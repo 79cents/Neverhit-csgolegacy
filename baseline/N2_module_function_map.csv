@@ -1,0 +1,339 @@
+va,rva,size,function_status,module_id,module_name,confidence,method,evidence_description,strict_caller_count,callee_unique_count,semantic_confidence,cfile
+0x412A24C0,0x000024C0,50,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,C++ throw helper,14,1,unverified,core_2a24c0_412a24c0_deobf0.c
+0x412A25C0,0x000025C0,76,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,Pointer-vector destruction（27 rows）,2,2,unverified,core_2a25c0_412a25c0_deobf0.c
+0x412A3500,0x00003500,10,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,No-return 终止 thunk,6,1,unverified,core_2a3500_412a3500_deobf0.c
+0x412A53C0,0x000053C0,114,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,RandomFloat 动态解析包装,2,3,unverified,core_2a53c0_412a53c0_deobf0.c
+0x412A6430,0x00006430,10,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,vector 越界异常 thunk,2,1,unverified,core_2a6430_412a6430_deobf0.c
+0x412A6C90,0x00006C90,561,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Point sample bank initializer（561 rows）,1,6,unverified,core_2a6c90_412a6c90_deobf1.c
+0x412AF300,0x0000F300,10,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,失败/终止 thunk,22,1,unverified,core_2af300_412af300_deobf0.c
+0x412EA1B0,0x0004A1B0,92,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,manual override from report/callgraph evidence,vstdlib `RandomSeed` 包装,3,3,unverified,core_2ea1b0_412ea1b0_deobf0.c
+0x412F0F50,0x00050F50,315,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,manual override from report/callgraph evidence,4 字节向量插入,8,5,unverified,core_0f50_412f0f50_deobf0.c
+0x412F6F30,0x00056F30,1786,strict,M01_entry_command_event,入口/命令/事件/反馈,medium,description keyword,feedback helper,1,6,unverified,core_helper_412f6f30_deobf2.c
+0x41304340,0x00064340,446,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,manual override from report/callgraph evidence,表驱动二维变换/衰减,1,5,unverified,core_304340_41304340_deobf2.c
+0x413127E0,0x000727E0,1652,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,按槽位/全局索引解析目标实体,2,1,unverified,core_127e0_413127e0_deobf5.c
+0x413130E0,0x000730E0,207,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,实体句柄查询,20,1,unverified,core_130e0_413130e0_deobf1.c
+0x4132CAB0,0x0008CAB0,164,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Buffer/vector + Lua-stack cleanup,2,3,unverified,core_32cab0_4132cab0_deobf0.c
+0x413341E0,0x000941E0,250,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,历史索引修正,8,1,unverified,core_341e0_413341e0_deobf1.c
+0x41334340,0x00094340,135,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Lua stack/table helper,2,6,unverified,core_334340_41334340_deobf0.c
+0x41335240,0x00095240,33,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,manual override from report/callgraph evidence,指针向量追加,3,1,unverified,core_35240_41335240_deobf0.c
+0x413353E0,0x000953E0,37,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,时间谓词,1,0,unverified,core_353e0_413353e0_deobf0.c
+0x41342820,0x000A2820,273,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,0x10 元素 vector 预留/扩容,1,6,unverified,core_342820_41342820_deobf0.c
+0x41343200,0x000A3200,1857,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,历史生成/扩展,1,5,unverified,core_43200_41343200_deobf0.c
+0x41343B20,0x000A3B20,19,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,context 句柄表查询,16,0,unverified,core_43b20_41343b20_deobf0.c
+0x41343D00,0x000A3D00,1975,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,记录/矩阵向量追加与变换,2,3,unverified,core_343d00_41343d00_deobf0.c
+0x41346890,0x000A6890,10,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,失败/终止 thunk,3,1,unverified,core_346890_41346890_deobf0.c
+0x41346B50,0x000A6B50,106,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,Buffer/string cleanup helper,2,3,unverified,core_346b50_41346b50_deobf0.c
+0x41348940,0x000A8940,101,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,150 槽位匹配更新,1,0,unverified,core_348940_41348940_deobf0.c
+0x41348A60,0x000A8A60,2849,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,碰撞/角度选择辅助,1,13,unverified,core_348a60_41348a60_deobf2.c
+0x4134BAD0,0x000ABAD0,336,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,manual override from report/callgraph evidence,Object constructor/subobject copy,2,5,unverified,core_34bad0_4134bad0_deobf1.c
+0x4134E3E0,0x000AE3E0,293,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,0x38 历史容器 resize/grow,1,7,unverified,core_4e3e0_4134e3e0_deobf0.c
+0x4134E630,0x000AE630,9635,strict,M01_entry_command_event,入口/命令/事件/反馈,medium,description keyword,feedback→姿态/矩阵库应用,0,19,unverified,core_34e630_4134e630_deobf4.c
+0x41351E00,0x000B1E00,241,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,每玩家槽位范围叶子,2,1,unverified,core_51e00_41351e00_deobf1.c
+0x4135F0E0,0x000BF0E0,1037,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,历史查找/补齐,8,2,unverified,core_5f0e0_4135f0e0_deobf3.c
+0x4135F5F0,0x000BF5F0,118,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Lua 栈检查/错误辅助,4,6,unverified,core_35f5f0_4135f5f0_deobf0.c
+0x413602B0,0x000C02B0,102,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,manual override from report/callgraph evidence,vstdlib `RandomInt` 包装,3,3,unverified,core_3602b0_413602b0_deobf0.c
+0x413605B0,0x000C05B0,421,strict,M02_ragebot_antiaim,Ragebot/Anti-Aim,medium,description keyword,本地玩家到目标 yaw 角,1,6,unverified,core_605b0_413605b0_deobf1.c
+0x413609A0,0x000C09A0,770,strict,M02_ragebot_antiaim,Ragebot/Anti-Aim,medium,manual override from report/callgraph evidence,nested eligibility leaf,1,5,unverified,core_eligibility_413609a0_deobf2.c
+0x41360DE0,0x000C0DE0,61,strict,M02_ragebot_antiaim,Ragebot/Anti-Aim,high,description keyword,anti-aim 配置门控,1,1,unverified,core_60de0_41360de0_deobf0.c
+0x41360E20,0x000C0E20,887,strict,M02_ragebot_antiaim,Ragebot/Anti-Aim,medium,description keyword,inverter leaf,1,6,unverified,core_60e20_41360e20_deobf0.c
+0x413611C0,0x000C11C0,2437,strict,M02_ragebot_antiaim,Ragebot/Anti-Aim,medium,manual override from report/callgraph evidence,preparation body,1,10,unverified,core_prep_413611c0_deobf2.c
+0x41361E20,0x000C1E20,1616,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,目标点吸引/角度平滑更新,1,10,unverified,core_361e20_41361e20_deobf1.c
+0x41362A50,0x000C2A50,6460,strict,M02_ragebot_antiaim,Ragebot/Anti-Aim,medium,manual override from report/callgraph evidence,nested duck,1,6,unverified,core_nestedduck_41362a50_deobf2.c
+0x413646F0,0x000C46F0,662,strict,M02_ragebot_antiaim,Ragebot/Anti-Aim,medium,description keyword,带缓存 yaw/角度计算,1,9,unverified,core_646f0_413646f0_deobf1.c
+0x41365040,0x000C5040,2807,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,目标 handle 解析/trace 辅助,1,11,unverified,core_65040_41365040_deobf2.c
+0x41365CF0,0x000C5CF0,504,strict,M02_ragebot_antiaim,Ragebot/Anti-Aim,medium,description keyword,veto,1,1,unverified,core_65cf0_41365cf0_deobf0.c
+0x41365EF0,0x000C5EF0,574,strict,M02_ragebot_antiaim,Ragebot/Anti-Aim,medium,manual override from report/callgraph evidence,回合/拆弹条件与接口谓词门控,1,6,unverified,core_365ef0_41365ef0_deobf1.c
+0x41366790,0x000C6790,380,pending_clean,M04_game_state_entity,实体/状态/资源/时间,medium,manual classification from Round 27 call/description evidence,calls 0x41B68FE0 actor/resource query and 0x41B89800 property lookup,1,5,unverified,local_pending_clean; pseudocode/core_366790_41366790_deobf1.c
+0x41366D60,0x000C6D60,1112,strict,M02_ragebot_antiaim,Ragebot/Anti-Aim,high,description keyword,anti-aim 150 槽历史门控,1,7,unverified,core_366d60_41366d60_deobf1.c
+0x41367250,0x000C7250,18043,strict,M02_ragebot_antiaim,Ragebot/Anti-Aim,high,description keyword,anti-aim owner,1,33,unverified,core_antiaim_owner_deobf2.c
+0x4136CC20,0x000CCC20,1954,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,护甲/头盔资源谓词,1,6,unverified,core_36cc20_4136cc20_deobf2.c
+0x4136DC60,0x000CDC60,689,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,两点射线追踪并截断起点,1,2,unverified,core_6dc60_4136dc60_deobf1.c
+0x4136DF20,0x000CDF20,3603,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Point scalar（`fc_point_scalar`）,5,12,unverified,core_36df20_4136df20_deobf1.c
+0x4136F1D0,0x000CF1D0,2898,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Without-target trace（`fc_scalar_trace` secondary）,1,6,unverified,core_36f1d0_4136f1d0_deobf3.c
+0x4136FFA0,0x000CFFA0,348,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Primary trace（`fc_scalar_trace` primary）,2,1,unverified,core_36ffa0_4136ffa0_deobf1.c
+0x41370710,0x000D0710,927,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,标量因子选择,3,4,unverified,core_370710_41370710_deobf3.c
+0x41370D00,0x000D0D00,1188,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,阈值/修正计算,4,7,unverified,core_370d00_41370d00_deobf1.c
+0x413715B0,0x000D15B0,1692,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Exit finding（`fc_point_scalar_exit`）,1,3,unverified,core_3715b0_413715b0_deobf1.c
+0x41371CA0,0x000D1CA0,89,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,因子+修正 wrapper,1,2,unverified,core_371ca0_41371ca0_deobf0.c
+0x41371D00,0x000D1D00,1924,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Scalar loss（`fc_point_scalar_loss`）,1,3,unverified,core_371d00_41371d00_deobf1.c
+0x413724B0,0x000D24B0,450,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Target/point gate（`fc_point_scalar_target_gate`）,1,1,unverified,core_3724b0_413724b0_deobf0.c
+0x41372690,0x000D2690,417,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,0x30 字节记录 vector 插入,1,5,unverified,core_72690_41372690_deobf0.c
+0x41372890,0x000D2890,938,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,manual override from report/callgraph evidence,线段距离与 0x30 记录追加,1,10,unverified,core_72890_41372890_deobf2.c
+0x4137B6B0,0x000DB6B0,189,strict,M01_entry_command_event,入口/命令/事件/反馈,medium,description keyword,Aim event construction helper,5,8,unverified,core_37b6b0_4137b6b0_deobf0.c
+0x4137C3A0,0x000DC3A0,175,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,high,description keyword,Allocation/exception-path helper,2,4,unverified,core_37c3a0_4137c3a0_deobf0.c
+0x4137D0D0,0x000DD0D0,788,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,对象快照记录追加,1,9,unverified,core_37d0d0_4137d0d0_deobf1.c
+0x41382BD0,0x000E2BD0,285,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Lua stack/argument helper,2,4,unverified,core_382bd0_41382bd0_deobf0.c
+0x413833B0,0x000E33B0,125,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Lua stack/table helper,2,6,unverified,core_3833b0_413833b0_deobf0.c
+0x41394770,0x000F4770,114,strict,M01_entry_command_event,入口/命令/事件/反馈,medium,description keyword,Callback-result cleanup,2,3,unverified,core_394770_41394770_deobf0.c
+0x41395030,0x000F5030,1201,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,实体状态变化分发/缓存更新,3,8,unverified,core_395030_41395030_deobf4.c
+0x413999E0,0x000F99E0,539,strict,M01_entry_command_event,入口/命令/事件/反馈,medium,description keyword,Actor state snapshot/copy,1,2,unverified,core_3999e0_413999e0_deobf1.c
+0x41399C10,0x000F9C10,4807,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,150 槽快照字段提取/缓存写入,2,6,unverified,core_399c10_41399c10_deobf1.c
+0x4139CBE0,0x000FCBE0,724,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,manual override from report/callgraph evidence,条件浮点取值辅助,3,4,unverified,core_39cbe0_4139cbe0_deobf1.c
+0x413A0E90,0x00100E90,318,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,目标/快照字段更新,3,10,unverified,core_3a0e90_413a0e90_deobf2.c
+0x413C54C0,0x001254C0,362,pending_clean,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,manual classification from Round 27 call/description evidence,"string/format/cleanup helper; calls 0x413CFC60, 0x41DA7BE0, 0x42030751",1,3,unverified,local_pending_clean; pseudocode/core_3c54c0_413c54c0_deobf0.c
+0x413DA5D0,0x0013A5D0,366,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,0xC 字节记录 vector 插入,1,5,unverified,core_da5d0_413da5d0_deobf0.c
+0x413EEF10,0x0014EF10,885,strict,M01_entry_command_event,入口/命令/事件/反馈,medium,description keyword,事件哈希派发器,6,18,unverified,core_3eef10_413eef10_deobf0.c
+0x413F3A40,0x00153A40,124,strict,M01_entry_command_event,入口/命令/事件/反馈,medium,description keyword,反馈缓存 wrapper,2,1,unverified,core_f3a40_413f3a40_deobf0.c
+0x413F3AC0,0x00153AC0,2508,strict,M01_entry_command_event,入口/命令/事件/反馈,medium,description keyword,feedback helper,5,12,unverified,core_helper_413f3ac0_deobf3.c
+0x413F45C0,0x001545C0,87,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,源姿态库选择,2,0,unverified,core_f45c0_413f45c0_deobf0.c
+0x413F4620,0x00154620,103,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Special translation/rotation wrapper（23 rows）,1,1,unverified,core_3f4620_413f4620_deobf0.c
+0x413F4A00,0x00154A00,853,strict,M03_candidate_geometry,候选/历史/几何/矩阵,high,description keyword,Matrix adjustment（201 rows）,2,6,unverified,core_3f4a00_413f4a00_deobf0.c
+0x413F4D70,0x00154D70,4238,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,姿态/矩阵数据同步,4,8,unverified,core_3f4d70_413f4d70_deobf2.c
+0x413F6B40,0x00156B40,511,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,最近 tick 搜索辅助,2,1,unverified,core_3f6b40_413f6b40_deobf1.c
+0x413F6D50,0x00156D50,65,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,时间窗口/资格谓词,3,0,unverified,core_3f6d50_413f6d50_deobf0.c
+0x413F6DB0,0x00156DB0,33,strict,M01_entry_command_event,入口/命令/事件/反馈,medium,description keyword,feedback guard,6,0,unverified,core_helper_413f6db0_deobf0.c
+0x413F77E0,0x001577E0,1141,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,单矩阵条件标量,5,5,unverified,core_f77e0_413f77e0_deobf2.c
+0x413F8870,0x00158870,121,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,compact 缓存 wrapper,2,2,unverified,core_f8870_413f8870_deobf0.c
+0x413F89C0,0x001589C0,232,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,源/目标姿态库选择,3,3,unverified,core_f89c0_413f89c0_deobf0.c
+0x413F8AB0,0x00158AB0,1115,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,replay 快照保存,4,6,unverified,core_f8ab0_413f8ab0_deobf2.c
+0x413F9580,0x00159580,2078,strict,M03_candidate_geometry,候选/历史/几何/矩阵,high,description keyword,History reverse/ring search（498 rows）,1,5,unverified,core_3f9580_413f9580_deobf1.c
+0x413F9DD0,0x00159DD0,35,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,时间/全局基址 getter,1,0,unverified,core_3f9dd0_413f9dd0_deobf0.c
+0x413F9E00,0x00159E00,2514,strict,M03_candidate_geometry,候选/历史/几何/矩阵,high,description keyword,History selection/correction/rotation（555 rows）,2,12,unverified,core_3f9e00_413f9e00_deobf1.c
+0x413FA900,0x0015A900,8122,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,姿态矩阵/骨骼访问器变换,5,11,unverified,core_3fa900_413fa900_deobf1.c
+0x413FD8F0,0x0015D8F0,3601,strict,M01_entry_command_event,入口/命令/事件/反馈,medium,description keyword,feedback helper,1,10,unverified,core_helper_413fd8f0_deobf1.c
+0x413FE710,0x0015E710,88,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,历史环条目有效性谓词,2,0,unverified,core_3fe710_413fe710_deobf0.c
+0x413FE770,0x0015E770,448,strict,M01_entry_command_event,入口/命令/事件/反馈,medium,description keyword,feedback helper,2,4,unverified,core_feedback770_413fe770_deobf0.c
+0x413FE970,0x0015E970,4607,strict,M01_entry_command_event,入口/命令/事件/反馈,medium,description keyword,feedback reader,1,20,unverified,core_feedbackreader_413fe970_deobf2.c
+0x413FFE80,0x0015FE80,2794,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,姿态快照与矩阵库准备,1,11,unverified,core_fe80_413ffe80_deobf4.c
+0x41400BF0,0x00160BF0,484,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Ordinary window helper（120 rows）,7,2,unverified,core_400bf0_41400bf0_deobf1.c
+0x41412B40,0x00172B40,415,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,4 字节元素数组扩容,1,7,unverified,core_12b40_41412b40_deobf0.c
+0x414134A0,0x001734A0,975,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,双外部接口+实体表谓词,6,4,unverified,core_4134a0_414134a0_deobf2.c
+0x41427FA0,0x00187FA0,976,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,两个 Euler 角差值/上限,2,3,unverified,core_427fa0_41427fa0_deobf1.c
+0x41428C40,0x00188C40,577,pending_clean,M03_candidate_geometry,候选/历史/几何/矩阵,medium,manual classification from Round 27 call/description evidence,type-object token helper; calls 0x41B70940,1,1,unverified,local_pending_clean; pseudocode/core_428c40_41428c40_deobf1.c
+0x41459880,0x001B9880,112,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Lua table setup helper,2,5,unverified,core_459880_41459880_deobf0.c
+0x4146B100,0x001CB100,474,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,manual override from report/callgraph evidence,向量插值/查询原语,1,1,unverified,core_6b100_4146b100_deobf1.c
+0x4146B2E0,0x001CB2E0,9336,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,历史步进状态更新,3,8,unverified,core_6b2e0_4146b2e0_deobf4.c
+0x41473900,0x001D3900,120,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,0x170 记录 vector 析构/释放,1,3,unverified,core_473900_41473900_deobf0.c
+0x41477AF0,0x001D7AF0,1172,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,0x170 字节候选选择器,2,9,unverified,core_477af0_41477af0_deobf1.c
+0x41478390,0x001D8390,404,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Default point insertion/vector growth（136 rows）,4,5,unverified,core_478390_41478390_deobf0.c
+0x41478530,0x001D8530,2455,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,五轮矩阵复制-修正-回写,1,18,unverified,core_78530_41478530_deobf2.c
+0x41479120,0x001D9120,643,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Lua table/vector formatting helper,1,9,unverified,core_479120_41479120_deobf0.c
+0x414793D0,0x001D93D0,434,strict,M03_candidate_geometry,候选/历史/几何/矩阵,high,description keyword,candidate 预筛阈值,3,6,unverified,core_793d0_414793d0_deobf2.c
+0x4147A2A0,0x001DA2A0,8356,strict,M02_ragebot_antiaim,Ragebot/Anti-Aim,high,description keyword,aim/fire owner,1,73,unverified,core_aimfire_deobf10.c
+0x4148B150,0x001EB150,601,strict,M03_candidate_geometry,候选/历史/几何/矩阵,high,description keyword,Interval/geometry helper,2,1,unverified,core_48b150_4148b150_deobf0.c
+0x4148B3B0,0x001EB3B0,1341,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Record init/metadata gates（305 rows）,2,5,unverified,core_48b3b0_4148b3b0_deobf2.c
+0x4148BCF0,0x001EBCF0,1322,strict,M01_entry_command_event,入口/命令/事件/反馈,medium,description keyword,五组库反馈/姿态准备,1,9,unverified,core_8bcf0_4148bcf0_deobf1.c
+0x4148C480,0x001EC480,365,strict,M02_ragebot_antiaim,Ragebot/Anti-Aim,medium,manual override from report/callgraph evidence,索引/偏移修正辅助,1,6,unverified,core_48c480_4148c480_deobf2.c
+0x4148C720,0x001EC720,222,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,二次预筛入口,1,5,unverified,core_48c720_4148c720_deobf1.c
+0x4148CAE0,0x001ECAE0,4624,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,候选并行处理/目标选择入口,1,15,unverified,core_48cae0_4148cae0_deobf3.c
+0x4148E5A0,0x001EE5A0,577,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,0x170 记录搬移/移动构造,2,1,unverified,core_48e5a0_4148e5a0_deobf0.c
+0x4148E8E0,0x001EE8E0,261,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,manual override from report/callgraph evidence,Config-bit lookup helper,3,5,unverified,core_48e8e0_4148e8e0_deobf1.c
+0x4148EB00,0x001EEB00,247,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,Nested four-vector destruction（76 rows）,1,1,unverified,core_48eb00_4148eb00_deobf0.c
+0x4148EC00,0x001EEC00,830,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,manual override from report/callgraph evidence,Peek 资格/参数计算,1,8,unverified,core_48ec00_4148ec00_deobf2.c
+0x4148F180,0x001EF180,1629,pending_clean,M03_candidate_geometry,候选/历史/几何/矩阵,high,manual classification from Round 27 call/description evidence,"history/window helper; calls 0x413F6D50, 0x413F6DB0, 0x413F9E00, 0x41400BF0, 0x414F21D0",1,9,unverified,local_pending_clean; pseudocode/core_48f180_4148f180_deobf1.c
+0x4148F830,0x001EF830,2349,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,历史验证与候选综合谓词,1,16,unverified,core_48f830_4148f830_deobf2.c
+0x41490890,0x001F0890,1788,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Point policy adjustment,1,2,unverified,core_490890_41490890_deobf0.c
+0x41490FA0,0x001F0FA0,1676,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Reference-driven point generation（404 rows）,1,4,unverified,core_490fa0_41490fa0_deobf0.c
+0x41491640,0x001F1640,3217,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,状态评估与缓存更新,1,12,unverified,core_491640_41491640_deobf2.c
+0x41493C80,0x001F3C80,2872,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,候选构建/筛选器,1,16,unverified,core_493c80_41493c80_deobf3.c
+0x41494A40,0x001F4A40,467,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Successive minimum-distance filter（131 rows）,1,6,unverified,core_494a40_41494a40_deobf1.c
+0x41494D80,0x001F4D80,440,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,manual override from report/callgraph evidence,0x170 记录并行调度,2,4,unverified,core_494d80_41494d80_deobf1.c
+0x41494F90,0x001F4F90,236,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,medium,description keyword,17 参数日志包装,1,4,unverified,core_494f90_41494f90_deobf0.c
+0x414950C0,0x001F50C0,541,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,0x170 候选记录 move/copy,1,2,unverified,core_4950c0_414950c0_deobf0.c
+0x41495330,0x001F5330,1028,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Transformed-box point generation（251 rows）,1,3,unverified,core_495330_41495330_deobf0.c
+0x41495850,0x001F5850,1901,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,150 槽快照表检索/选择,1,10,unverified,core_495850_41495850_deobf3.c
+0x414961E0,0x001F61E0,306,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Fallback predicate/window call（82 rows）,1,5,unverified,core_4961e0_414961e0_deobf0.c
+0x41496430,0x001F6430,366,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Fallback selection/latest append（102 rows）,1,6,unverified,core_496430_41496430_deobf1.c
+0x414965B0,0x001F65B0,50,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,异常/失败路径 thunk,2,1,unverified,core_4965b0_414965b0_deobf0.c
+0x414965F0,0x001F65F0,362,pending_clean,M03_candidate_geometry,候选/历史/几何/矩阵,medium,manual classification from Round 27 call/description evidence,"candidate builder helper; calls 0x41493AF0, 0x414A5130, 0x41B89800",1,6,unverified,local_pending_clean; pseudocode/core_4965f0_414965f0_deobf1.c
+0x414969C0,0x001F69C0,437,strict,M02_ragebot_antiaim,Ragebot/Anti-Aim,medium,manual override from report/callgraph evidence,表标志分支/三元组输出,1,5,unverified,core_4969c0_414969c0_deobf2.c
+0x41496DB0,0x001F6DB0,3890,strict,M02_ragebot_antiaim,Ragebot/Anti-Aim,medium,description keyword,大型 combat/aimfire 状态协调器,1,26,unverified,core_496db0_41496db0_deobf4.c
+0x4149B660,0x001FB660,1683,strict,M03_candidate_geometry,候选/历史/几何/矩阵,high,description keyword,Candidate constructor（411 rows）,2,16,unverified,core_49b660_4149b660_deobf3.c
+0x4149C000,0x001FC000,1024,strict,M03_candidate_geometry,候选/历史/几何/矩阵,high,description keyword,Candidate population body（252 rows）,1,7,unverified,core_49c000_4149c000_deobf0.c
+0x4149C450,0x001FC450,596,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Endpoint point generation（154 rows）,1,2,unverified,core_49c450_4149c450_deobf0.c
+0x4149C740,0x001FC740,4840,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,普通点计算器,1,17,unverified,core_49c740_4149c740_deobf1.c
+0x4149DE20,0x001FDE20,418,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,Nested four-vector move assignment（118 rows）,1,1,unverified,core_49de20_4149de20_deobf0.c
+0x4149DFE0,0x001FDFE0,958,strict,M01_entry_command_event,入口/命令/事件/反馈,medium,description keyword,候选评分/命中组字段填充,1,6,unverified,core_9dfe0_4149dfe0_deobf1.c
+0x4149E5F0,0x001FE5F0,396,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,5 组 vector 清理,5,2,unverified,core_49e5f0_4149e5f0_deobf0.c
+0x4149E790,0x001FE790,1186,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,候选结果归约器,1,1,unverified,core_49e790_4149e790_deobf0.c
+0x4149EC50,0x001FEC50,206,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,4 字节元素 vector 重分配,1,5,unverified,core_49ec50_4149ec50_deobf0.c
+0x4149ED20,0x001FED20,910,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Scale 缩放入口,3,3,unverified,core_49ed20_4149ed20_deobf0.c
+0x4149F0B0,0x001FF0B0,2071,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Capsule helper（493-row arithmetic）,2,0,unverified,core_49f0b0_4149f0b0_deobf0.c
+0x4149F8D0,0x001FF8D0,568,strict,M03_candidate_geometry,候选/历史/几何/矩阵,high,description keyword,Fast history selection/displacement（157 rows）,1,10,unverified,core_49f8d0_4149f8d0_deobf1.c
+0x4149FB10,0x001FFB10,739,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,二维量阈值/配置谓词,1,7,unverified,core_49fb10_4149fb10_deobf2.c
+0x414A0210,0x00200210,4461,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,目标/速度向量计算与状态更新,1,13,unverified,core_4a0210_414a0210_deobf1.c
+0x414A2530,0x00202530,2422,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,候选资格/配置判定,1,10,unverified,core_4a2530_414a2530_deobf3.c
+0x414A4DA0,0x00204DA0,270,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,medium,description keyword,候选记录字段摘要/序列化,1,4,unverified,core_4a4da0_414a4da0_deobf0.c
+0x414A4EC0,0x00204EC0,532,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Growth/insertion/record moves（169 rows）,1,10,unverified,core_4a4ec0_414a4ec0_deobf0.c
+0x414A5130,0x00205130,418,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,参数阈值/几何谓词,2,1,unverified,core_4a5130_414a5130_deobf1.c
+0x414A5310,0x00205310,483,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Windowed ring collection（135 rows）,1,2,unverified,core_4a5310_414a5310_deobf1.c
+0x414A5530,0x00205530,13918,strict,M03_candidate_geometry,候选/历史/几何/矩阵,high,description keyword,per-candidate worker,0,36,unverified,core_4a5530_414a5530_deobf2.c
+0x414AB0B0,0x0020B0B0,471,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,manual override from report/callgraph evidence,Eligibility gates/raw return（91 rows）,3,6,unverified,core_4ab0b0_414ab0b0_deobf2.c
+0x414AB5D0,0x0020B5D0,297,strict,M01_entry_command_event,入口/命令/事件/反馈,medium,description keyword,candidate feedback stage,1,5,unverified,core_ab5d0_414ab5d0_deobf0.c
+0x414AB700,0x0020B700,2365,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Ordinary clone/filter/ordered output（561 rows）,1,11,unverified,core_4ab700_414ab700_deobf1.c
+0x414AC330,0x0020C330,131,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,manual override from report/callgraph evidence,Lazy client.dll signature resolver,2,3,unverified,core_4ac330_414ac330_deobf0.c
+0x414AC590,0x0020C590,153,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,配置索引/位标志选择,1,1,unverified,core_4ac590_414ac590_deobf0.c
+0x414AC630,0x0020C630,3056,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Capsule-point generation（645 rows）,1,5,unverified,core_4ac630_414ac630_deobf0.c
+0x414AE530,0x0020E530,285,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,Pointer-vector resize（100 rows）,1,7,unverified,core_4ae530_414ae530_deobf0.c
+0x414AE650,0x0020E650,286,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,0x170 元素 vector 扩容,2,6,unverified,core_4ae650_414ae650_deobf0.c
+0x414AE770,0x0020E770,13216,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,wrapper,1,18,unverified,core_wrapper_deobf2.c
+0x414B27A0,0x002127A0,376,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,几何/姿态计算辅助,1,3,unverified,core_4b27a0_414b27a0_deobf1.c
+0x414B2930,0x00212930,424,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,manual override from report/callgraph evidence,4 字节元素并行调度,3,3,unverified,core_4b2930_414b2930_deobf1.c
+0x414B2B20,0x00212B20,984,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,大型候选/回溯与角度输出,1,17,unverified,core_4b2b20_414b2b20_deobf4.c
+0x414B3FC0,0x00213FC0,591,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,Worker collision probe helper（138 rows）,1,1,unverified,core_4b3fc0_414b3fc0_deobf1.c
+0x414B4220,0x00214220,1340,strict,M03_candidate_geometry,候选/历史/几何/矩阵,high,description keyword,Candidate entry collection/filtering（349 rows）,1,12,unverified,core_4b4220_414b4220_deobf1.c
+0x414B4A30,0x00214A30,764,pending_clean,M01_entry_command_event,入口/命令/事件/反馈,medium,manual classification from Round 27 call/description evidence,event/record serializer; calls Lua APIs and 0x4145BF00,1,9,unverified,local_pending_clean; pseudocode/core_4b4a30_414b4a30_deobf0.c
+0x414B4D50,0x00214D50,144,strict,M01_entry_command_event,入口/命令/事件/反馈,high,description keyword,pending-shot 活跃谓词,1,0,unverified,core_4b4d50_414b4d50_deobf0.c
+0x414B5B00,0x00215B00,367,strict,M01_entry_command_event,入口/命令/事件/反馈,medium,manual override from report/callgraph evidence,24-byte queue append,1,5,unverified,core_vec24_414b5b00_deobf0.c
+0x414B5C80,0x00215C80,3258,strict,M02_ragebot_antiaim,Ragebot/Anti-Aim,high,description keyword,aim_ack `unregistered shot` 发射端,1,10,unverified,core_b5c80_414b5c80_deobf2.c
+0x414B6A00,0x00216A00,4860,strict,M01_entry_command_event,入口/命令/事件/反馈,medium,description keyword,feedback collector,1,3,unverified,core_feedback_414b6a00_deobf1.c
+0x414B8100,0x00218100,83,strict,M01_entry_command_event,入口/命令/事件/反馈,high,description keyword,按 ID 删除 pending-shot,1,1,unverified,core_4b8100_414b8100_deobf0.c
+0x414B8160,0x00218160,155,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,按 player/ID 查找条目,4,2,unverified,core_b8160_414b8160_deobf0.c
+0x414B8870,0x00218870,354,strict,M01_entry_command_event,入口/命令/事件/反馈,high,description keyword,pending-shot 槽插入/扩容,1,7,unverified,core_pool_8870_414b8870_deobf0.c
+0x414B8A10,0x00218A10,1891,strict,M01_entry_command_event,入口/命令/事件/反馈,high,description keyword,pending-shot 记录初始化,2,8,unverified,core_pool_8a10_414b8a10_deobf1.c
+0x414B99E0,0x002199E0,1751,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,manual override from report/callgraph evidence,向量构造/归一化辅助,2,10,unverified,core_b99e0_414b99e0_deobf3.c
+0x414BA1E0,0x0021A1E0,1741,strict,M01_entry_command_event,入口/命令/事件/反馈,high,description keyword,pending-shot producer,1,16,unverified,core_pendingshot_414ba1e0_deobf1.c
+0x414BAD30,0x0021AD30,1042,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,pair selection,1,2,unverified,core_pairselection_414bad30_deobf1.c
+0x414BB150,0x0021B150,184,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,medium,description keyword,格式化辅助,1,5,unverified,core_bb150_414bb150_deobf0.c
+0x414BB250,0x0021B250,658,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,trace/查询执行辅助,1,10,unverified,core_bb250_414bb250_deobf2.c
+0x414BB630,0x0021B630,70,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,七参数转发 wrapper,1,1,unverified,core_bb630_414bb630_deobf0.c
+0x414BB680,0x0021B680,745,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,记录尾部左移复制,6,1,unverified,core_bb680_414bb680_deobf0.c
+0x414BB980,0x0021B980,2811,strict,M02_ragebot_antiaim,Ragebot/Anti-Aim,high,description keyword,aim_ack `player death` 发射端,1,10,unverified,core_bb980_414bb980_deobf2.c
+0x414BC540,0x0021C540,831,strict,M02_ragebot_antiaim,Ragebot/Anti-Aim,high,description keyword,aim_ack `unregistered shot` 发射端,1,16,unverified,core_bc540_414bc540_deobf3.c
+0x414BE620,0x0021E620,553,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,几何结果辅助,1,2,unverified,core_be620_414be620_deobf1.c
+0x414BE850,0x0021E850,3035,strict,M02_ragebot_antiaim,Ragebot/Anti-Aim,high,description keyword,aim_ack `death` 发射端,1,10,unverified,core_be850_414be850_deobf2.c
+0x414BF4F0,0x0021F4F0,248,strict,M01_entry_command_event,入口/命令/事件/反馈,medium,description keyword,Event/record write wrapper,3,4,unverified,core_4bf4f0_414bf4f0_deobf0.c
+0x414C02F0,0x002202F0,475,strict,M03_candidate_geometry,候选/历史/几何/矩阵,high,description keyword,geometry predicate,1,0,unverified,core_geometry_414c02f0_deobf0.c
+0x414C0590,0x00220590,808,strict,M01_entry_command_event,入口/命令/事件/反馈,high,description keyword,pending-shot consumer,1,9,unverified,core_pendingconsumer_414c0590_deobf1.c
+0x414C0A50,0x00220A50,11498,strict,M01_entry_command_event,入口/命令/事件/反馈,medium,description keyword,result classifier,1,32,unverified,core_classifier_414c0a50_deobf2.c
+0x414C3840,0x00223840,2747,strict,M01_entry_command_event,入口/命令/事件/反馈,medium,description keyword,反馈收集器,2,8,unverified,core_c3840_414c3840_deobf2.c
+0x414C4A50,0x00224A50,159,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,medium,description keyword,浮点字段日志辅助,1,7,unverified,core_c4a50_414c4a50_deobf0.c
+0x414C4B20,0x00224B20,2794,strict,M01_entry_command_event,入口/命令/事件/反馈,high,description keyword,pending-shot 每 tick 主更新,0,9,unverified,core_c4b20_414c4b20_deobf2.c
+0x414C57E0,0x002257E0,542,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,范围搬移/容器删除辅助,1,4,unverified,core_c57e0_414c57e0_deobf0.c
+0x414C5BE0,0x00225BE0,19953,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,姿态矩阵批处理/快照更新,1,20,unverified,core_4c5be0_414c5be0_deobf4.c
+0x414CD770,0x0022D770,1568,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,实体运行状态/快照初始化,1,10,unverified,core_4cd770_414cd770_deobf1.c
+0x414E20F0,0x002420F0,438,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,tick 修正换算,3,2,unverified,core_e20f0_414e20f0_deobf2.c
+0x414F21D0,0x002521D0,84,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Interval condition（20 rows）,3,0,unverified,core_4f21d0_414f21d0_deobf0.c
+0x414F2240,0x00252240,111,strict,M03_candidate_geometry,候选/历史/几何/矩阵,high,description keyword,Candidate worker condition（26 rows）,4,0,unverified,core_4f2240_414f2240_deobf0.c
+0x414F2760,0x00252760,203,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,资源谓词,1,5,unverified,core_f2760_414f2760_deobf2.c
+0x414F2A50,0x00252A50,522,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,限流/时间策略,4,6,unverified,core_f2a50_414f2a50_deobf2.c
+0x414F2D80,0x00252D80,192,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,初始化时间 getter,3,6,unverified,core_f2d80_414f2d80_deobf1.c
+0x414F3560,0x00253560,834,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Primitive ray helper,1,2,unverified,core_4f3560_414f3560_deobf0.c
+0x414F62C0,0x002562C0,780,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Point-ray test,3,2,unverified,core_4f62c0_414f62c0_deobf0.c
+0x414FE0F0,0x0025E0F0,107,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,0x18 字节 trace 结果追加,1,2,unverified,core_fe0f0_414fe0f0_deobf0.c
+0x41503480,0x00263480,391,pending_clean,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,high,manual classification from Round 27 call/description evidence,allocator/vector helper; calls 0x41DA7B7C/0x4200C9A0,1,5,unverified,local_pending_clean; pseudocode/core_503480_41503480_deobf0.c
+0x4150A130,0x0026A130,779,strict,M01_entry_command_event,入口/命令/事件/反馈,high,description keyword,Command/actor helper,1,3,unverified,core_50a130_4150a130_deobf1.c
+0x4157105E,0x002D105E,3914,strict,M01_entry_command_event,入口/命令/事件/反馈,medium,description keyword,event listener,0,14,unverified,core_eventlistener_4157105e_deobf2.c
+0x415728F0,0x002D28F0,1093,pending_clean,M05_lua_runtime_io,Lua/注册/序列化/IO,medium,manual classification from Round 27 call/description evidence,Lua/object serialization helper; many Lua/runtime callees,1,19,unverified,local_pending_clean; pseudocode/core_5728f0_415728f0_deobf0.c
+0x415730C0,0x002D30C0,487,strict,M03_candidate_geometry,候选/历史/几何/矩阵,high,description keyword,Translated matrix（107 rows）,3,2,unverified,core_5730c0_415730c0_deobf0.c
+0x41573520,0x002D3520,449,strict,M03_candidate_geometry,候选/历史/几何/矩阵,high,description keyword,Angles to matrix（98 rows）,1,2,unverified,core_573520_41573520_deobf0.c
+0x41573730,0x002D3730,439,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,QAngle 归一化/夹紧,5,3,unverified,core_573730_41573730_deobf0.c
+0x41573C40,0x002D3C40,571,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,规范化角差,5,3,unverified,core_573c40_41573c40_deobf0.c
+0x41573E80,0x002D3E80,487,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,manual override from report/callgraph evidence,2D angular difference/metric,2,3,unverified,core_573e80_41573e80_deobf0.c
+0x41574070,0x002D4070,459,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Euler 转三组基向量,6,2,unverified,core_574070_41574070_deobf0.c
+0x41574990,0x002D4990,374,strict,M03_candidate_geometry,候选/历史/几何/矩阵,high,description keyword,Matrix to angles（82 rows）,1,1,unverified,core_574990_41574990_deobf0.c
+0x41574FB0,0x002D4FB0,441,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Euler 旋转辅助,1,2,unverified,core_74fb0_41574fb0_deobf0.c
+0x41575170,0x002D5170,284,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,方向向量转角度,7,1,unverified,core_575170_41575170_deobf0.c
+0x41575380,0x002D5380,180,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,Angle-to-direction vector helper,2,2,unverified,core_575380_41575380_deobf0.c
+0x41575440,0x002D5440,44,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,3×4 矩阵列写入辅助,2,0,unverified,core_575440_41575440_deobf0.c
+0x41575580,0x002D5580,259,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,矩阵整体平移,1,0,unverified,core_575580_41575580_deobf0.c
+0x41595380,0x002F5380,3695,strict,M01_entry_command_event,入口/命令/事件/反馈,high,description keyword,command update,0,57,unverified,core_command_update_deobf11.c
+0x4159F590,0x002FF590,885,strict,M01_entry_command_event,入口/命令/事件/反馈,high,description keyword,Command/event helper,1,18,unverified,core_59f590_4159f590_deobf0.c
+0x415A4C60,0x00304C60,533,strict,M02_ragebot_antiaim,Ragebot/Anti-Aim,high,description keyword,anti-aim drop 记录/token 写入,0,4,unverified,core_5a4c60_415a4c60_deobf2.c
+0x415D7C80,0x00337C80,519,pending_clean,M05_lua_runtime_io,Lua/注册/序列化/IO,medium,manual classification from Round 27 call/description evidence,Lua/logging helper; calls 0x415A8850/0x415A91D0,1,9,unverified,local_pending_clean; pseudocode/core_5d7c80_415d7c80_deobf0.c
+0x415DBE40,0x0033BE40,1067,strict,M02_ragebot_antiaim,Ragebot/Anti-Aim,high,description keyword,anti-aim drop 环境谓词,1,6,unverified,core_5dbe40_415dbe40_deobf1.c
+0x41927920,0x00687920,310,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,medium,description keyword,Member-registration visitor,1,5,unverified,core_927920_41927920_deobf0.c
+0x419951E0,0x006F51E0,578,pending_clean,M05_lua_runtime_io,Lua/注册/序列化/IO,medium,manual classification from Round 27 call/description evidence,Lua/config helper; calls 0x413C54C0 and runtime helpers,1,7,unverified,local_pending_clean; pseudocode/core_9951e0_419951e0_deobf0.c
+0x41A241F0,0x007841F0,106,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,medium,description keyword,Selector-1 writer descriptor,1,8,unverified,core_a241f0_41a241f0_deobf0.c
+0x41A39380,0x00799380,1579,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Wider writer registrar（6 variants）,0,29,unverified,core_a39380_41a39380_deobf0.c
+0x41B413A0,0x008A13A0,906,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,Object/string serialization helper,2,13,unverified,core_b413a0_41b413a0_deobf1.c
+0x41B45ED0,0x008A5ED0,35,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,Virtual index getter,5,0,unverified,core_b45ed0_41b45ed0_deobf0.c
+0x41B65AC0,0x008C5AC0,3342,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,视觉角度/碰撞快照构造,3,5,unverified,core_65ac0_41b65ac0_deobf2.c
+0x41B68870,0x008C8870,248,strict,M01_entry_command_event,入口/命令/事件/反馈,medium,description keyword,反馈参考向量构造,2,4,unverified,core_68870_41b68870_deobf2.c
+0x41B68FE0,0x008C8FE0,289,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,actor/resource 查询,16,4,unverified,core_68fe0_41b68fe0_deobf2.c
+0x41B6ABD0,0x008CABD0,133,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,实体标志谓词,9,4,unverified,core_b6abd0_41b6abd0_deobf1.c
+0x41B6C5B0,0x008CC5B0,74,strict,M04_game_state_entity,实体/状态/资源/时间,medium,manual override from report/callgraph evidence,对象类型白名单,0,0,unverified,core_b6c5b0_41b6c5b0_deobf0.c
+0x41B6C600,0x008CC600,79,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,绝对指针 thunk,1,1,unverified,core_c600_41b6c600_deobf0.c
+0x41B6C670,0x008CC670,57,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,全局状态 provider,2,2,unverified,core_b6c670_41b6c670_deobf0.c
+0x41B6C700,0x008CC700,1108,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,manual override from report/callgraph evidence,m_nForceBone/骨骼访问器平滑,2,5,unverified,core_b6c700_41b6c700_deobf1.c
+0x41B6CE80,0x008CCE80,82,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,manual override from report/callgraph evidence,间接浮点辅助,0,2,unverified,core_b6ce80_41b6ce80_deobf0.c
+0x41B6CF80,0x008CCF80,133,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,全局状态谓词,3,4,unverified,core_b6cf80_41b6cf80_deobf1.c
+0x41B6D100,0x008CD100,77,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,上下文 getter,0,1,unverified,core_6d100_41b6d100_deobf0.c
+0x41B6D170,0x008CD170,2870,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,视觉角度姿态矩阵修正,5,8,unverified,core_6d170_41b6d170_deobf2.c
+0x41B6DDC0,0x008CDDC0,144,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,实体类别谓词（0x1F）,2,5,unverified,core_b6ddc0_41b6ddc0_deobf1.c
+0x41B6FF10,0x008CFF10,967,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,actor_active/m_bAlive 谓词,5,5,unverified,core_b6ff10_41b6ff10_deobf2.c
+0x41B705A0,0x008D05A0,270,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,实体半径/近邻谓词,2,5,unverified,core_b705a0_41b705a0_deobf1.c
+0x41B70930,0x008D0930,7,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,上下文 getter,5,0,unverified,core_70930_41b70930_deobf0.c
+0x41B70940,0x008D0940,114,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,实体信息字节指针 getter,10,4,unverified,core_b70940_41b70940_deobf0.c
+0x41B70A30,0x008D0A30,2149,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,候选 relation/mode/property 谓词,5,5,unverified,core_b70a30_41b70a30_deobf1.c
+0x41B71CA0,0x008D1CA0,77,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,对象字段 getter `+0x2990`,1,1,unverified,core_b71ca0_41b71ca0_deobf0.c
+0x41B71CF0,0x008D1CF0,78,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,对象字段 getter,5,1,unverified,core_b71cf0_41b71cf0_deobf0.c
+0x41B72A10,0x008D2A10,217,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,预筛本地查询,1,1,unverified,core_b72a10_41b72a10_deobf1.c
+0x41B73790,0x008D3790,79,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,绝对指针 thunk,3,1,unverified,core_73790_41b73790_deobf0.c
+0x41B739D0,0x008D39D0,79,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,Runtime function-pointer wrapper,3,1,unverified,core_b739d0_41b739d0_deobf0.c
+0x41B73A30,0x008D3A30,15,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,全局管理器指针 getter,2,0,unverified,core_b73a30_41b73a30_deobf0.c
+0x41B74890,0x008D4890,65,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,惰性绝对指针 thunk,2,2,unverified,core_74890_41b74890_deobf0.c
+0x41B756D0,0x008D56D0,138,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,实体类别谓词（0x1F，默认真）,3,5,unverified,core_b756d0_41b756d0_deobf1.c
+0x41B75890,0x008D5890,1058,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,predicted tick 时间换算,1,5,unverified,core_75890_41b75890_deobf1.c
+0x41B77FF0,0x008D7FF0,136,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,两级容器查找,9,0,unverified,core_b77ff0_41b77ff0_deobf0.c
+0x41B7DB60,0x008DDB60,1522,pending_clean,M05_lua_runtime_io,Lua/注册/序列化/IO,medium,manual classification from Round 27 call/description evidence,object/string serialization helper,1,14,unverified,local_pending_clean; pseudocode/core_b7db60_41b7db60_deobf1.c
+0x41B7FCA0,0x008DFCA0,34,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,medium,description keyword,Filter constructor（11 rows）,8,0,unverified,core_b7fca0_41b7fca0_deobf0.c
+0x41B86230,0x008E6230,459,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,Entity array getter,1,1,unverified,core_b86230_41b86230_deobf1.c
+0x41B876B0,0x008E76B0,451,pending_clean,UNKNOWN,未分类,low,manual classification from Round 27 call/description evidence,no direct internal calls; no subsystem evidence in Round 27 summary,1,0,unverified,local_pending_clean; pseudocode/core_b876b0_41b876b0_deobf0.c
+0x41B89240,0x008E9240,152,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,medium,manual override from report/callgraph evidence,两级属性查找辅助,1,0,unverified,core_b89240_41b89240_deobf0.c
+0x41B89800,0x008E9800,65,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,medium,description keyword,Property lookup outer（31 rows）,93,1,unverified,core_b89800_41b89800_deobf0.c
+0x41B8AD90,0x008EAD90,24,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,全局接口 guard,11,0,unverified,core_b8ad90_41b8ad90_deobf0.c
+0x41BC0660,0x00920660,419,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,Diagnostic formatter/logger,36,12,unverified,core_bc0660_41bc0660_deobf0.c
+0x41BC1CF0,0x00921CF0,1412,pending_clean,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,manual classification from Round 27 call/description evidence,logger/diagnostic helper; called by 0x41BC0660,1,10,unverified,local_pending_clean; pseudocode/core_bc1cf0_41bc1cf0_deobf0.c
+0x41DA7B7C,0x00B07B7C,48,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,high,description keyword,Allocator/cookie wrapper,18,5,unverified,core_da7b7c_41da7b7c_deobf0.c
+0x41DA7BAC,0x00B07BAC,80,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,Lock/initialization wait helper,2,5,unverified,core_da7bac_41da7bac_deobf0.c
+0x41DA7BE5,0x00B07BE5,14,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,high,description keyword,Deallocator thunk,26,1,unverified,core_da7be5_41da7be5_deobf0.c
+0x41DA7BF3,0x00B07BF3,18,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,high,description keyword,Aligned deallocator thunk,6,1,unverified,core_da7bf3_41da7bf3_deobf0.c
+0x41DA7C5C,0x00B07C5C,14,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,cookie 检查/失败处理,56,1,unverified,core_da7c5c_41da7c5c_deobf0.c
+0x41DA7C6A,0x00B07C6A,79,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,high,description keyword,TLS epoch wait/acquire,104,1,unverified,core_da7c6a_41da7c6a_deobf0.c
+0x41DA7CB9,0x00B07CB9,43,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,high,description keyword,TLS slot clear,2,0,unverified,core_da7cb9_41da7cb9_deobf0.c
+0x41DA7CE4,0x00B07CE4,81,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,high,description keyword,TLS epoch publish,104,0,unverified,core_da7ce4_41da7ce4_deobf0.c
+0x41DA7E70,0x00B07E70,43,strict,M03_candidate_geometry,候选/历史/几何/矩阵,high,description keyword,Candidate stack probe（19 rows）,6,0,unverified,core_da7e70_41da7e70_deobf0.c
+0x41DA7E9B,0x00B07E9B,21,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,Lock/runtime helper,93,1,unverified,core_da7e9b_41da7e9b_deobf0.c
+0x41DA8937,0x00B08937,24,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,manual override from report/callgraph evidence,Small object clear,2,0,unverified,core_da8937_41da8937_deobf0.c
+0x41DA8AFC,0x00B08AFC,52,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,Runtime init/terminate helper,8,3,unverified,core_da8afc_41da8afc_deobf0.c
+0x41DA8C98,0x00B08C98,24,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,manual override from report/callgraph evidence,Small object clear,2,0,unverified,core_da8c98_41da8c98_deobf0.c
+0x41DA8D0D,0x00B08D0D,31,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,Terminal error helper,3,2,unverified,core_da8d0d_41da8d0d_deobf0.c
+0x41DA8DAC,0x00B08DAC,28,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,Terminal error helper,2,2,unverified,core_da8dac_41da8dac_deobf0.c
+0x41DAA472,0x00B0A472,17,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,Forwarding wrapper,8,1,unverified,core_daa472_41daa472_deobf0.c
+0x41DAA4A4,0x00B0A4A4,30,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,manual override from report/callgraph evidence,Refcount release,8,0,unverified,core_daa4a4_41daa4a4_deobf0.c
+0x41DAB660,0x00B0B660,61,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Lua type/table check helper,5,3,unverified,core_dab660_41dab660_deobf0.c
+0x41DAB870,0x00B0B870,13,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,No-return error helper,5,1,unverified,core_dab870_41dab870_deobf0.c
+0x41DAC0C0,0x00B0C0C0,31,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Lua/runtime error helper,9,2,unverified,core_dac0c0_41dac0c0_deobf0.c
+0x41DAC370,0x00B0C370,687,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Lua object/table helper,3,9,unverified,core_dac370_41dac370_deobf0.c
+0x41DB9040,0x00B19040,14,strict,M04_game_state_entity,实体/状态/资源/时间,medium,description keyword,Stack slot/count getter,7,0,unverified,core_db9040_41db9040_deobf0.c
+0x41DB9050,0x00B19050,113,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Lua stack range clear/remove,9,1,unverified,core_db9050_41db9050_deobf0.c
+0x41DB90D0,0x00B190D0,56,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Lua stack/table set helper,4,4,unverified,core_db90d0_41db90d0_deobf0.c
+0x41DB91F0,0x00B191F0,71,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Lua stack check/grow,9,1,unverified,core_db91f0_41db91f0_deobf0.c
+0x41DB9620,0x00B19620,123,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Lua table/array helper,2,3,unverified,core_db9620_41db9620_deobf0.c
+0x41DB97B0,0x00B197B0,64,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Lua number push helper,2,3,unverified,core_db97b0_41db97b0_deobf0.c
+0x41DB9910,0x00B19910,142,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Lua stack/table register helper,2,5,unverified,core_db9910_41db9910_deobf0.c
+0x41DB9B80,0x00B19B80,90,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Lua table/closure helper,3,5,unverified,core_db9b80_41db9b80_deobf0.c
+0x41DB9BE0,0x00B19BE0,74,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Lua stack/table write helper,3,5,unverified,core_db9be0_41db9be0_deobf0.c
+0x41DB9E10,0x00B19E10,157,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Lua table/stack helper,4,4,unverified,core_db9e10_41db9e10_deobf0.c
+0x41DB9EB0,0x00B19EB0,78,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Lua userdata/table helper,2,2,unverified,core_db9eb0_41db9eb0_deobf0.c
+0x41DBA520,0x00B1A520,189,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Lua value/type helper,5,0,unverified,core_dba520_41dba520_deobf0.c
+0x41DBD570,0x00B1D570,169,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Lua table lookup helper,4,7,unverified,core_dbd570_41dbd570_deobf0.c
+0x41DBD620,0x00B1D620,84,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Lua stack/record adjust helper,10,4,unverified,core_dbd620_41dbd620_deobf0.c
+0x41DBE330,0x00B1E330,154,strict,M05_lua_runtime_io,Lua/注册/序列化/IO,high,description keyword,Lua API helper,5,1,unverified,core_dbe330_41dbe330_deobf0.c
+0x41E02A10,0x00B62A10,69,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,high,description keyword,Math exception frame（21 instr / 69 bytes）,0,0,unverified,core_e02a10_41e02a10_deobf0.c
+0x41E035F0,0x00B635F0,564,pending_clean,M05_lua_runtime_io,Lua/注册/序列化/IO,medium,manual classification from Round 27 call/description evidence,Lua API helper,1,8,unverified,local_pending_clean; pseudocode/core_e035f0_41e035f0_deobf0.c
+0x41E04AB0,0x00B64AB0,517,pending_clean,M05_lua_runtime_io,Lua/注册/序列化/IO,medium,manual classification from Round 27 call/description evidence,Lua API helper,1,8,unverified,local_pending_clean; pseudocode/core_e04ab0_41e04ab0_deobf0.c
+0x41E08700,0x00B68700,553,pending_clean,M05_lua_runtime_io,Lua/注册/序列化/IO,medium,manual classification from Round 27 call/description evidence,Lua API helper,1,5,unverified,local_pending_clean; pseudocode/core_e08700_41e08700_deobf0.c
+0x4200A118,0x00D6A118,108,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,high,description keyword,MSVC C++ exception helper,9,0,unverified,core_00a118_4200a118_deobf0.c
+0x4200ACE5,0x00D6ACE5,31,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,Small buffer free/clear helper,5,1,unverified,core_00ace5_4200ace5_deobf0.c
+0x4200CF20,0x00D6CF20,346,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,内存填充（memset 类）,14,0,unverified,core_00cf20_4200cf20_deobf0.c
+0x4200D2F0,0x00D6D2F0,619,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,strstr implementation,2,0,unverified,core_00d2f0_4200d2f0_deobf0.c
+0x42025F67,0x00D85F67,44,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,high,description keyword,CRT/memory alignment helper,2,1,unverified,core_025f67_42025f67_deobf0.c
+0x42026D1B,0x00D86D1B,78,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,float 特殊值分类,19,0,unverified,core_26d1b_42026d1b_deobf0.c
+0x42028CEF,0x00D88CEF,28,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,Fastfail/terminate helper,26,2,unverified,core_028cef_42028cef_deobf0.c
+0x4202F7D0,0x00D8F7D0,10,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,manual override from report/callgraph evidence,双精度运算包装,11,3,unverified,core_2f7d0_4202f7d0_deobf0.c
+0x42030090,0x00D90090,475,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,CRT floating-point math routine,1,5,unverified,core_030090_42030090_deobf0.c
+0x42030390,0x00D90390,214,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,high,description keyword,CRT trig routine,7,2,unverified,core_030390_42030390_deobf0.c
+0x42030F40,0x00D90F40,443,pending_clean,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,high,manual classification from Round 27 call/description evidence,CRT floating-point math helper,1,4,unverified,local_pending_clean; pseudocode/core_030f40_42030f40_deobf0.c
+0x42031040,0x00D91040,10,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,manual override from report/callgraph evidence,双精度运算包装,18,3,unverified,core_31040_42031040_deobf0.c
+0x42032780,0x00D92780,528,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,high,description keyword,CRT pow routine,4,7,unverified,core_032780_42032780_deobf0.c
+0x420338D0,0x00D938D0,214,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,high,description keyword,CRT trig routine,8,2,unverified,core_0338d0_420338d0_deobf0.c
+0x42033BB0,0x00D93BB0,139,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,strlen-like routine,5,0,unverified,core_033bb0_42033bb0_deobf0.c
+0x420454D7,0x00DA54D7,500,strict,M03_candidate_geometry,候选/历史/几何/矩阵,medium,description keyword,CRT floating-point/format helper,2,1,unverified,core_0454d7_420454d7_deobf0.c
+0x420483F8,0x00DA83F8,687,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,high,description keyword,CRT sin(double) 实现,0,0,unverified,core_483f8_420483f8_deobf0.c
+0x42048809,0x00DA8809,65,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,manual override from report/callgraph evidence,第三个双精度运算包装,0,3,unverified,core_48809_42048809_deobf0.c
+0x4204884A,0x00DA884A,334,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,x87 结果/异常归一化,3,1,unverified,core_4884a_4204884a_deobf0.c
+0x420489CB,0x00DA89CB,60,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,double→x87 加载器,3,0,unverified,core_489cb_420489cb_deobf0.c
+0x42050927,0x00DB0927,60,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,x87 wrapper,2,1,unverified,core_050927_42050927_deobf0.c
+0x420509B5,0x00DB09B5,67,strict,M06_runtime_crt_infra,运行时/容器/CRT/异常/TLS,medium,description keyword,Floating exponent/classification helper,3,0,unverified,core_0509b5_420509b5_deobf0.c

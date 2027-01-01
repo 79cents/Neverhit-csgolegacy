@@ -14,6 +14,7 @@
   - `sec2 rows 323 unique 323`
 - 这 321 个函数在 Ghidra 日志中均无 `pcode error` / `decompile failed` / `overlaps instruction` / `Bad instruction` / `Could not follow`。
 - N0/N1 基线已生成：`baseline/N0_status.json`、`N0_repo_snapshot.md`、`N0_metric_reconciliation.md`、`N1_function_universe.csv`、`N1_code_region_map.csv`、`N1_unclassified_targets.csv`、`N1_coverage_summary.md`、`N0_artifact_manifest.csv`。当前函数总分母为 **11781**（`core_functions.csv` 11767 + 缺失 strict 起点 14）；17 个 Round 27 CFG-clean 输出仍为 `pending_clean`，3 个失败尝试为 `attempted_failed`，均不计入 321 strict。
+- N2 候选模块图已生成：`baseline/N2_module_function_map.csv`（338 个 CFG-clean 函数：321 strict + 17 pending_clean）、`N2_module_dependency_graph.md`、`N2_unknown_module_gaps.md`。模块边界为证据聚类，不是最终架构确认。
 
 ## Round 25-26 新并入（27 个）
 
