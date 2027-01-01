@@ -1,0 +1,11 @@
+function_va,role,entry_source,evidence,confidence,notes
+0x412A0A00,image entry stub,N27 explicit_stub,"raw disassembly: 0x412A0A0B call eax (0x44790A00); 0x412A0A24 call eax (0x43354DCB); args (base,1,0) via wrappers",high,"host entry thread target in FemboyLose entry.cpp:3"
+0x44790A00,tail helper stub,N27 explicit_stub,"raw disassembly: 0x44790A1D call eax (0x4479135C) with base,1,0",high,"part of tail R6 code"
+0x4479135C,DllMain-shaped wrapper candidate,N27 prologue_55_8bec,"checks [ebp+0xC]-1==0; if reason==1 calls 0x4479134A; returns 1; ret 0xC",high,"not symbol-confirmed DllMain; wrapper candidate"
+0x4479134A,bootstrap wrapper,N27 prologue_55_8bec,"calls 0x44791061(base), then jmp 0x447911C8",high,"two-stage Windows-version/ntdll bootstrap"
+0x44791061,OS-build-specific bootstrap A,N27 prologue_55_8bec,"calls ntdll string IAT, RtlGetVersion; builds temporary PE header at image base; load-config directory; scans ntdll code patterns by build; calls resolved routine; restores first page",high,"semantic target of resolved ntdll routine unresolved"
+0x447911C8,OS-build-specific bootstrap B,N27 prologue_55_8bec,"calls RtlGetVersion; compares build thresholds; selects ntdll code patterns; builds temporary PE header with TLS directory; calls resolved routine; restores first page",high,"semantic target of resolved ntdll routine unresolved"
+0x44791000,wildcard byte-pattern scanner,N27 function boundary helper,"parses PE SizeOfImage at [module+PE+0x50]; scans bytes with 0xff wildcard; returns match+offset or 0",high,"called by 0x44791061/0x447911C8"
+0x44791375,memcpy-like helper,N27 prologue_55_8bec,"copy loop dest/src/count; called before/after temporary PE header construction",high,"tail R6 helper"
+0x4479139A,memset-like helper,N27 prologue_55_8bec,"fills dest with byte value for count; called to zero RtlGetVersion and PE-template buffers",high,"tail R6 helper"
+0x43354DCB,obfuscated entry target,N27 explicit_stub,"called by 0x412A0A00 at 0x412A0A24 with base,1,0; obfuscated R3 code; no prologue",low,"not analyzed here; N28 class G unresolved"

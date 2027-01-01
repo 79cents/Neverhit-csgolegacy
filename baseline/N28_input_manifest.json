@@ -1,0 +1,105 @@
+{
+  "schema_version": "N28.1",
+  "task": "N28 global code entry classification and valid function boundary verification",
+  "generated_on": "2027-01-01",
+  "repository": {
+    "remote_url": "https://github.com/79cents/Neverhit-csgolegacy.git",
+    "branch": "main",
+    "local_head_at_start": "33b44d56c9fd3323dc361299bc714e3ad935a78a",
+    "github_main_at_start": "313594fbcdf5b743023016c0744745101a472cd9",
+    "baseline_tree": "ed7ba39a12865db8e1e6777b74f6c4df3ef91e28",
+    "worktree_clean_at_start": true
+  },
+  "image": {
+    "path": "D:\\nl\\neverlose_dll_analysis\\v153_resources\\res_BINARY_101.bin",
+    "bytes": 55578624,
+    "sha256": "682ce73b371349f87da6fd9365f8550e240dcdb97951e80445e70286275ad96e",
+    "base_address": "0x412A0000"
+  },
+  "n27_inputs": {
+    "N27_GLOBAL_FUNCTION_COVERAGE_MAP_2027-01-01.md": {
+      "path": "docs/N27_GLOBAL_FUNCTION_COVERAGE_MAP_2027-01-01.md",
+      "bytes": 13236,
+      "sha256": "d0656f2010ed18037650f222cf5f7eb7847f7930a385dd24405826e1abc0637d"
+    },
+    "N27_coverage_summary.json": {
+      "path": "baseline/N27_coverage_summary.json",
+      "bytes": 7543,
+      "sha256": "d027d18f113d5a267e6e9d83983f1a9fa5e29076b45ec15c7e4b09d610e94a3f"
+    },
+    "N27_function_boundaries.csv": {
+      "path": "baseline/N27_function_boundaries.csv",
+      "bytes": 3270972,
+      "sha256": "264d5751150494eda378e944126a2501b533e94f0003261d8b631b5a220684e6"
+    },
+    "N27_call_targets.csv": {
+      "path": "baseline/N27_call_targets.csv",
+      "bytes": 85339,
+      "sha256": "d3a4bc02a30cbbc140b5eee2be33d0815b8ae9f76975843bc517cc30207ebf62"
+    },
+    "N27_page_map.csv": {
+      "path": "baseline/N27_page_map.csv",
+      "bytes": 1097293,
+      "sha256": "b0f74a2092e5a28f377c364188a126e4ff51ddd088769105f351e77e0e0a2ff6"
+    },
+    "N27_image_region_map.csv": {
+      "path": "baseline/N27_image_region_map.csv",
+      "bytes": 1329,
+      "sha256": "511dba8782bbcb7a2d95111ffd07af84e1a81ff2f653585c6f340de1de407d29"
+    }
+  },
+  "n27_baseline_counts": {
+    "expanded_entry_universe": 19760,
+    "in_broad_code_region": 19756,
+    "outside_broad_code_region": 4,
+    "n1_legacy_entries": 11781,
+    "new_55_8bec_candidates": 7602,
+    "new_seh_handlers": 341,
+    "new_explicit_entry_stub": 4,
+    "new_call_target_derived": 32,
+    "strict": 321,
+    "pending_clean": 17,
+    "partial": 12,
+    "documented_secondary": 2,
+    "attempted_failed": 3,
+    "call_targets_unique": 574,
+    "call_targets_in_entry_universe": 573,
+    "call_targets_outside_image": 1,
+    "outside_addresses": [
+      "0x420E7D56",
+      "0x4220355E",
+      "0x42505D3D",
+      "0x436D05FE"
+    ],
+    "out_of_image_target": "0xBFC8F2C8"
+  },
+  "n27_consistency_checks": {
+    "image_size_matches": true,
+    "image_sha256_matches": true,
+    "n27_report_present": true,
+    "boundaries_rows_19760": true,
+    "unique_boundary_addresses_19760": true,
+    "boundary_source_counts_match": true,
+    "call_target_rows_574": true,
+    "call_targets_mapped_573": true,
+    "call_targets_outside_image_1": true,
+    "page_map_rows_13569": true,
+    "region_bytes_sum_image": true,
+    "n27_summary_strict_321": true,
+    "n27_summary_expanded_19760": true
+  },
+  "external_source_policy": {
+    "sofiettes_Neverlose_Blue_counts_mixed": false,
+    "note": "N28 classification uses the local image, N1/N27 local files, and local core_functions.csv only; no counts from sofiettes/Neverlose-Blue-cheat-reconstructed were mixed into these statistics."
+  },
+  "expected_outputs": [
+    "baseline/N28_input_manifest.json",
+    "baseline/N28_expanded_entry_ledger.csv",
+    "baseline/N28_entry_classification.csv",
+    "docs/N28_false_positive_review.md",
+    "baseline/N28_call_target_reconciliation.csv",
+    "docs/N28_classification_summary.md",
+    "docs/N28_final_report.md"
+  ],
+  "verification_status": "pass"
+}

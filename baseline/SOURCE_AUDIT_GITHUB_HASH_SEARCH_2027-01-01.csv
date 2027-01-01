@@ -1,0 +1,7 @@
+repository,commit,tree,exact_hash_matches,has_original_core_source,has_target_pdb,status,notes
+sofiettes/Neverlose-Blue-cheat-reconstructed,e7c1e41c989aadcffd11e6075ae8c728c36035fb,,63,no,no,external_semantic_projection,"explicitly analyst-authored reconstruction; not original source; existing local audit"
+shmigusi/neverlose-master,c4882a7429aaceb501c4824cc05e273ab08fa6b9,416ffba0bd5711a5b88019cf84d67f6842fb1596,1,no,no,host_loader_source,"host/client/injector/server source; nl.bin is Git LFS pointer to target SHA-256"
+ventohvh/Inhook-SCP-SL,2763a8a0a024a2fff5dc237c16b4aa413aadb238,853c7755fa7d80ef330ba546e3bd3e447f13e720,1,no,no,unrelated_game_asset_material,"SCP:SL internal menu; manifest references target hash/fonts; no target core source or PDB"
+hvhinvestor/Neverlose-crack,42e919dbec68c762eef0c32e01fab25762cd2030,48cd028034c3da94042a6efa91d86b1ce5b032cd,0,no,no,other_dll_recovery_archive,"README says recovered analysis, not original source; root RAR archives not target-verified"
+majorkadev/soufiw.nl,6b2d8e35bab8298c805de78233b7d88404c345c6,2b3efe3fbcf73e45f105d125a6652abc1b921935,0,no,no,host_loader_project,"three 55,578,624-byte nl*.bin; no neverlose PDB; Rust server PDBs unrelated; binary identity not verified"
+goncalompontes/cs2-internal,3404cc5f1d5c8494fe364d03c2df3a2c18a6eead,8f60aca160113d1cece0400bb45b3c4375f7a904,0,no,no,cs2_research_notes,"CS2 internal project; Neverlose research docs are not CS:GO legacy source/PDB"

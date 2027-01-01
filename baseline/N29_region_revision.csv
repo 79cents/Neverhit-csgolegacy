@@ -1,0 +1,12 @@
+region_id,start_va,end_va,size_bytes,class,n28_entries,new_primary_entries,new_auxiliary_entries,page_count,code_evidence_pages_primary,unknown_pages_primary,code_evidence_pages_all,unknown_pages_all
+R0_head_zero,0x412A0000,0x412A0A00,2560,ZERO,0,0,0,1,1,0,1,0
+R1_normal_code,0x412A0A00,0x42059400,14387712,CODE_BROAD,12523,10056,19584,3514,3014,500,3048,466
+R2_data_gap,0x42059400,0x4252B000,5053440,DATA_MIXED,3,0,0,1234,1,0,1,0
+R3_obfuscated_code,0x4252B000,0x43612000,17723392,CODE_BROAD,7225,2,1,4327,2764,1561,2765,1560
+R4a_zero_gap,0x43612000,0x436AF000,643072,ZERO,0,0,0,157,0,0,0,0
+R4b_obfuscated_candidate,0x436AF000,0x43864E3C,1793596,CODE_BROAD,1,306,5,438,133,302,135,300
+R4c_zero_tail,0x43864E3C,0x43865000,452,ZERO,0,0,0,1,1,0,1,0
+R5_large_zero,0x43865000,0x44790A00,15907328,ZERO,0,0,0,3884,1,0,1,0
+R6_tail_crt,0x44790A00,0x447913C8,2504,CODE_BROAD,8,0,0,2,2,0,2,0
+R7_tail_data,0x447913C8,0x447A0000,60472,DATA_MIXED,0,0,0,15,1,0,1,0
+R8_trailing_fill,0x447A0000,0x447A1000,4096,FILL,0,0,0,1,0,0,0,0
