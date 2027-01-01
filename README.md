@@ -44,6 +44,12 @@ Neverlose CS:GO legacy 核心（资源 **BINARY/101**）的静态逆向重建进
 - [`baseline/N4_interface_registry.csv`](baseline/N4_interface_registry.csv)：canonical 伪代码中的 `iRam<addr>+slot` 间接接口调用（37 组）。
 - [`baseline/N4_semantic_conflicts.md`](baseline/N4_semantic_conflicts.md)：字段语义、接口对象身份和函数边界的未确认项。
 - [`docs/N25_PROJECT_DATA_CONSISTENCY_2027-01-01.md`](docs/N25_PROJECT_DATA_CONSISTENCY_2027-01-01.md)：N25 数据一致性审计，统一 README/PROGRESS/核心报告口径并解释 294/296 与 6/10 历史差异。
+- [`docs/N26_LUA_RUNTIME_MODULE_RELATIONSHIPS_2027-01-01.md`](docs/N26_LUA_RUNTIME_MODULE_RELATIONSHIPS_2027-01-01.md)：N26 Lua/TLS/运行时模块关系报告（Round 24 的 17 个函数中聚焦 9 个，含调用边与历史标签校正）。
+- [`baseline/N26_round24_inventory.csv`](baseline/N26_round24_inventory.csv)：Round 24 全部 17 个 strict 函数的 N26 模块、直接 caller/callee 统计。
+- [`baseline/N26_lua_runtime_edges.csv`](baseline/N26_lua_runtime_edges.csv)：N26 主节点、注册上下文与入边/出边证据（含伪代码行号）。
+- [`baseline/N26_module_edges.csv`](baseline/N26_module_edges.csv)：两端模块均已知的直接调用边明细。
+- [`baseline/N26_runtime_indirect_refs.csv`](baseline/N26_runtime_indirect_refs.csv)：TLS/cookie/lock/notify 等间接或字段级证据。
+- [`baseline/N26_module_summary.json`](baseline/N26_module_summary.json)：N26 机器可读统计。
 
 ## 目录
 

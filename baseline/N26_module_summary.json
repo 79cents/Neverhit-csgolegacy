@@ -1,0 +1,90 @@
+{
+  "report": "N26 Lua/runtime module relationships",
+  "date": "2027-01-01",
+  "method": "direct func_0x calls in canonical strict/pending pseudocode; module labels assigned from call-chain and data-structure evidence, not function names",
+  "round24_total": 17,
+  "focused_round24_count": 9,
+  "primary_modules": {
+    "OTHER_ROUND24": 8,
+    "LUA": 5,
+    "RESOLVER": 1,
+    "COMMAND_BRIDGE": 1,
+    "RUNTIME": 2
+  },
+  "focused_modules": {
+    "LUA": 5,
+    "RUNTIME": 2,
+    "RESOLVER": 1,
+    "COMMAND_BRIDGE": 1
+  },
+  "assigned_node_modules": {
+    "LUA": 34,
+    "TLS": 3,
+    "RESOLVER": 1,
+    "RUNTIME": 18,
+    "COMMAND_BRIDGE": 1
+  },
+  "module_edges": [
+    {
+      "src_module": "LUA",
+      "dst_module": "LUA",
+      "call_sites": 139,
+      "unique_edges": 75
+    },
+    {
+      "src_module": "RUNTIME",
+      "dst_module": "RUNTIME",
+      "call_sites": 16,
+      "unique_edges": 13
+    },
+    {
+      "src_module": "LUA",
+      "dst_module": "RUNTIME",
+      "call_sites": 10,
+      "unique_edges": 9
+    },
+    {
+      "src_module": "COMMAND_BRIDGE",
+      "dst_module": "RUNTIME",
+      "call_sites": 9,
+      "unique_edges": 8
+    },
+    {
+      "src_module": "COMMAND_BRIDGE",
+      "dst_module": "LUA",
+      "call_sites": 5,
+      "unique_edges": 5
+    },
+    {
+      "src_module": "LUA",
+      "dst_module": "TLS",
+      "call_sites": 3,
+      "unique_edges": 3
+    },
+    {
+      "src_module": "RESOLVER",
+      "dst_module": "TLS",
+      "call_sites": 2,
+      "unique_edges": 2
+    }
+  ],
+  "unresolved_callees_primary": [
+    "0x412A3310",
+    "0x412B6250",
+    "0x41346B50",
+    "0x4134BAD0",
+    "0x415D7C80",
+    "0x41B413A0",
+    "0x41B56B00",
+    "0x41DB00F0",
+    "0x41DB9820",
+    "0x41E04F90",
+    "0x41E05930"
+  ],
+  "checks": {
+    "round24_rows": true,
+    "all_round24_strict": true,
+    "primary9_count": true,
+    "all_primary_have_pseudocode": true
+  }
+}

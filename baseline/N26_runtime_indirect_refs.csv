@@ -1,0 +1,24 @@
+src_va,src_module,kind,target_symbol,meaning_candidate,line_numbers,evidence_file,evidence_note
+0x41DA7C6A,TLS,indirect_call,_DAT_421B8CC0,lock-acquire/guard,10,core_da7c6a_41da7c6a_deobf0.c,calls indirect pointer with 0x4251853C
+0x41DA7C6A,TLS,indirect_call,_DAT_421B8F24,lock-release,15,core_da7c6a_41da7c6a_deobf0.c,calls indirect pointer with 0x4251853C
+0x41DA7C6A,TLS,tls_field_access,FS:[0x2C]+0x42518540*4+8,write _DAT_422626EC,19,core_da7c6a_41da7c6a_deobf0.c,TLS slot local epoch store
+0x41DA7C6A,TLS,direct_call_unresolved,0x41DA7D35,wait-loop leaf (no pseudocode),23,core_da7c6a_41da7c6a_deobf0.c,loop when epoch is -1
+0x41DA7CE4,TLS,indirect_call,_DAT_421B8CC0,lock-acquire/guard,10,core_da7ce4_41da7ce4_deobf0.c,locks 0x4251853C
+0x41DA7CE4,TLS,global_increment,_DAT_422626EC,epoch counter,11,core_da7ce4_41da7ce4_deobf0.c,increments epoch
+0x41DA7CE4,TLS,tls_field_access,FS:[0x2C]+0x42518540*4+8,publish epoch,13,core_da7ce4_41da7ce4_deobf0.c,stores epoch into TLS slot
+0x41DA7CE4,TLS,indirect_call,_DAT_421B8F24,lock-release,14,core_da7ce4_41da7ce4_deobf0.c,unlocks 0x4251853C
+0x41DA7CE4,TLS,indirect_call,_DAT_421B8FBC,notify/release helper,15,core_da7ce4_41da7ce4_deobf0.c,argument 0x42518538
+0x41DA7CB9,RUNTIME,indirect_call,_DAT_421B8CC0,lock-acquire/guard,8,core_da7cb9_41da7cb9_deobf0.c,locks 0x4251853C
+0x41DA7CB9,RUNTIME,pointer_write,*param_1,clear caller pointer,9,core_da7cb9_41da7cb9_deobf0.c,writes 0
+0x41DA7CB9,RUNTIME,indirect_call,_DAT_421B8F24,lock-release,10,core_da7cb9_41da7cb9_deobf0.c,unlocks 0x4251853C
+0x41DA7CB9,RUNTIME,indirect_call,_DAT_421B8FBC,notify/release helper,11,core_da7cb9_41da7cb9_deobf0.c,argument 0x42518538; no FS:[0x2C] access
+0x414AC330,RESOLVER,tls_field_access,FS:[0x2C]+0x42518540*4+8,compare with _DAT_425057FC,47,core_4ac330_414ac330_deobf0.c,conditional TLS epoch acquire
+0x414AC330,RESOLVER,global_compare,_DAT_425057FC,epoch/cache token,48,core_4ac330_414ac330_deobf0.c,"if local epoch < token, call 0x41DA7C6A"
+0x414AC330,RESOLVER,direct_call,0x412A3310,resolver call,76,core_4ac330_414ac330_deobf0.c,stores result in _DAT_425057F0
+0x414AC330,RESOLVER,indirect_call,_DAT_421B8DFC,resolve DLL handle,74,core_4ac330_414ac330_deobf0.c,argument stack string client.dll
+0x41A241F0,LUA,tls_field_access,FS:[0x2C]+0x42518540*4+8,compare with _DAT_42513880,19,core_a241f0_41a241f0_deobf0.c,Lua descriptor initializer uses TLS epoch
+0x41A241F0,LUA,global_compare,_DAT_42513880,epoch/cache token,20,core_a241f0_41a241f0_deobf0.c,calls 0x41DA7C6A when behind
+0x41A241F0,LUA,global_return,_DAT_425114D4,returned object/state,34,core_a241f0_41a241f0_deobf0.c,returns static object after init
+0x4159F590,COMMAND_BRIDGE,indirect_call,0x42500864,event listener lookup,69,core_59f590_4159f590_deobf0.c,reads listener table base
+0x4159F590,COMMAND_BRIDGE,indirect_call,(*in_stack_0000002c+8),callback dispatch,114,core_59f590_4159f590_deobf0.c,invokes callback object vtable+8
+0x4159F590,COMMAND_BRIDGE,direct_call,0x41DBD620,Lua stack helper,120,core_59f590_4159f590_deobf0.c,command/event path calls Lua stack helper
