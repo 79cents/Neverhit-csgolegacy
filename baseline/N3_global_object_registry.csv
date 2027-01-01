@@ -1,0 +1,20 @@
+address,address_kind,role_candidate,category,in_image,confidence,raw_ref_count,evidence_notes
+0x42500864,global_data,event listener lookup table base,event_dispatch,yes,high,19,"0x413EEF10 event hash dispatcher reads listener table; 19 raw 4-byte references, including 0x41343D00, 0x4137D0D0, 0x413EEF10, 0x4150A130, 0x4159F590, 0x415728F0"
+0x424F639C,global_data,global core config/controller table base,global_config,yes,medium,358,many candidate/history/Lua/config functions access _DAT_424F639C; high reference count
+0x4223F428,global_data,global core state/context base,global_state,yes,medium,212,"0x415A4C60 drop recorder, 0x415DBE40 env predicate, 0x413999E0 snapshot; fields +0x16C, +0x4D2C, +0x4D30, +0x4D34"
+0x42500648,global_data,anti-aim/drop context base,global_antiaim_context,yes,high,43,0x415A4C60/0x41365CF0 read/write +0x2AC/+0x2B0/+0x2B4
+0x42501CA4,global_pointer,window/event interface pointer,interface_adapter,yes,medium,14,0x41400BF0 and 0x413F9580 check vtable +0x34
+0x425057EC,global_data,command/aim button gate candidate,command_gate,yes,medium,8,graph notes [0x425057EC]==0 branch and usercmd buttons at [0x424B03CC]+0x30
+0x42518540,global_data,TLS slot/index global,tls_runtime,yes,high,7532,used as FS:[0x2C] index/array access throughout core
+0x42262700,global_data,stack security cookie,security_cookie,yes,high,3864,uStack_cookie = _DAT_42262700 ^ &stack in many functions
+0x424B004C,global_pointer,global manager/actor entry table base,global_manager,yes,medium,77,actor/entry indexing with 0x10940 stride and 0x41B89800 lookups
+0x424F4B18,global_data,current tick/time counter candidate,time_counter,yes,medium,115,pending-shot ctx+0x2AC and record active predicate compare _DAT_424F4B18
+0x424F4B7C,global_data,current time/window base candidate,time_window,yes,medium,91,window helper 0x41400BF0 and history/window code
+0x424F4B24,global_pointer,global vector/target position candidate,global_vector,yes,low,292,0x41494A40 distance filter reads _DAT_424F4B24 + index
+0x424B0028,global_pointer,global lookup table pointer,lookup_table,yes,medium,271,0x415DBE40 and other table lookups use _DAT_424B0028
+0x424F6398,global_pointer,candidate/point/eligibility table pointer,candidate_table,yes,medium,210,point-ray and eligibility functions access _DAT_424F6398
+0x424B03CC,global_pointer,usercmd/context object pointer candidate,global_pointer,yes,medium,178,graph notes usercmd buttons at [0x424B03CC]+0x30
+0x28F31B40,external_interface,external interface A,interface_adapter,no,medium,0,0x415DBE40 calls +0x34
+0x28F31AD8,external_interface,external interface B,interface_adapter,no,medium,0,0x415DBE40 calls +0x34
+0x2E19BBE8,external_interface,external interface C,interface_adapter,no,medium,0,0x415DBE40 calls +0x34
+0x2E18D9F8,external_interface,external interface D (time/query),interface_adapter,no,medium,0,0x41400BF0 calls +0x30

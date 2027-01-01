@@ -34,6 +34,9 @@ Neverlose CS:GO legacy 核心（资源 **BINARY/101**）的静态逆向重建进
 - [`baseline/N2_module_function_map.csv`](baseline/N2_module_function_map.csv)：321 strict + 17 pending_clean 的候选模块归类（证据与置信度列）。
 - [`baseline/N2_module_dependency_graph.md`](baseline/N2_module_dependency_graph.md)：已映射模块间的直接调用依赖与未映射目标统计。
 - [`baseline/N2_unknown_module_gaps.md`](baseline/N2_unknown_module_gaps.md)：未分类函数、模块边界风险和覆盖缺口。
+- [`baseline/N3_lifecycle_map.md`](baseline/N3_lifecycle_map.md)：command/event/Lua/TLS/runtime 生命周期静态证据链与缺口。
+- [`baseline/N3_global_object_registry.csv`](baseline/N3_global_object_registry.csv)：全局对象/接口候选、引用次数与证据。
+- [`baseline/N3_callback_registration_map.csv`](baseline/N3_callback_registration_map.csv)：command/event/Lua 注册与派发锚点及直接调用证据。
 
 ## 目录
 
