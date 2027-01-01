@@ -1,0 +1,172 @@
+{
+  "report": "N28 global architecture integration",
+  "date": "2027-01-01",
+  "image": {
+    "sha256": "682ce73b371349f87da6fd9365f8550e240dcdb97951e80445e70286275ad96e",
+    "bytes": 55578624,
+    "base": "0x412A0000"
+  },
+  "authority": {
+    "status_counts": "N0/N25 legacy counts: strict 321 / pending_clean 17 / partial 12 / documented_secondary 2 / attempted_failed 3 / N1 unanalyzed 11,426",
+    "coverage_denominator": "N27: expanded code-entry 19,760; broad code regions 32,113,608 bytes; code-evidence 4,828 pages / 19,775,488 bytes; unknown 3,013 pages / 12,341,248 bytes",
+    "runtime_labels": "N26 supersedes N3 for 0x41DA7BAC/0x41DA7CB9/0x41DA7C5C/0x41DA7B7C/0x41DA7E9B",
+    "entry_stubs": "N27 extends N3 startup evidence with 0x412A0A00/0x44790A00/0x4479135C/0x43354DCB; full lifecycle remains open",
+    "fields_interfaces": "N4 candidate field/interface registries; unresolved fields/interfaces remain open"
+  },
+  "layers": [
+    {
+      "layer_id": "L0_startup",
+      "layer_name": "Startup / Entry stubs",
+      "anchor_functions": "0x412A0A00;0x44790A00;0x43354DCB;0x4479135C;0x4479134A",
+      "n2_module": "",
+      "n2_function_count": 0,
+      "linked_layers": "L1_command_event",
+      "evidence_sources": "N27 entry stub raw disassembly; FemboyLose entry.cpp:3",
+      "coverage_note": "R6 tail CRT 8 entries; explicit 0x412A0A00/0x412A1000/0x43354DCB; full export/shutdown chain not found",
+      "confidence": "medium",
+      "open_issues": "I04"
+    },
+    {
+      "layer_id": "L1_command_event",
+      "layer_name": "Command / Event / Feedback",
+      "anchor_functions": "0x415AB8E0;0x41595380;0x4157105E;0x413EEF10;0x414B6A00;0x42500864",
+      "n2_module": "M01_entry_command_event",
+      "n2_function_count": 33,
+      "linked_layers": "L0_startup;L2_aimfire;L5_lua",
+      "evidence_sources": "N3 lifecycle; N26 command bridge; N27 entry map",
+      "coverage_note": "33 N2 functions; event listener registration caller and command storage owner unresolved",
+      "confidence": "medium",
+      "open_issues": "I05;I06"
+    },
+    {
+      "layer_id": "L2_aimfire",
+      "layer_name": "Ragebot aim/fire and anti-aim",
+      "anchor_functions": "0x414AE770;0x4147A2A0;0x41367250;0x41365CF0",
+      "n2_module": "M02_ragebot_antiaim",
+      "n2_function_count": 21,
+      "linked_layers": "L1_command_event;L3_candidate;L4_state",
+      "evidence_sources": "N2 dependency graph; N3 command chain; N4 candidate/pending-shot records",
+      "coverage_note": "21 N2 functions; core owner chain present, semantic fields still partial",
+      "confidence": "medium",
+      "open_issues": "I07;I08"
+    },
+    {
+      "layer_id": "L3_candidate",
+      "layer_name": "Candidate / Geometry / Matrix",
+      "anchor_functions": "0x41493C80;0x41477AF0;0x414BA1E0;0x414C0A50;0x414C0590",
+      "n2_module": "M03_candidate_geometry",
+      "n2_function_count": 113,
+      "linked_layers": "L2_aimfire;L4_state;L1_command_event",
+      "evidence_sources": "N2 graph; N4 candidate_record 0x170 / point_record 0x50 / pending_shot 0xF1A0; N3 feedback",
+      "coverage_note": "113 N2 functions; largest direct call edge M03→M06 (1,074 call sites)",
+      "confidence": "medium",
+      "open_issues": "I07;I08;I11;I12"
+    },
+    {
+      "layer_id": "L4_state",
+      "layer_name": "Game state / Entity / Resource",
+      "anchor_functions": "actor/entity/context/snapshot/resource helpers",
+      "n2_module": "M04_game_state_entity",
+      "n2_function_count": 50,
+      "linked_layers": "L2_aimfire;L3_candidate;L5_lua",
+      "evidence_sources": "N2 module map; N4 global_core_state 0x4223F428; N3 global objects",
+      "coverage_note": "50 N2 functions; many fields/global slots remain candidate; N4 fields low/medium confidence",
+      "confidence": "medium-low",
+      "open_issues": "I07;I08"
+    },
+    {
+      "layer_id": "L5_lua",
+      "layer_name": "Lua / Registration / Serialization",
+      "anchor_functions": "0x419F7C80;0x41A39380;0x41927920;0x41A241F0;0x41459880;0x41DB9910;0x41DB9BE0;0x41DB9EB0",
+      "n2_module": "M05_lua_runtime_io",
+      "n2_function_count": 41,
+      "linked_layers": "L1_command_event;L6_runtime_tls",
+      "evidence_sources": "N3 registration chain; N26 Lua/runtime report; N26 5 primary LUA nodes",
+      "coverage_note": "41 N2 functions + N26 context; Lua stack/TValue evidence strong locally; 0x419F7C80 still noncanonical",
+      "confidence": "medium-high (local)",
+      "open_issues": "I09;I16"
+    },
+    {
+      "layer_id": "L6_runtime_tls",
+      "layer_name": "Runtime / CRT / TLS / Allocator",
+      "anchor_functions": "0x41DA7C6A;0x41DA7CE4;0x41DA7E9B;0x414AC330;0x41DA7BAC;0x41DA7CB9;0x41DA7C5C",
+      "n2_module": "M06_runtime_crt_infra",
+      "n2_function_count": 79,
+      "linked_layers": "L1_command_event;L5_lua",
+      "evidence_sources": "N3 TLS primitives; N26 focused runtime report; N27 entry coverage",
+      "coverage_note": "79 N2 functions + N26 context; TLS epoch consumers confirmed; thread/exit lifecycle still open",
+      "confidence": "medium",
+      "open_issues": "I10;I13"
+    },
+    {
+      "layer_id": "L7_obfuscated_unknown",
+      "layer_name": "Obfuscated / Unknown / Unanalyzed",
+      "anchor_functions": "R3_obfuscated_code;UNKNOWN_IN_BROAD_CODE",
+      "n2_module": "UNKNOWN",
+      "n2_function_count": 1,
+      "linked_layers": "L0_startup",
+      "evidence_sources": "N27 region/page map; N2 UNKNOWN module 0x41B876B0",
+      "coverage_note": "R3 17,723,392 bytes; 7,000 N1 + 225 new entries; 0 strict; broad code unknown 3,013 pages / 12,341,248 bytes",
+      "confidence": "low",
+      "open_issues": "I01;I02;I03;I14"
+    }
+  ],
+  "layer_count": 8,
+  "n2_module_counts": {
+    "M06_runtime_crt_infra": 79,
+    "M03_candidate_geometry": 113,
+    "M01_entry_command_event": 33,
+    "M04_game_state_entity": 50,
+    "M05_lua_runtime_io": 41,
+    "M02_ragebot_antiaim": 21,
+    "UNKNOWN": 1
+  },
+  "n2_module_coverage": 0.017105263157894738,
+  "n2_call_graph": {
+    "mapped_call_sites": 5441,
+    "module_edges": 33,
+    "unmapped_targets": 243,
+    "unmapped_call_sites": 413
+  },
+  "n26": {
+    "round24_total": 17,
+    "focused": 9,
+    "lua_nodes": 5,
+    "module_edges": 7
+  },
+  "n27": {
+    "page_count": 13569,
+    "broad_code_region_bytes": 32113608,
+    "code_evidence_pages": 4828,
+    "code_evidence_page_bytes": 19775488,
+    "unknown_in_broad_pages": 3013,
+    "unknown_in_broad_bytes": 12341248,
+    "expanded_entries": 19760,
+    "legacy_n1_entries": 11781,
+    "strict_entries": 321,
+    "strict_ratio_expanded": 0.01624493927125506,
+    "strict_body_bytes": 354486,
+    "strict_body_over_broad": 0.011038498072219105,
+    "strict_body_over_code_pages": 0.017925524770867854
+  },
+  "n3_globals": 19,
+  "n3_callbacks": 8,
+  "n4_fields": 52,
+  "n4_interfaces": 37,
+  "open_issues": {
+    "count": 16,
+    "priority_counts": {
+      "P0": 3,
+      "P1": 6,
+      "P2": 7
+    }
+  },
+  "checks": {
+    "layers_8": true,
+    "open_issues_16": true,
+    "n2_rows_338": true,
+    "n3_globals_19": true,
+    "n4_fields_52": true,
+    "n4_interfaces_37": true
+  }
+}

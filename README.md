@@ -58,6 +58,12 @@ Neverlose CS:GO legacy 核心（资源 **BINARY/101**）的静态逆向重建进
 - [`baseline/N27_call_targets.csv`](baseline/N27_call_targets.csv)：574 个 canonical 直接调用目标及其 N27 入口映射。
 - [`baseline/N27_unknown_regions.csv`](baseline/N27_unknown_regions.csv)：919 个未知页段，共 3,013 页 / 12,341,248 字节。
 - [`baseline/N27_coverage_summary.json`](baseline/N27_coverage_summary.json)：N27 覆盖率与分母的机器可读汇总。
+- [`docs/N28_GLOBAL_ARCHITECTURE_2027-01-01.md`](docs/N28_GLOBAL_ARCHITECTURE_2027-01-01.md)：N28 全局架构整合；统一 N0-N4、N25-N27 的状态、模块、入口、TLS、字段/接口口径。
+- [`docs/N28_global_architecture.svg`](docs/N28_global_architecture.svg)：N28 全局架构图（分层、主要调用链、全局对象和覆盖摘要）。
+- [`baseline/N28_architecture_layers.csv`](baseline/N28_architecture_layers.csv)：L0-L7 架构层与 N2 模块数。
+- [`baseline/N28_architecture_edges.csv`](baseline/N28_architecture_edges.csv)：44 条跨层代表边及证据。
+- [`baseline/N28_open_issues.csv`](baseline/N28_open_issues.csv)：16 项未解决问题（P0 3 / P1 6 / P2 7）。
+- [`baseline/N28_summary.json`](baseline/N28_summary.json)：N28 机器可读汇总。
 
 ## 目录
 

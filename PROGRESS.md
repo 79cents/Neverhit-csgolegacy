@@ -23,6 +23,7 @@
 - N25 项目数据一致性审计已生成：`docs/N25_PROJECT_DATA_CONSISTENCY_2027-01-01.md`；README、PROGRESS、canonical graph 统一采用 `baseline/N0_status.json` 的 strict 321 / partial 12 / pending_clean 17 / secondary 2 / attempted_failed 3 / universe 11,781 口径；294/296 为 section 5 与 section 2 的表格范围差异，6/10 分别为初始备份与报告快照的历史 partial 数，当前为 12。
 - N26 Lua 与运行时模块关系报告已生成：`docs/N26_LUA_RUNTIME_MODULE_RELATIONSHIPS_2027-01-01.md` 及 `baseline/N26_*` 证据表。Round 24 的 17 个 strict 函数中聚焦 9 个（LUA 栈/表 5、lazy resolver 1、command/Lua bridge 1、runtime 2）；确认 Lua registrar→栈节点、Lua initializer/lazy resolver→TLS epoch、command update→command bridge→Lua stack helper 等直接调用链。`0x41DA7BAC` 降级为分配重试门候选，`0x41DA7CB9` 降级为锁保护指针重置，`0x41DA7C5C` 确认是 stack-cookie/failfast 而非 TLS。
 - N27 全局函数覆盖地图已生成：`docs/N27_GLOBAL_FUNCTION_COVERAGE_MAP_2027-01-01.md` 与 `baseline/N27_*`。原始映像 55,578,624 字节 / 13,569 个 4KB 页；N1 legacy 11,781 不完整，按 prologue/SEH/entry/call-target 扫描新增 7,979 个代码入口，N27 expanded 为 19,760。broad code regions 32,113,608 字节；code-evidence 4,828 页 / 19,775,488 字节；未知 3,013 页 / 12,341,248 字节。strict 321 对 expanded 为 1.62%；strict body 354,486 字节对 broad regions 为 1.10%、对 code-evidence pages 为 1.79%。`0x412A0A00` 入口 stub、`0x44790A00`、`0x4479135C`、`0x43354DCB` 及尾部 CRT 区已纳入边界图。
+- N28 全局架构整合已生成：`docs/N28_GLOBAL_ARCHITECTURE_2027-01-01.md`、`docs/N28_global_architecture.svg` 与 `baseline/N28_*`。统一 L0-L7 分层、44 条代表边、16 项未解决问题；明确 N25/N0 为 legacy 状态计数、N27 为覆盖分母、N26 对 N3 运行时标签的校正；N2 模块覆盖 338/19,760 = 1.71%。P0 为 N1 不完整、3,013 页未知区、R3 7,225 个混淆入口无 strict 语义。
 
 ## Round 25-26 新并入（27 个）
 
@@ -185,6 +186,7 @@ History matrix 2 个：
 
 ## 继续工作建议
 
-1. N28：以 N27 的 19,760 个 code-entry 候选、broad code regions 和未知区域索引为输入，整合已有调用图、对象关系、初始化和模块资料，形成全局架构图和未解决问题清单。
-2. 继续按 N27 的最大未知区（U0104/U0211/U0205 等）补入口/调用目标，不把未知区直接当数据。
-3. 继续检索原版源码/PDB，但只把验证过的材料当作原码。
+1. 按 N28 P0 执行：优先补 N27 的 U0104/U0211/U0205 未知区入口与调用目标；R3 混淆区只做可达性/入口/调用目标索引。
+2. 统一使用 N27 expanded 19,760 入口分母与 legacy N1 11,781 双口径；任何新报告都同时标注 broad code regions 和 unknown 比例。
+3. 继续处理 N28 P1：启动/关停链、event listener 注册、command storage、N4 字段/interface 对象、TLS 线程生命周期。
+4. 继续检索原版源码/PDB，但只把验证过的材料当作原码。

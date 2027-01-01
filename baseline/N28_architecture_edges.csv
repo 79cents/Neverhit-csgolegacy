@@ -1,0 +1,45 @@
+edge_id,src_va,dst_va,relation,source_layer,target_layer,evidence,confidence
+E001,0x412A0A00,0x44790A00,entry_call,L0_startup,L0_startup,N27 raw entry stub: 0x412A0A0B call eax (eax=0x44790A00),high
+E002,0x412A0A00,0x43354DCB,entry_call,L0_startup,L7_obfuscated_unknown,"N27 raw entry stub: 0x412A0A24 call eax (eax=0x43354DCB); args (base,1,0)",medium
+E003,0x44790A00,0x4479135C,entry_call,L0_startup,L0_startup,N27 raw tail stub: 0x44790A1D call eax (eax=0x4479135C),high
+E004,0x4479135C,0x4479134A,entry_call,L0_startup,L0_startup,N27 tail DllMain-shaped wrapper: 0x44791368 call 0x4479134A when reason-1==0,high
+E005,0x4479134A,0x44791061,call,L0_startup,L0_startup,N27 raw disassembly: 0x44791350 call 0x44791061,high
+E006,0x4479134A,0x447911C8,tail_jump,L0_startup,L0_startup,N27 raw disassembly: 0x44791357 jmp 0x447911C8,high
+E007,0x415AB8E0,0x41595380,call,L1_command_event,L1_command_event,N3: call at 0x415AB8ED; 0x415AB8E0 is Blue command shim (non-strict),medium
+E008,0x41595380,0x413611C0,call,L1_command_event,L2_aimfire,N3: call at 0x41596925 (preparation body),high
+E009,0x41595380,0x414AE770,call,L1_command_event,L2_aimfire,N3: call at 0x41596A8D (combat wrapper),high
+E010,0x41595380,0x41367250,call,L1_command_event,L2_aimfire,N3: call at 0x41596AB4 (anti-aim owner),high
+E011,0x41595380,0x4159F590,call,L1_command_event,L1_command_event,N3/N26: call at 0x41596EA3 (command/event helper),high
+E012,0x414AE770,0x4147A2A0,call,L2_aimfire,L2_aimfire,N3: call at 0x414AEDFA (aim/fire owner),high
+E013,0x4147A2A0,0x41493C80,call,L2_aimfire,L3_candidate,N3/N2: aim/fire owner calls candidate builder,high
+E014,0x4147A2A0,0x41477AF0,call,L2_aimfire,L3_candidate,N3/N2: aim/fire owner calls target selector,high
+E015,0x4147A2A0,0x414BA1E0,call,L2_aimfire,L3_candidate,N3/N2: aim/fire owner calls pending-shot producer,high
+E016,0x4157105E,0x414B6A00,call,L1_command_event,L1_command_event,N3: call at 0x4157105E (event listener -> feedback collector),high
+E017,0x414B5C80,0x413EEF10,call,L3_candidate,L1_command_event,N3: aim_ack unregistered shot emitter -> event dispatcher,high
+E018,0x414BB980,0x413EEF10,call,L3_candidate,L1_command_event,N3: aim_ack player death emitter -> event dispatcher,high
+E019,0x414BC540,0x413EEF10,call,L3_candidate,L1_command_event,N3: aim_ack unregistered shot emitter -> event dispatcher,high
+E020,0x414BE850,0x413EEF10,call,L3_candidate,L1_command_event,N3: aim_ack death emitter -> event dispatcher,high
+E021,0x414C0A50,0x413EEF10,call,L3_candidate,L1_command_event,N3: aim_ack result classifier -> event dispatcher,high
+E022,0x413EEF10,0x42500864,global_table_read,L1_command_event,L1_command_event,N3: event hash dispatcher reads listener table 0x42500864,high
+E023,0x4159F590,0x41DBD620,call,L1_command_event,L5_lua,N26: command/event bridge calls Lua stack helper 0x41DBD620,high
+E024,0x419F7C80,0x41A39380,call,L5_lua,L5_lua,N3: 6 call sites 0x419F7FFE..0x419F8043; 0x419F7C80 noncanonical,medium
+E025,0x41A39380,0x41A241F0,call,L5_lua,L5_lua,N3: call at 0x41A393CA,high
+E026,0x41A39380,0x41927920,call,L5_lua,L5_lua,N3: call at 0x41A396DA,high
+E027,0x41A39380,0x41459880,call,L5_lua,L5_lua,N26: 6 call sites in Lua registrar,high
+E028,0x41A39380,0x41DB9EB0,call,L5_lua,L5_lua,N26: 7 call sites in Lua registrar,high
+E029,0x41927920,0x41459880,call,L5_lua,L5_lua,N26: 2 call sites (metatable branch),high
+E030,0x41927920,0x41DB9910,call,L5_lua,L5_lua,N26: 2 call sites (metatable branch),high
+E031,0x41927920,0x41DB9EB0,call,L5_lua,L5_lua,N26: 2 call sites (metatable branch),high
+E032,0x41A241F0,0x41DA7C6A,tls_epoch_call,L5_lua,L6_runtime_tls,N26: lazy initializer calls TLS epoch wait/acquire,high
+E033,0x41A241F0,0x41DA7CE4,tls_epoch_call,L5_lua,L6_runtime_tls,N26: lazy initializer calls TLS epoch publish,high
+E034,0x41A241F0,0x41DA7E9B,call,L5_lua,L6_runtime_tls,N26: lazy initializer calls 0x41DA7E9B,high
+E035,0x414AC330,0x41DA7C6A,tls_epoch_call,L6_runtime_tls,L6_runtime_tls,N26: lazy client.dll resolver uses TLS epoch wait/acquire,high
+E036,0x414AC330,0x41DA7CE4,tls_epoch_call,L6_runtime_tls,L6_runtime_tls,N26: lazy client.dll resolver uses TLS epoch publish,high
+E037,0x41342820,0x41DA7BAC,call,L6_runtime_tls,L6_runtime_tls,N26: 0x50-stride vector grow calls alloc retry gate,high
+E038,0x414B8870,0x41DA7BAC,call,L6_runtime_tls,L6_runtime_tls,N26: 0xF1A0-stride pool grow calls alloc retry gate,high
+E039,0x41DA7C6A,0x42518540,global_tls_access,L6_runtime_tls,L6_runtime_tls,N26: uses FS:[0x2C] TLS-style global 0x42518540,high
+E040,0x41DA7CE4,0x42518540,global_tls_access,L6_runtime_tls,L6_runtime_tls,N26: uses FS:[0x2C] TLS-style global 0x42518540,high
+E041,0x41DA7CB9,0x4251853C,indirect_lock_access,L6_runtime_tls,L6_runtime_tls,N26: lock-protected pointer reset via 0x421B8CC0/0x421B8F24; no FS:[0x2C] access,medium
+E042,0x41DA7BAC,0x42025D15,call,L6_runtime_tls,L6_runtime_tls,N26: alloc retry gate loops on 0x42025D15,high
+E043,0x41DA7BAC,0x42025F67,call,L6_runtime_tls,L6_runtime_tls,N26: alloc retry gate loops on 0x42025F67,high
+E044,0x41DA7C5C,0x42262700,cookie_compare,L6_runtime_tls,L6_runtime_tls,"N26: stack-cookie/failfast check, not TLS",high

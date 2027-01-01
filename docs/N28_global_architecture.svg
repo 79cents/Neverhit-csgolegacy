@@ -1,0 +1,258 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1320" viewBox="0 0 1700 1320">
+<defs>
+<marker id="arr0" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><polygon points="0 0, 9 3, 0 6" fill="#333333"/></marker>
+<marker id="arr1" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><polygon points="0 0, 9 3, 0 6" fill="#1565c0"/></marker>
+<marker id="arr2" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><polygon points="0 0, 9 3, 0 6" fill="#2e7d32"/></marker>
+<marker id="arr3" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><polygon points="0 0, 9 3, 0 6" fill="#7b1fa2"/></marker>
+<marker id="arr4" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><polygon points="0 0, 9 3, 0 6" fill="#c62828"/></marker>
+<marker id="arr5" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><polygon points="0 0, 9 3, 0 6" fill="#ef6c00"/></marker>
+<marker id="arr6" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><polygon points="0 0, 9 3, 0 6" fill="#888888"/></marker>
+</defs>
+<rect width="1700" height="1320" fill="#ffffff"/>
+<text x="24" y="34" font-family="Arial" font-size="23" font-weight="bold" fill="#111">Neverlose CS:GO legacy - N28 Global Architecture</text>
+<text x="24" y="58" font-family="Arial" font-size="13" fill="#444">Resource 101 | 55,578,624 bytes | base 0x412A0000 | static evidence only | N27 coverage denominator</text>
+<rect x="20" y="70" width="1660" height="120" rx="8" fill="#f7fbff" stroke="#d0d0d0"/>
+<text x="30" y="88" font-family="Arial" font-size="13" font-weight="bold" fill="#555">L0 Startup / entry stubs</text>
+<rect x="20" y="200" width="1660" height="215" rx="8" fill="#f0f8ff" stroke="#d0d0d0"/>
+<text x="30" y="218" font-family="Arial" font-size="13" font-weight="bold" fill="#555">L1 Command / event / feedback</text>
+<rect x="20" y="420" width="1660" height="240" rx="8" fill="#fff8f8" stroke="#d0d0d0"/>
+<text x="30" y="438" font-family="Arial" font-size="13" font-weight="bold" fill="#555">L2/L3 Aim-fire / anti-aim / candidate</text>
+<rect x="20" y="665" width="1660" height="200" rx="8" fill="#faf5ff" stroke="#d0d0d0"/>
+<text x="30" y="683" font-family="Arial" font-size="13" font-weight="bold" fill="#555">L5 Lua / registration</text>
+<rect x="20" y="875" width="1660" height="235" rx="8" fill="#f7f7f7" stroke="#d0d0d0"/>
+<text x="30" y="893" font-family="Arial" font-size="13" font-weight="bold" fill="#555">L6 Runtime / TLS / allocator / CRT</text>
+<rect x="40" y="100" width="260" height="62" rx="7" fill="#fff4e6" stroke="#555" stroke-width="1.5"/>
+<text x="170.0" y="122" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x412A0A00 entry stub</text>
+<text x="170.0" y="142" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">FemboyLose winver_entry_point</text>
+<rect x="330" y="100" width="260" height="62" rx="7" fill="#fff4e6" stroke="#555" stroke-width="1.5"/>
+<text x="460.0" y="122" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x44790A00 tail stub</text>
+<text x="460.0" y="142" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">calls 0x4479135C(base,1,0)</text>
+<rect x="620" y="100" width="260" height="62" rx="7" fill="#ffe0b2" stroke="#999" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="750.0" y="122" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x43354DCB obfuscated entry</text>
+<text x="750.0" y="142" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">called with (base,1,0)</text>
+<rect x="910" y="100" width="260" height="62" rx="7" fill="#fff4e6" stroke="#555" stroke-width="1.5"/>
+<text x="1040.0" y="122" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x4479135C</text>
+<text x="1040.0" y="142" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">DllMain-shaped wrapper candidate</text>
+<rect x="1200" y="100" width="260" height="62" rx="7" fill="#fff4e6" stroke="#555" stroke-width="1.5"/>
+<text x="1330.0" y="122" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x4479134A -&gt; tail CRT</text>
+<text x="1330.0" y="142" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">0x44791061 / 0x447911C8</text>
+<path d="M 300,131 L 330,131" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="293" y="112" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="315" y="124" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">call</text>
+<path d="M 300,140 L 620,140" fill="none" stroke="#ef6c00" stroke-width="1.8" marker-end="url(#arr5)"/>
+<rect x="438" y="122" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="460" y="134" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">call eax</text>
+<path d="M 590,131 L 910,131" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="728" y="112" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="750" y="124" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">call eax</text>
+<path d="M 1170,131 L 1200,131" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="1163" y="112" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="1185" y="124" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">call</text>
+<rect x="40" y="230" width="260" height="62" rx="7" fill="#e8f3ff" stroke="#999" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="170.0" y="252" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x415AB8E0 command shim</text>
+<text x="170.0" y="272" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">Blue source projection; non-strict</text>
+<rect x="330" y="230" width="260" height="62" rx="7" fill="#e8f3ff" stroke="#555" stroke-width="1.5"/>
+<text x="460.0" y="252" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x41595380 command update</text>
+<text x="460.0" y="272" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">preparation / aim-fire / anti-aim / bridge</text>
+<rect x="620" y="230" width="260" height="62" rx="7" fill="#e8f3ff" stroke="#555" stroke-width="1.5"/>
+<text x="750.0" y="252" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x4159F590 command/event bridge</text>
+<text x="750.0" y="272" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">-&gt; 0x41DBD620 Lua stack helper</text>
+<rect x="910" y="230" width="260" height="62" rx="7" fill="#e8f3ff" stroke="#555" stroke-width="1.5"/>
+<text x="1040.0" y="252" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x4157105E event listener</text>
+<text x="1040.0" y="272" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">-&gt; feedback collector</text>
+<rect x="1200" y="230" width="260" height="62" rx="7" fill="#e8f3ff" stroke="#555" stroke-width="1.5"/>
+<text x="1330.0" y="252" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x414B6A00 feedback collector</text>
+<text x="1330.0" y="272" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">24-byte queue; string length</text>
+<rect x="910" y="320" width="260" height="62" rx="7" fill="#e8f3ff" stroke="#555" stroke-width="1.5"/>
+<text x="1040.0" y="342" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x413EEF10 event dispatcher</text>
+<text x="1040.0" y="362" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">FNV hash + listener callback</text>
+<rect x="1200" y="320" width="260" height="62" rx="7" fill="#fff8e1" stroke="#555" stroke-width="1.5"/>
+<text x="1330.0" y="342" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x42500864 listener table</text>
+<text x="1330.0" y="362" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">global data object</text>
+<path d="M 300,261 L 330,261" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="293" y="242" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="315" y="254" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">call</text>
+<path d="M 590,261 L 620,261" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="583" y="242" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="605" y="254" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">call</text>
+<path d="M 1170,261 L 1200,261" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="1163" y="242" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="1185" y="254" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">call</text>
+<path d="M 1040,292 L 1040,320" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="1018" y="296" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="1040" y="308" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">dispatch</text>
+<path d="M 1170,351 L 1200,351" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="1163" y="332" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="1185" y="344" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">read</text>
+<rect x="40" y="450" width="260" height="62" rx="7" fill="#ffecec" stroke="#555" stroke-width="1.5"/>
+<text x="170.0" y="472" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x414AE770 wrapper</text>
+<text x="170.0" y="492" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">combat wrapper</text>
+<rect x="330" y="450" width="260" height="62" rx="7" fill="#ffecec" stroke="#555" stroke-width="1.5"/>
+<text x="460.0" y="472" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x4147A2A0 aim/fire owner</text>
+<text x="460.0" y="492" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">core combat owner</text>
+<rect x="620" y="450" width="260" height="62" rx="7" fill="#eaffea" stroke="#555" stroke-width="1.5"/>
+<text x="750.0" y="472" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x41493C80 candidate builder</text>
+<text x="750.0" y="492" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">candidate_record 0x170</text>
+<rect x="910" y="450" width="260" height="62" rx="7" fill="#eaffea" stroke="#555" stroke-width="1.5"/>
+<text x="1040.0" y="472" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x41477AF0 target selector</text>
+<text x="1040.0" y="492" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">selection / candidate</text>
+<rect x="1200" y="450" width="260" height="62" rx="7" fill="#eaffea" stroke="#555" stroke-width="1.5"/>
+<text x="1330.0" y="472" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x414BA1E0 pending-shot</text>
+<text x="1330.0" y="492" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">record 0xF1A0 / matrix 0xF0C0</text>
+<rect x="40" y="555" width="260" height="62" rx="7" fill="#ffecec" stroke="#555" stroke-width="1.5"/>
+<text x="170.0" y="577" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x41367250 anti-aim owner</text>
+<text x="170.0" y="597" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">veto / inverter / drop</text>
+<rect x="330" y="555" width="260" height="62" rx="7" fill="#ffecec" stroke="#555" stroke-width="1.5"/>
+<text x="460.0" y="577" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x41365CF0 drop veto</text>
+<text x="460.0" y="597" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">anti-aim drop context</text>
+<rect x="1200" y="555" width="260" height="62" rx="7" fill="#eaffea" stroke="#555" stroke-width="1.5"/>
+<text x="1330.0" y="577" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x414C0590 pending consumer</text>
+<text x="1330.0" y="597" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">pending-shot consumer</text>
+<rect x="910" y="555" width="260" height="62" rx="7" fill="#eaffea" stroke="#555" stroke-width="1.5"/>
+<text x="1040.0" y="577" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x414C0A50 result classifier</text>
+<text x="1040.0" y="597" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">reason / aim_ack</text>
+<rect x="620" y="555" width="260" height="62" rx="7" fill="#eaffea" stroke="#555" stroke-width="1.5"/>
+<text x="750.0" y="577" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x414B5C80 + 4 emitters</text>
+<text x="750.0" y="597" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">aim_ack events</text>
+<path d="M 460,292 L 170,450" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="328" y="350" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="350" y="362" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">update</text>
+<path d="M 300,481 L 330,481" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="293" y="462" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="315" y="474" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">call</text>
+<path d="M 590,481 L 620,481" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="583" y="462" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="605" y="474" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">call</text>
+<path d="M 880,481 L 910,481" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="873" y="462" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="895" y="474" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">call</text>
+<path d="M 880,492 L 1200,492" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="1018" y="472" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="1040" y="484" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">call</text>
+<path d="M 1330,512 L 1330,555" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="1308" y="523" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="1330" y="535" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">consume</text>
+<path d="M 1200,586 L 1170,586" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="1163" y="567" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="1185" y="579" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">classify</text>
+<path d="M 910,586 L 880,586" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="873" y="567" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="895" y="579" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">emit</text>
+<path d="M 750,555 L 880,392" fill="none" stroke="#7b1fa2" stroke-width="1.8" marker-end="url(#arr3)"/>
+<rect x="778" y="440" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="800" y="452" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">aim_ack</text>
+<path d="M 460,292 L 170,555" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="228" y="420" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="250" y="432" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">update</text>
+<path d="M 300,586 L 330,586" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="293" y="567" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="315" y="579" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">veto</text>
+<rect x="40" y="695" width="260" height="62" rx="7" fill="#f3e8ff" stroke="#999" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="170.0" y="717" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x419F7C80 registration caller</text>
+<text x="170.0" y="737" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">noncanonical N3 context</text>
+<rect x="330" y="695" width="260" height="62" rx="7" fill="#f3e8ff" stroke="#555" stroke-width="1.5"/>
+<text x="460.0" y="717" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x41A39380 writer registrar</text>
+<text x="460.0" y="737" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">selector 1..5; descriptors</text>
+<rect x="620" y="695" width="260" height="62" rx="7" fill="#f3e8ff" stroke="#555" stroke-width="1.5"/>
+<text x="750.0" y="717" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x41927920 member registration</text>
+<text x="750.0" y="737" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">0x10000 / 0x8000000 flags</text>
+<rect x="910" y="695" width="260" height="62" rx="7" fill="#f3e8ff" stroke="#555" stroke-width="1.5"/>
+<text x="1040.0" y="717" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x41A241F0 lazy initializer</text>
+<text x="1040.0" y="737" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">TLS epoch guarded</text>
+<rect x="1200" y="695" width="260" height="62" rx="7" fill="#f3e8ff" stroke="#555" stroke-width="1.5"/>
+<text x="1330.0" y="717" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">Lua stack nodes</text>
+<text x="1330.0" y="737" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">0x41459880 / 0x41DB9910 / 9BE0 / 9EB0</text>
+<rect x="620" y="795" width="260" height="62" rx="7" fill="#f3e8ff" stroke="#555" stroke-width="1.5"/>
+<text x="750.0" y="817" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x41DBD620 Lua stack helper</text>
+<text x="750.0" y="837" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">command/event bridge target</text>
+<path d="M 300,726 L 330,726" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)" stroke-dasharray="5 4"/>
+<rect x="293" y="707" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="315" y="719" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">6 calls</text>
+<path d="M 590,726 L 620,726" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="583" y="707" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="605" y="719" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">call</text>
+<path d="M 590,736 L 910,736" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="728" y="717" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="750" y="729" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">call</text>
+<path d="M 590,746 L 1200,736" fill="none" stroke="#7b1fa2" stroke-width="1.8" marker-end="url(#arr3)"/>
+<rect x="858" y="731" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="880" y="743" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">call</text>
+<path d="M 880,736 L 1200,756" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="1018" y="736" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="1040" y="748" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">call</text>
+<path d="M 750,757 L 750,795" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="728" y="767" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="750" y="779" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">helper</text>
+<path d="M 880,826 L 1200,757" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="1018" y="780" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="1040" y="792" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">stack APIs</text>
+<rect x="40" y="905" width="260" height="62" rx="7" fill="#eeeeee" stroke="#555" stroke-width="1.5"/>
+<text x="170.0" y="927" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x41DA7C6A TLS wait/acquire</text>
+<text x="170.0" y="947" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">FS:[0x2C] epoch check</text>
+<rect x="330" y="905" width="260" height="62" rx="7" fill="#eeeeee" stroke="#555" stroke-width="1.5"/>
+<text x="460.0" y="927" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x41DA7CE4 TLS publish</text>
+<text x="460.0" y="947" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">increments epoch; writes TLS</text>
+<rect x="620" y="905" width="260" height="62" rx="7" fill="#eeeeee" stroke="#555" stroke-width="1.5"/>
+<text x="750.0" y="927" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x41DA7E9B TLS helper</text>
+<text x="750.0" y="947" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">calls 0x41DA7EB0</text>
+<rect x="910" y="905" width="260" height="62" rx="7" fill="#eeeeee" stroke="#555" stroke-width="1.5"/>
+<text x="1040.0" y="927" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x414AC330 lazy resolver</text>
+<text x="1040.0" y="947" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">client.dll signature resolve</text>
+<rect x="1200" y="905" width="260" height="62" rx="7" fill="#eeeeee" stroke="#555" stroke-width="1.5"/>
+<text x="1330.0" y="927" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x41DA7BAC alloc retry gate</text>
+<text x="1330.0" y="947" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">vector / pool grow callers</text>
+<rect x="40" y="1005" width="260" height="62" rx="7" fill="#eeeeee" stroke="#555" stroke-width="1.5"/>
+<text x="170.0" y="1027" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x41DA7CB9 lock reset</text>
+<text x="170.0" y="1047" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">lock 0x4251853C; no FS:[0x2C]</text>
+<rect x="330" y="1005" width="260" height="62" rx="7" fill="#eeeeee" stroke="#555" stroke-width="1.5"/>
+<text x="460.0" y="1027" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x41DA7C5C stack cookie</text>
+<text x="460.0" y="1047" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">0xc0000409 fastfail</text>
+<rect x="620" y="1005" width="260" height="62" rx="7" fill="#fff8e1" stroke="#555" stroke-width="1.5"/>
+<text x="750.0" y="1027" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x42518540 TLS index</text>
+<text x="750.0" y="1047" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">global TLS-style slot</text>
+<rect x="910" y="1005" width="260" height="62" rx="7" fill="#fff8e1" stroke="#555" stroke-width="1.5"/>
+<text x="1040.0" y="1027" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x424F639C config/controller</text>
+<text x="1040.0" y="1047" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">global config table</text>
+<rect x="1200" y="1005" width="260" height="62" rx="7" fill="#fff8e1" stroke="#555" stroke-width="1.5"/>
+<text x="1330.0" y="1027" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">0x4223F428 core state</text>
+<text x="1330.0" y="1047" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">global state/context</text>
+<path d="M 1040,757 L 170,905" fill="none" stroke="#7b1fa2" stroke-width="1.8" marker-end="url(#arr3)"/>
+<rect x="518" y="810" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="540" y="822" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">TLS</text>
+<path d="M 1040,757 L 460,905" fill="none" stroke="#7b1fa2" stroke-width="1.8" marker-end="url(#arr3)"/>
+<rect x="698" y="825" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="720" y="837" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">TLS</text>
+<path d="M 1040,757 L 750,905" fill="none" stroke="#7b1fa2" stroke-width="1.8" marker-end="url(#arr3)"/>
+<rect x="858" y="825" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="880" y="837" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">TLS</text>
+<path d="M 910,936 L 590,936" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="728" y="917" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="750" y="929" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">TLS epoch</text>
+<path d="M 1440,967 L 170,936" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)" stroke-dasharray="5 4"/>
+<rect x="778" y="990" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="800" y="1002" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">no TLS link</text>
+<path d="M 750,967 L 620,1005" fill="none" stroke="#ef6c00" stroke-width="1.8" marker-end="url(#arr5)"/>
+<rect x="678" y="978" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="700" y="990" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">cookie</text>
+<path d="M 750,967 L 880,1005" fill="none" stroke="#333333" stroke-width="1.8" marker-end="url(#arr0)"/>
+<rect x="793" y="978" width="44" height="16" rx="3" fill="#ffffff" opacity="0.9"/>
+<text x="815" y="990" text-anchor="middle" font-family="Arial" font-size="10" fill="#222">uses</text>
+<rect x="40" y="1145" width="350" height="62" rx="7" fill="#fafafa" stroke="#555" stroke-width="1.5"/>
+<text x="215.0" y="1167" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">N27 entries</text>
+<text x="215.0" y="1187" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">19,760 expanded | N1 legacy 11,781 | strict 321 (1.62%)</text>
+<rect x="430" y="1145" width="350" height="62" rx="7" fill="#fafafa" stroke="#555" stroke-width="1.5"/>
+<text x="605.0" y="1167" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">Code bytes</text>
+<text x="605.0" y="1187" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">broad 32,113,608 B | code-evidence 19,775,488 B | strict body 354,486 B</text>
+<rect x="820" y="1145" width="350" height="62" rx="7" fill="#fafafa" stroke="#555" stroke-width="1.5"/>
+<text x="995.0" y="1167" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">Unknown</text>
+<text x="995.0" y="1187" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">3,013 pages / 12,341,248 B | 919 runs | U0104/U0211/U0205 largest</text>
+<rect x="1210" y="1145" width="350" height="62" rx="7" fill="#fafafa" stroke="#555" stroke-width="1.5"/>
+<text x="1385.0" y="1167" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#111">Module/contracts</text>
+<text x="1385.0" y="1187" text-anchor="middle" font-family="Arial" font-size="10.5" fill="#333">N2 338/19,760 (1.71%) | N4 fields 52 | interfaces 37</text>
+<text x="40" y="1250" font-family="Arial" font-size="12" font-weight="bold" fill="#333">Legend</text>
+<line x1="120" y1="1246" x2="170" y2="1246" stroke="#333" stroke-width="1.8" marker-end="url(#arr0)"/><text x="180" y="1250" font-family="Arial" font-size="11" fill="#333">direct/indirect evidence edge</text>
+<line x1="420" y1="1246" x2="470" y2="1246" stroke="#888" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arr6)"/><text x="480" y="1250" font-family="Arial" font-size="11" fill="#333">context / unverified / no-TLS link</text>
+<rect x="780" y="1234" width="24" height="18" fill="#fff8e1" stroke="#555"/><text x="812" y="1250" font-family="Arial" font-size="11" fill="#333">global / data object</text>
+<rect x="1000" y="1234" width="24" height="18" fill="#ffe0b2" stroke="#555" stroke-dasharray="5 3"/><text x="1032" y="1250" font-family="Arial" font-size="11" fill="#333">obfuscated / noncanonical context</text>
+<text x="40" y="1285" font-family="Arial" font-size="11" fill="#555">Diagram is a representative integration view; exact edge list and evidence are in N28_architecture_edges.csv. Boxes are evidence anchors, not source-level declarations.</text>
+</svg>
