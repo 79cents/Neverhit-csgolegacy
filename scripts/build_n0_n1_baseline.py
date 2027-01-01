@@ -454,7 +454,7 @@ snapshot_md = f"""# N0 Repo Snapshot
 - 生成时间：{GENERATED_AT}
 - 仓库：{GITHUB_REPO}
 - 分支：`main`
-- remote main commit：`{REMOTE_MAIN}`
+- analysis baseline commit（分析时 remote main）：`{REMOTE_MAIN}`
 - local worktree commit：`{LOCAL_HEAD}`
 - baseline tree SHA：`{BASELINE_TREE}`
 - 状态：README、PROGRESS、canonical graph 均指向 321 strict；本次 N0/N1 文件生成本身尚未计入该 baseline commit。

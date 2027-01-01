@@ -3,7 +3,7 @@
 - 生成时间：2027-01-01T12:31:27+08:00
 - 仓库：https://github.com/79cents/Neverhit-csgolegacy
 - 分支：`main`
-- remote main commit：`287def2c3edac8769a59caeb0c1cc81a76d3c626`
+- analysis baseline commit（分析时 remote main）：`287def2c3edac8769a59caeb0c1cc81a76d3c626`
 - local worktree commit：`5f6c32ff25f247492c155aad23ef6a3acb7eb8b2`
 - baseline tree SHA：`cf38b73bc8cfc9188e14c91d4f4cc075bfbec65b`
 - 状态：README、PROGRESS、canonical graph 均指向 321 strict；本次 N0/N1 文件生成本身尚未计入该 baseline commit。
