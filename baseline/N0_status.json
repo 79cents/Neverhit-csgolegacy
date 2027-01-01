@@ -1,0 +1,116 @@
+{
+  "schema_version": "N0.1",
+  "generated_at": "2027-01-01T12:31:27+08:00",
+  "image": {
+    "resource": "BINARY/101",
+    "product": "Neverlose CS:GO v1.5.3",
+    "size_bytes": 55578624,
+    "sha256": "682ce73b371349f87da6fd9365f8550e240dcdb97951e80445e70286275ad96e",
+    "base_address": "0x412A0000",
+    "format": "32-bit x86 raw mapped image; no PE header; no PDB"
+  },
+  "baseline": {
+    "github_repo": "https://github.com/79cents/Neverhit-csgolegacy",
+    "branch": "main",
+    "remote_main_commit": "287def2c3edac8769a59caeb0c1cc81a76d3c626",
+    "local_worktree_commit": "5f6c32ff25f247492c155aad23ef6a3acb7eb8b2",
+    "tree_sha": "cf38b73bc8cfc9188e14c91d4f4cc075bfbec65b",
+    "note": "remote commit and local worktree commit have the same tree; local branch parent chain differs because recent updates were pushed via GitHub API"
+  },
+  "counts": {
+    "core_functions_csv_rows": 11767,
+    "known_starts_absent_from_csv": 14,
+    "function_universe_total": 11781,
+    "strict": 321,
+    "pending_clean_unintegrated": 17,
+    "partial": 12,
+    "documented_secondary": 2,
+    "attempted_failed_unintegrated": 3,
+    "unanalyzed": 11426,
+    "thunks": 302,
+    "external": 0
+  },
+  "known_strict_absent_from_csv": [
+    "0x4134E630",
+    "0x413609A0",
+    "0x413611C0",
+    "0x41362A50",
+    "0x41365CF0",
+    "0x41366D60",
+    "0x41367250",
+    "0x414AE770",
+    "0x414C4B20",
+    "0x41575580",
+    "0x415A4C60",
+    "0x415DBE40",
+    "0x41B6C600",
+    "0x41B75890"
+  ],
+  "category_definitions": {
+    "strict": "unique functions in canonical section 5 source table; Ghidra logs contain none of pcode error/decompile failed/overlaps instruction/Bad instruction/Could not follow",
+    "pending_clean_unintegrated": "local Round 27 CFG-clean pseudocode outputs not yet merged into the canonical graph",
+    "partial": "addresses listed in canonical graph header as partial; not included in strict count",
+    "documented_secondary": "section 2 rows not present in the section 5 strict table",
+    "attempted_failed_unintegrated": "local exploratory decompile attempts with overlap/pcode/jumptable failures; not in strict or official partial list",
+    "unanalyzed": "function starts present in core_functions.csv with no canonical/pending/partial record"
+  },
+  "strict_verification": {
+    "table_rows": 321,
+    "unique_addrs": 321,
+    "problems": 0,
+    "secondary_section2_rows": 323,
+    "secondary_unique_addrs": 323,
+    "source_table_rows": 321,
+    "source_table_unique": 321
+  },
+  "coverage": {
+    "function_count_basis": 11781,
+    "strict_function_count_ratio": 0.027247,
+    "function_size_union_bytes": 2879756,
+    "image_size_bytes": 55578624,
+    "function_size_union_ratio": 0.051814,
+    "note": "byte coverage uses recorded CSV size intervals, not a verified PE section map; treat as preliminary"
+  },
+  "partial_list": [
+    "0x41407940",
+    "0x414B4E50",
+    "0x414DDBC0",
+    "0x4150BE40",
+    "0x41559570",
+    "0x41615F60",
+    "0x41B56B00",
+    "0x41B70900",
+    "0x41B71C00",
+    "0x41B71C70",
+    "0x4200C9A0",
+    "0x42050725"
+  ],
+  "pending_clean_list": [
+    "0x41366790",
+    "0x413C54C0",
+    "0x41428C40",
+    "0x4148F180",
+    "0x414965F0",
+    "0x414B4A30",
+    "0x41503480",
+    "0x415728F0",
+    "0x415D7C80",
+    "0x419951E0",
+    "0x41B7DB60",
+    "0x41B876B0",
+    "0x41BC1CF0",
+    "0x41E035F0",
+    "0x41E04AB0",
+    "0x41E08700",
+    "0x42030F40"
+  ],
+  "attempted_failed_list": [
+    "0x41352470",
+    "0x414AD260",
+    "0x414CC370"
+  ],
+  "documented_secondary_list": [
+    "0x414F30C0",
+    "0x415AB8E0"
+  ]
+}

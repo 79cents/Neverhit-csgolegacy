@@ -21,6 +21,16 @@ Neverlose CS:GO legacy 核心（资源 **BINARY/101**）的静态逆向重建进
 - 全部 321 个函数日志中无 `pcode error` / `decompile failed` / `overlaps instruction` / `Bad instruction` / `Could not follow`。
 - 剩余 partial（未计入严格表）：`0x42050725`、`0x41B71C70`、`0x4200C9A0`、`0x41559570`、`0x41B70900`、`0x41B71C00`、`0x41615F60`、`0x41407940`、`0x414B4E50`、`0x414DDBC0`、`0x4150BE40`、`0x41B56B00`。
 - Round 25-26 再补入 27 个 Lua/CRT/runtime 支持函数，当前 321 个 strict 函数；另有 2 个新 partial 记录；详见 [`PROGRESS.md`](PROGRESS.md)。
+- 另有 17 个 Round 27 的 CFG-clean 输出尚未并入 canonical graph（`pending_clean`），以及 3 个本地失败尝试；它们不计入 321 strict。完整分类见 [`baseline/N0_status.json`](baseline/N0_status.json)。
+
+## 基线与覆盖率口径
+
+- [`baseline/N0_repo_snapshot.md`](baseline/N0_repo_snapshot.md)：baseline commit、tree、核心文件哈希。
+- [`baseline/N0_status.json`](baseline/N0_status.json)：唯一状态源（strict / pending_clean / partial / secondary / attempted_failed / unanalyzed）。
+- [`baseline/N0_metric_reconciliation.md`](baseline/N0_metric_reconciliation.md)：解释 221、294/296/10、321/323/12 等口径差异。
+- [`baseline/N1_function_universe.csv`](baseline/N1_function_universe.csv)：全映像函数索引（11767 个 CSV 起点 + 14 个已知缺失 strict 起点，合并分母 11781）。
+- [`baseline/N1_code_region_map.csv`](baseline/N1_code_region_map.csv)：按函数区间间隔 > 0x4000 聚合的 209 个代码区域。
+- [`baseline/N1_coverage_summary.md`](baseline/N1_coverage_summary.md)：覆盖率汇总与未分类目标统计。
 
 ## 目录
 
@@ -32,6 +42,7 @@ Neverlose CS:GO legacy 核心（资源 **BINARY/101**）的静态逆向重建进
 | `ghidra_scripts/` | Ghidra headless 使用的 Java postScript |
 | `logs/` | 对应的 Ghidra 日志 |
 | `data/` | `core_functions.csv`、扫描文本、状态 JSON 等中间数据 |
+| `baseline/` | N0/N1 基线文档、状态 JSON、全函数索引、区域图、未分类目标与 artifact manifest |
 | `PROGRESS.md` | 本轮与最近批次的进度、待办、重建说明 |
 
 ## 参考材料（不属于原始核心源码）
