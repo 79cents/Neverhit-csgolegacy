@@ -2,7 +2,7 @@
 
 日期：2026-12-31  
 身份：资源 101，55,578,624 字节，`682ce73b371349f87da6fd9365f8550e240dcdb97951e80445e70286275ad96e`，基址 `0x412A0000`。  
-说明：本图只记录已经通过原始字节 / 反编译伪代码 / 直接调用点交叉确认的关系；二百九十四个唯一已拆函数的伪代码严格清理掉了 pcode error，但字段命名与部分分支语义仍需继续确认。另 `0x42050725`、`0x41B71C70`、`0x4200C9A0`、`0x41559570`、`0x41B70900`、`0x41B71C00`、`0x41615F60`、`0x41407940`、`0x414B4E50`、`0x414DDBC0` 作为部分完成记录，不计入严格表。
+说明：本图只记录已经通过原始字节 / 反编译伪代码 / 直接调用点交叉确认的关系；三百二十一个唯一已拆函数的伪代码严格清理掉了 pcode error，但字段命名与部分分支语义仍需继续确认。另 `0x42050725`、`0x41B71C70`、`0x4200C9A0`、`0x41559570`、`0x41B70900`、`0x41B71C00`、`0x41615F60`、`0x41407940`、`0x414B4E50`、`0x414DDBC0`、`0x4150BE40`、`0x41B56B00` 作为部分完成记录，不计入严格表。
 
 ## 1. 顶层调用图
 
@@ -414,6 +414,33 @@ client.dll ClientMode slot 24 (外部调用)
 | `0x41DB9EB0` Lua userdata/table helper | `core_db9eb0_41db9eb0_deobf0.c`，30 行；函数 78 字节，无 pcode error；无 patch；调 `0x41DBA520`/`0x41E05930` |
 | `0x4200D2F0` strstr implementation | `core_00d2f0_4200d2f0_deobf0.c`，371 行；函数 808 字节，无 pcode error；无 patch；子串查找，被 drop writer 用于检测 `"drop"` |
 | `0x42030090` CRT floating-point math routine | `core_030090_42030090_deobf0.c`，69 行；函数 475 字节，无 pcode error；无 patch；7 次调用/5 个唯一数学 helper |
+| `0x4132CAB0` Buffer/vector + Lua-stack cleanup | `core_32cab0_4132cab0_deobf0.c`，47 行；函数 165 字节，无 pcode error；无 patch；调 `0x41DBD620`×2、`0x41DA7BE5`、`0x42028CEF` |
+| `0x41334340` Lua stack/table helper | `core_334340_41334340_deobf0.c`，27 行；函数 135 字节，无 pcode error；无 patch；6 次调用/6 个唯一目标 |
+| `0x41346B50` Buffer/string cleanup helper | `core_346b50_41346b50_deobf0.c`，39 行；函数 107 字节，无 pcode error；无 patch；调 `0x41DA7BE5`、`0x4200ACE5`、`0x42028CEF` |
+| `0x4134BAD0` Object constructor/subobject copy | `core_34bad0_4134bad0_deobf1.c`，84 行；函数 333 字节，无 pcode error；guard `0x4134BBA3`；vtable `0x4205A0E4`/`0x4206D5E0` |
+| `0x4137C3A0` Allocation/exception-path helper | `core_37c3a0_4137c3a0_deobf0.c`，44 行；函数 176 字节，无 pcode error；无 patch；调 `0x41383BF0`、`0x41DA7B7C`×2、`0x412A24C0`、`0x412A3500` |
+| `0x41382BD0` Lua stack/argument helper | `core_382bd0_41382bd0_deobf0.c`，63 行；函数 285 字节，无 pcode error；无 patch；调 `0x412CEDC0`、`0x412FBA90`×2、`0x41DB9350`×3、`0x4200AC82` |
+| `0x413833B0` Lua stack/table helper | `core_3833b0_413833b0_deobf0.c`，27 行；函数 125 字节，无 pcode error；无 patch；6 次调用/6 个唯一目标 |
+| `0x41B413A0` Object/string serialization helper | `core_b413a0_41b413a0_deobf1.c`，159 行；函数 864 字节，无 pcode error；guard `0x41B41450` + PEB `0x41B415E3`；15 次调用/13 个唯一目标 |
+| `0x41DA8937` Small object clear | `core_da8937_41da8937_deobf0.c`，15 行；函数 24 字节，无 pcode error；无 patch；清 `in_ECX[1]`/`in_ECX[2]` |
+| `0x41DA8C98` Small object clear | `core_da8c98_41da8c98_deobf0.c`，15 行；函数 24 字节，无 pcode error；无 patch；清 `in_ECX[1]`/`in_ECX[2]` |
+| `0x41DA8DAC` Terminal error helper | `core_da8dac_41da8dac_deobf0.c`，16 行；函数 29 字节，无 pcode error；无 patch；调 `0x41DA8D4D`、`0x4200A118` 后 `swi(3)` |
+| `0x41DAB660` Lua type/table check helper | `core_dab660_41dab660_deobf0.c`，27 行；函数 61 字节，无 pcode error；无 patch；调 `0x41B91120`、`0x41B9113F`、`0x41DABCC0` |
+| `0x41DAB870` No-return error helper | `core_dab870_41dab870_deobf0.c`，14 行；函数 14 字节，无 pcode error；无 patch；调 `0x41DABF60` 后 `swi(3)` |
+| `0x41DAC370` Lua object/table helper | `core_dac370_41dac370_deobf0.c`，144 行；函数 215 字节，无 pcode error；无 patch；11 次调用/9 个唯一目标 |
+| `0x41DB9050` Lua stack range clear/remove | `core_db9050_41db9050_deobf0.c`，29 行；函数 113 字节，无 pcode error；无 patch；调 `0x41DBE1C0` |
+| `0x41DB90D0` Lua stack/table set helper | `core_db90d0_41db90d0_deobf0.c`，49 行；函数 145 字节，无 pcode error；无 patch；调 `0x41DAB660`、`0x41DAB870`、`0x41DBA520`、`0x41DBE330` |
+| `0x41DB9620` Lua table/array helper | `core_db9620_41db9620_deobf0.c`，34 行；函数 123 字节，无 pcode error；无 patch；调 `0x41DAC370`、`0x41DBA520`×2、`0x41E04920` |
+| `0x41DB97B0` Lua number push helper | `core_db97b0_41db97b0_deobf0.c`，47 行；函数 153 字节，无 pcode error；无 patch；调 `0x41DAB660`、`0x41DAB870`、`0x41DBE330` |
+| `0x41DB9B80` Lua table/closure helper | `core_db9b80_41db9b80_deobf0.c`，61 行；函数 179 字节，无 pcode error；无 patch；调 `0x41DAB660`、`0x41DAB870`、`0x41DBA520`、`0x41DBE330`、`0x41E05520` |
+| `0x41DBA520` Lua value/type helper | `core_dba520_41dba520_deobf0.c`，46 行；函数 189 字节，无 pcode error；无 patch；无内部调用 |
+| `0x41DBD570` Lua table lookup helper | `core_dbd570_41dbd570_deobf0.c`，31 行；函数 169 字节，无 pcode error；无 patch；11 次调用/7 个唯一目标 |
+| `0x41DBE330` Lua API helper | `core_dbe330_41dbe330_deobf0.c`，44 行；函数 154 字节，无 pcode error；无 patch；调 `0x41DACB00` |
+| `0x4200ACE5` Small buffer free/clear helper | `core_00ace5_4200ace5_deobf0.c`，14 行；函数 31 字节，无 pcode error；无 patch；调 `0x4203168A` 并清 `*param_1` |
+| `0x42025F67` CRT/memory alignment helper | `core_025f67_42025f67_deobf0.c`，24 行；函数 44 字节，无 pcode error；无 patch；调 `0x42025FA2` |
+| `0x420454D7` CRT floating-point/format helper | `core_0454d7_420454d7_deobf0.c`，131 行；函数 500 字节，无 pcode error；无 patch；调 `0x42026FB4`×2 |
+| `0x42050927` x87 wrapper | `core_050927_42050927_deobf0.c`，12 行；函数 60 字节，无 pcode error；无 patch；调 `0x42051423`，返回 `(float10)(double)in_ST0` |
+| `0x420509B5` Floating exponent/classification helper | `core_0509b5_420509b5_deobf0.c`，16 行；函数 67 字节，无 pcode error；无 patch；读取 `in_EDX+4 & 0x7FF00000` |
 
 另：`0x41B71C70` 的 33 字节主体已在 `CORE_FEEDBACK_COMPACT_370D00_FE770_B71C70_2026-12-31.md` 中按原始汇编记录；它尾跳 `0x41B6CF80`，直接以本地址 seed 时 Ghidra 会混入其他函数，因此不计入严格清洁表。
 
@@ -674,6 +701,32 @@ client.dll ClientMode slot 24 (外部调用)
 - `0x41DB9EB0`：Lua userdata/table helper；调用 `0x41DBA520`/`0x41E05930`。
 - `0x4200D2F0`：strstr；子串查找实现，和 `0x415A4C60` 的 `"drop"` 检测一致。
 - `0x42030090`：CRT 浮点数学例程；调用 `0x42027064`、`0x420447EF`、`0x42044935`×3、`0x420454D7`、`0x42051533`。
+- `0x4132CAB0`：buffer/vector + Lua-stack cleanup；调 `0x41DBD620`×2、`0x41DA7BE5`、`0x42028CEF`。
+- `0x41334340`：Lua stack/table helper；6 个 Lua/runtime 目标。
+- `0x41346B50`：buffer/string cleanup；调 `0x41DA7BE5`、`0x4200ACE5`、`0x42028CEF`。
+- `0x4134BAD0`：object constructor/subobject copy；初始化 vtable `0x4205A0E4`/`0x4206D5E0`，调 `0x4200AC82`、`0x4200C9A0`。
+- `0x4137C3A0`：allocation/exception-path helper；调 `0x41383BF0`、`0x41DA7B7C`×2、`0x412A24C0`、`0x412A3500`。
+- `0x41382BD0`：Lua stack/argument helper；调 `0x412CEDC0`、`0x412FBA90`×2、`0x41DB9350`×3、`0x4200AC82`。
+- `0x413833B0`：Lua stack/table helper；6 个 Lua/runtime 目标。
+- `0x41B413A0`：object/string serialization/format helper；15 次调用，含 `0x41B43D30`、`0x41B45B50`、`0x41B48490`、`0x41B56660`、`0x41B7E920`、`0x42033BB0`。
+- `0x41DA8937`/`0x41DA8C98`：small object clear；清 `in_ECX[1]` 与 `in_ECX[2]`。
+- `0x41DA8DAC`：terminal error；调 `0x41DA8D4D`、`0x4200A118` 后 `swi(3)`。
+- `0x41DAB660`：Lua type/table check；调 `0x41B91120`、`0x41B9113F`、`0x41DABCC0`。
+- `0x41DAB870`：no-return error；调 `0x41DABF60` 后 `swi(3)`。
+- `0x41DAC370`：Lua object/table helper；11 次调用/9 个唯一目标。
+- `0x41DB9050`：Lua stack range clear/remove；调 `0x41DBE1C0`。
+- `0x41DB90D0`：Lua stack/table set；调 `0x41DAB660`、`0x41DAB870`、`0x41DBA520`、`0x41DBE330`。
+- `0x41DB9620`：Lua table/array helper；调 `0x41DAC370`、`0x41DBA520`×2、`0x41E04920`。
+- `0x41DB97B0`：Lua number push；调 `0x41DAB660`、`0x41DAB870`、`0x41DBE330`。
+- `0x41DB9B80`：Lua table/closure helper；5 个 Lua/runtime 目标。
+- `0x41DBA520`：Lua value/type helper；无内部调用。
+- `0x41DBD570`：Lua table lookup helper；11 次调用/7 个唯一目标。
+- `0x41DBE330`：Lua API helper；调 `0x41DACB00`。
+- `0x4200ACE5`：small buffer free/clear；若标志字节非零调 `0x4203168A(*param_1)` 并清 `*param_1`。
+- `0x42025F67`：CRT/memory alignment helper；调 `0x42025FA2`。
+- `0x420454D7`：CRT floating-point/format helper；调 `0x42026FB4`×2。
+- `0x42050927`：x87 wrapper；调 `0x42051423` 并返回 `(float10)(double)in_ST0`。
+- `0x420509B5`：float exponent/classification helper；读取 `in_EDX+4 & 0x7FF00000`。
 - `0x414B8160`：按 `in_ECX+0x18*0x44` 查 `_DAT_424B1C98`，遍历条目并把 `+8` 与 `in_ECX+0x1C` 比较，命中后调用 `0x414BB630`。
 - `0x414C4A50`：logger 浮点字段写入，调用 `0x4135F5F0`/`0x41DB9040` 处理时间戳，`0x41DB97B0` 写 double，`0x41DB9E10` 记录时间。
 - `0x413DA5D0`：对 vector 做 `0xC` 字节记录插入，容量按 `max(2C, N+1)` 计算，分配后调用 `0x4200C9A0` 复制并更新 begin/end/capacity；被 `0x414C0590` 第 70 行调用。
@@ -770,9 +823,9 @@ client.dll ClientMode slot 24 (外部调用)
 4. `0x41595380` 其余调用目标分类。
 5. 继续检索并核验可能存在的原始源码/PDB，但不把重建代码冒充原码。
 
-## 5. 二百九十四个唯一函数的 CFG 清理验证
+## 5. 三百二十一个唯一函数的 CFG 清理验证
 
-已对二百九十四个唯一函数的 Ghidra 日志逐项检索 `pcode error`、`decompile failed`、`overlaps instruction`、`Bad instruction`、`Could not follow`，结果均为 0 行。旧表存在 `0x413FE770` 重复行，此前已去掉重复项，计数按唯一函数统计。  
+已对三百二十一个唯一函数的 Ghidra 日志逐项检索 `pcode error`、`decompile failed`、`overlaps instruction`、`Bad instruction`、`Could not follow`，结果均为 0 行。旧表存在 `0x413FE770` 重复行，此前已去掉重复项，计数按唯一函数统计。  
 这些分析副本都只从官方资源 101 派生，没有写回目标 DLL。
 
 | 函数 | 分析副本 | SHA-256 | 伪代码 |
@@ -1037,6 +1090,33 @@ client.dll ClientMode slot 24 (外部调用)
 | `0x41DB9EB0` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_db9eb0_41db9eb0_deobf0.c`（30 行） |
 | `0x4200D2F0` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_00d2f0_4200d2f0_deobf0.c`（371 行） |
 | `0x42030090` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_030090_42030090_deobf0.c`（69 行） |
+| `0x4132CAB0` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_32cab0_4132cab0_deobf0.c`（47 行） |
+| `0x41334340` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_334340_41334340_deobf0.c`（27 行） |
+| `0x41346B50` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_346b50_41346b50_deobf0.c`（39 行） |
+| `0x4134BAD0` | `target_core_34bad0_deobf1.bin` | `E72303FD146893DA8DBD47AD8D2D829D64ABA5F0C15F0F19E2C9AF3CE6682720` | `core_34bad0_4134bad0_deobf1.c`（84 行） |
+| `0x4137C3A0` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_37c3a0_4137c3a0_deobf0.c`（44 行） |
+| `0x41382BD0` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_382bd0_41382bd0_deobf0.c`（63 行） |
+| `0x413833B0` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_3833b0_413833b0_deobf0.c`（27 行） |
+| `0x41B413A0` | `target_core_b413a0_deobf1.bin` | `3DDC4504A1E25EF258B35C51BEFA91C970BABD98B30920B5C0E926503C91920A` | `core_b413a0_41b413a0_deobf1.c`（159 行） |
+| `0x41DA8937` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_da8937_41da8937_deobf0.c`（15 行） |
+| `0x41DA8C98` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_da8c98_41da8c98_deobf0.c`（15 行） |
+| `0x41DA8DAC` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_da8dac_41da8dac_deobf0.c`（16 行） |
+| `0x41DAB660` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_dab660_41dab660_deobf0.c`（27 行） |
+| `0x41DAB870` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_dab870_41dab870_deobf0.c`（14 行） |
+| `0x41DAC370` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_dac370_41dac370_deobf0.c`（144 行） |
+| `0x41DB9050` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_db9050_41db9050_deobf0.c`（29 行） |
+| `0x41DB90D0` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_db90d0_41db90d0_deobf0.c`（49 行） |
+| `0x41DB9620` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_db9620_41db9620_deobf0.c`（34 行） |
+| `0x41DB97B0` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_db97b0_41db97b0_deobf0.c`（47 行） |
+| `0x41DB9B80` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_db9b80_41db9b80_deobf0.c`（61 行） |
+| `0x41DBA520` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_dba520_41dba520_deobf0.c`（46 行） |
+| `0x41DBD570` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_dbd570_41dbd570_deobf0.c`（31 行） |
+| `0x41DBE330` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_dbe330_41dbe330_deobf0.c`（44 行） |
+| `0x4200ACE5` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_00ace5_4200ace5_deobf0.c`（14 行） |
+| `0x42025F67` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_025f67_42025f67_deobf0.c`（24 行） |
+| `0x420454D7` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_0454d7_420454d7_deobf0.c`（131 行） |
+| `0x42050927` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_050927_42050927_deobf0.c`（12 行） |
+| `0x420509B5` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_0509b5_420509b5_deobf0.c`（16 行） |
 | `0x414E20F0` | `target_core_e20f0_deobf2.bin` | `CD1A678E7DEFAD3D816E07E6B16F46B323B05FE33D37A4D9F6FF80727AF8CAB6` | `core_e20f0_414e20f0_deobf2.c`（161 行） |
 | `0x41343200` | 原始资源 101（未修改） | `682CE73B371349F87DA6FD9365F8550E240DCDB97951E80445E70286275AD96E` | `core_43200_41343200_deobf0.c`（323 行） |
 | `0x4146B2E0` | `target_core_6b2e0_deobf4.bin` | `F33B1D3FDC892326CF106B0ED2F4493D70261DF13073A5E2C9221E7D70CA862` | `core_6b2e0_4146b2e0_deobf4.c`（1257 行） |

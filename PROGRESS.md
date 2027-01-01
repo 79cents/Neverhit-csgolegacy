@@ -6,13 +6,25 @@
 ## Canonical strict 表
 
 - 文件：`docs/CORE_CONTROL_GRAPH_2026-12-31.md`
-- 唯一函数数：**294**
+- 唯一函数数：**321**
 - 验证：
-  - `table rows 294 unique addrs 294`
+  - `table rows 321 unique addrs 321`
   - `problems 0`
-  - `rows 294 unique 294`
-  - `sec2 rows 296 unique 296`
-- 这 294 个函数在 Ghidra 日志中均无 `pcode error` / `decompile failed` / `overlaps instruction` / `Bad instruction` / `Could not follow`。
+  - `rows 321 unique 321`
+  - `sec2 rows 323 unique 323`
+- 这 321 个函数在 Ghidra 日志中均无 `pcode error` / `decompile failed` / `overlaps instruction` / `Bad instruction` / `Could not follow`。
+
+## Round 25-26 新并入（27 个）
+
+新增 Lua/CRT/runtime 支持函数：
+
+- `0x4132CAB0`、`0x41334340`、`0x41346B50`、`0x4134BAD0`、`0x4137C3A0`、`0x41382BD0`、`0x413833B0`
+- `0x41B413A0`、`0x41DA8937`、`0x41DA8C98`、`0x41DA8DAC`、`0x41DAB660`、`0x41DAB870`、`0x41DAC370`、`0x41DB9050`、`0x41DB90D0`、`0x41DB9620`、`0x41DB97B0`、`0x41DB9B80`、`0x41DBA520`、`0x41DBD570`、`0x41DBE330`
+- `0x4200ACE5`、`0x42025F67`、`0x420454D7`、`0x42050927`、`0x420509B5`
+
+对应报告：`docs/CORE_LUA_CRT_RUNTIME_CALLEES_ROUND25_2027-01-01.md`。
+
+新 partial（未计入 strict）：`0x4150BE40`（constructor/flow 错误）、`0x41B56B00`（jumptable）。
 
 ## Round 24 新并入（17 个）
 
@@ -149,6 +161,8 @@ History matrix 2 个：
 - `0x41407940`
 - `0x414B4E50`
 - `0x414DDBC0`
+- `0x4150BE40`
+- `0x41B56B00`
 
 ## 原版源码/PDB 状态
 
