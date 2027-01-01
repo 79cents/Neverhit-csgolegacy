@@ -1,0 +1,291 @@
+{
+  "report": "N27 global function coverage map",
+  "date": "2027-01-01",
+  "image": {
+    "size_bytes": 55578624,
+    "base": "0x412A0000",
+    "pages": 13569,
+    "page_size": 4096
+  },
+  "regions": [
+    {
+      "id": "R0_head_zero",
+      "start": "0x412A0000",
+      "end": "0x412A0A00",
+      "bytes": 2560,
+      "class": "ZERO",
+      "n1_entries": 0,
+      "new_entries": 0
+    },
+    {
+      "id": "R1_normal_code",
+      "start": "0x412A0A00",
+      "end": "0x42059400",
+      "bytes": 14387712,
+      "class": "CODE_BROAD",
+      "n1_entries": 4777,
+      "new_entries": 7746
+    },
+    {
+      "id": "R2_data_gap",
+      "start": "0x42059400",
+      "end": "0x4252B000",
+      "bytes": 5053440,
+      "class": "DATA_MIXED",
+      "n1_entries": 3,
+      "new_entries": 0
+    },
+    {
+      "id": "R3_obfuscated_code",
+      "start": "0x4252B000",
+      "end": "0x43612000",
+      "bytes": 17723392,
+      "class": "CODE_BROAD",
+      "n1_entries": 7000,
+      "new_entries": 225
+    },
+    {
+      "id": "R4_after_data",
+      "start": "0x43612000",
+      "end": "0x43865000",
+      "bytes": 2437120,
+      "class": "DATA_MIXED",
+      "n1_entries": 1,
+      "new_entries": 0
+    },
+    {
+      "id": "R5_large_zero",
+      "start": "0x43865000",
+      "end": "0x44790A00",
+      "bytes": 15907328,
+      "class": "ZERO",
+      "n1_entries": 0,
+      "new_entries": 0
+    },
+    {
+      "id": "R6_tail_crt",
+      "start": "0x44790A00",
+      "end": "0x447913C8",
+      "bytes": 2504,
+      "class": "CODE_BROAD",
+      "n1_entries": 0,
+      "new_entries": 8
+    },
+    {
+      "id": "R7_tail_data",
+      "start": "0x447913C8",
+      "end": "0x447A0000",
+      "bytes": 60472,
+      "class": "DATA_MIXED",
+      "n1_entries": 0,
+      "new_entries": 0
+    },
+    {
+      "id": "R8_trailing_fill",
+      "start": "0x447A0000",
+      "end": "0x447A1000",
+      "bytes": 4096,
+      "class": "FILL",
+      "n1_entries": 0,
+      "new_entries": 0
+    }
+  ],
+  "broad_code_region_bytes": 32113608,
+  "page_classes": {
+    "CODE_EVIDENCE": 4828,
+    "UNKNOWN_IN_BROAD_CODE": 3013,
+    "DATA": 1548,
+    "SUSPECT_N1_ENTRY_PAGE": 3,
+    "ZERO": 4175,
+    "ZERO_WITH_SUSPECT_N1_ENTRY": 1,
+    "TRAILING_FILL": 1
+  },
+  "page_class_bytes": {
+    "CODE_EVIDENCE": 19775488,
+    "UNKNOWN_IN_BROAD_CODE": 12341248,
+    "DATA": 6340608,
+    "SUSPECT_N1_ENTRY_PAGE": 12288,
+    "ZERO": 17100800,
+    "ZERO_WITH_SUSPECT_N1_ENTRY": 4096,
+    "TRAILING_FILL": 4096
+  },
+  "code_evidence_pages": 4828,
+  "code_evidence_page_bytes": 19775488,
+  "unknown_in_broad_pages": 3013,
+  "unknown_in_broad_bytes": 12341248,
+  "legacy_n1": {
+    "entries": 11781,
+    "strict": 321,
+    "pending_clean": 17,
+    "partial": 12,
+    "documented_secondary": 2,
+    "attempted_failed": 3,
+    "unanalyzed": 11426,
+    "strict_ratio": 0.02724726254138019,
+    "body_union_bytes": 2879756,
+    "strict_body_union_bytes": 354486
+  },
+  "expanded": {
+    "entries_total": 19760,
+    "entries_in_broad_code_region": 19756,
+    "new_prologue_55_8bec": 7602,
+    "new_seh_handler_entries": 341,
+    "new_explicit_stub_entries": 4,
+    "new_call_target_entries": 32,
+    "new_total": 7979,
+    "prologue_inside_n1_size_interval": 430,
+    "outside_broad_n1_entries": [
+      "0x420E7D56",
+      "0x4220355E",
+      "0x42505D3D",
+      "0x436D05FE"
+    ],
+    "status_counts": {
+      "strict": 321,
+      "pending_clean": 17,
+      "partial": 12,
+      "documented_secondary": 2,
+      "attempted_failed": 3,
+      "unanalyzed": 11426,
+      "new_unanalyzed": 7979
+    },
+    "unanalyzed_total": 19405,
+    "strict_ratio_all": 0.01624493927125506,
+    "strict_ratio_in_broad": 0.01624822838631302
+  },
+  "body_coverage": {
+    "n1_body_union_bytes": 2879756,
+    "strict_body_union_bytes": 354486,
+    "pending_body_union_bytes": 12117,
+    "partial_body_union_bytes": 7543,
+    "strict_pending_partial_body_union_bytes": 374136,
+    "n1_body_intersect_broad_code": 2879681,
+    "strict_body_intersect_broad_code": 354486,
+    "n1_body_overlap_pairs": 448,
+    "n1_body_overlap_bytes": 120962,
+    "strict_body_over_broad_code_ratio": 0.011038498072219105,
+    "strict_body_over_code_evidence_pages_ratio": 0.017925524770867854,
+    "strict_body_over_image_ratio": 0.00637809960894318,
+    "n1_body_over_broad_code_ratio": 0.08967167438800398,
+    "n1_body_over_code_evidence_pages_ratio": 0.14561870736135563,
+    "n1_body_over_image_ratio": 0.05181274369081178,
+    "strict_pending_partial_over_broad_code_ratio": 0.011650388209260074
+  },
+  "call_targets": {
+    "unique_targets": 574,
+    "targets_in_entry_universe": 573,
+    "targets_not_in_entry_universe": 1,
+    "target_status_counts": {
+      "unanalyzed": 194,
+      "strict": 308,
+      "new_unanalyzed": 38,
+      "attempted_failed": 3,
+      "pending_clean": 17,
+      "partial": 12,
+      "documented_secondary": 1,
+      "not_in_N27_entries": 1
+    },
+    "manual_entry_targets": 6
+  },
+  "unknown_regions": {
+    "runs": 919,
+    "largest": [
+      {
+        "start": "0x41639000",
+        "end": "0x41741000",
+        "pages": 264,
+        "region_ids": "R1_normal_code",
+        "p": 921,
+        "id": "U0104",
+        "size_bytes": 1081344
+      },
+      {
+        "start": "0x41CC9000",
+        "end": "0x41D9E000",
+        "pages": 213,
+        "region_ids": "R1_normal_code",
+        "p": 2601,
+        "id": "U0211",
+        "size_bytes": 872448
+      },
+      {
+        "start": "0x41BC5000",
+        "end": "0x41C53000",
+        "pages": 142,
+        "region_ids": "R1_normal_code",
+        "p": 2341,
+        "id": "U0205",
+        "size_bytes": 581632
+      },
+      {
+        "start": "0x41C79000",
+        "end": "0x41CC7000",
+        "pages": 78,
+        "region_ids": "R1_normal_code",
+        "p": 2521,
+        "id": "U0210",
+        "size_bytes": 319488
+      },
+      {
+        "start": "0x42559000",
+        "end": "0x42599000",
+        "pages": 64,
+        "region_ids": "R3_obfuscated_code",
+        "p": 4793,
+        "id": "U0244",
+        "size_bytes": 262144
+      },
+      {
+        "start": "0x41617000",
+        "end": "0x41638000",
+        "pages": 33,
+        "region_ids": "R1_normal_code",
+        "p": 887,
+        "id": "U0103",
+        "size_bytes": 135168
+      },
+      {
+        "start": "0x43531000",
+        "end": "0x4354F000",
+        "pages": 30,
+        "region_ids": "R3_obfuscated_code",
+        "p": 8849,
+        "id": "U0887",
+        "size_bytes": 122880
+      },
+      {
+        "start": "0x4151B000",
+        "end": "0x41535000",
+        "pages": 26,
+        "region_ids": "R1_normal_code",
+        "p": 635,
+        "id": "U0075",
+        "size_bytes": 106496
+      },
+      {
+        "start": "0x433BB000",
+        "end": "0x433D5000",
+        "pages": 26,
+        "region_ids": "R3_obfuscated_code",
+        "p": 8475,
+        "id": "U0837",
+        "size_bytes": 106496
+      },
+      {
+        "start": "0x415F1000",
+        "end": "0x41609000",
+        "pages": 24,
+        "region_ids": "R1_normal_code",
+        "p": 849,
+        "id": "U0101",
+        "size_bytes": 98304
+      }
+    ]
+  },
+  "checks": {
+    "region_bytes_sum_equals_image": true,
+    "expanded_total_expected": true,
+    "n1_entries_11781": true,
+    "n1_outside_broad_4": true
+  }
+}

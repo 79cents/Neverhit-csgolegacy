@@ -25,13 +25,14 @@ Neverlose CS:GO legacy 核心（资源 **BINARY/101**）的静态逆向重建进
 - 剩余 partial（未计入严格表）：`0x42050725`、`0x41B71C70`、`0x4200C9A0`、`0x41559570`、`0x41B70900`、`0x41B71C00`、`0x41615F60`、`0x41407940`、`0x414B4E50`、`0x414DDBC0`、`0x4150BE40`、`0x41B56B00`。
 - Round 25-26 再补入 27 个 Lua/CRT/runtime 支持函数，当前 321 个 strict 函数；另有 2 个新 partial 记录；详见 [`PROGRESS.md`](PROGRESS.md)。
 - 另有 17 个 Round 27 的 CFG-clean 输出尚未并入 canonical graph（`pending_clean`），以及 3 个本地失败尝试；它们不计入 321 strict。完整分类见 [`baseline/N0_status.json`](baseline/N0_status.json)。
+- N27 覆盖口径：N1 legacy 的 11,781 个函数起点不完整；原始字节扫描新增 7,979 个 prologue/SEH/entry/call-target 入口，N27 expanded code-entry 为 **19,760**。候选代码承载区为 32,113,608 字节；strict 体字节 354,486 对 broad regions 为 1.10%。详见 [`docs/N27_GLOBAL_FUNCTION_COVERAGE_MAP_2027-01-01.md`](docs/N27_GLOBAL_FUNCTION_COVERAGE_MAP_2027-01-01.md)。
 
 ## 基线与覆盖率口径
 
 - [`baseline/N0_repo_snapshot.md`](baseline/N0_repo_snapshot.md)：baseline commit、tree、核心文件哈希。
 - [`baseline/N0_status.json`](baseline/N0_status.json)：唯一状态源（strict / pending_clean / partial / secondary / attempted_failed / unanalyzed）。
 - [`baseline/N0_metric_reconciliation.md`](baseline/N0_metric_reconciliation.md)：解释 221、294/296/10、321/323/12 等口径差异。
-- [`baseline/N1_function_universe.csv`](baseline/N1_function_universe.csv)：全映像函数索引（11767 个 CSV 起点 + 14 个已知缺失 strict 起点，合并分母 11781）。
+- [`baseline/N1_function_universe.csv`](baseline/N1_function_universe.csv)：legacy Ghidra 函数索引（11767 个 CSV 起点 + 14 个已知缺失 strict 起点，合并 11781；不是完整的全映像覆盖分母，N27 expanded 为 19,760）。
 - [`baseline/N1_code_region_map.csv`](baseline/N1_code_region_map.csv)：按函数区间间隔 > 0x4000 聚合的 209 个代码区域。
 - [`baseline/N1_coverage_summary.md`](baseline/N1_coverage_summary.md)：覆盖率汇总与未分类目标统计。
 - [`baseline/N2_module_function_map.csv`](baseline/N2_module_function_map.csv)：321 strict + 17 pending_clean 的候选模块归类（证据与置信度列）。
@@ -50,6 +51,13 @@ Neverlose CS:GO legacy 核心（资源 **BINARY/101**）的静态逆向重建进
 - [`baseline/N26_module_edges.csv`](baseline/N26_module_edges.csv)：两端模块均已知的直接调用边明细。
 - [`baseline/N26_runtime_indirect_refs.csv`](baseline/N26_runtime_indirect_refs.csv)：TLS/cookie/lock/notify 等间接或字段级证据。
 - [`baseline/N26_module_summary.json`](baseline/N26_module_summary.json)：N26 机器可读统计。
+- [`docs/N27_GLOBAL_FUNCTION_COVERAGE_MAP_2027-01-01.md`](docs/N27_GLOBAL_FUNCTION_COVERAGE_MAP_2027-01-01.md)：N27 全局函数覆盖地图；公开 N1 legacy 11,781 与 N27 expanded 19,760 入口分母、32,113,608 字节 broad code regions、4,828 个 code-evidence 页及未知区域索引。
+- [`baseline/N27_image_region_map.csv`](baseline/N27_image_region_map.csv)：9 个映像区域的边界、字节数和入口统计。
+- [`baseline/N27_page_map.csv`](baseline/N27_page_map.csv)：13,569 个 4KB 页的分类与入口/函数体证据。
+- [`baseline/N27_function_boundaries.csv`](baseline/N27_function_boundaries.csv)：19,760 个 code-entry 候选的边界/来源/重叠字段。
+- [`baseline/N27_call_targets.csv`](baseline/N27_call_targets.csv)：574 个 canonical 直接调用目标及其 N27 入口映射。
+- [`baseline/N27_unknown_regions.csv`](baseline/N27_unknown_regions.csv)：919 个未知页段，共 3,013 页 / 12,341,248 字节。
+- [`baseline/N27_coverage_summary.json`](baseline/N27_coverage_summary.json)：N27 覆盖率与分母的机器可读汇总。
 
 ## 目录
 

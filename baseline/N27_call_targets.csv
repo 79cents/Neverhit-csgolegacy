@@ -1,0 +1,575 @@
+target_va,target_status,in_n27_entry_universe,target_region,in_broad_code_region,source_count,call_site_count,source_examples,evidence_examples
+0x412A23A0,unanalyzed,yes,R1_normal_code,yes,1,2,0x41595380,core_command_update_deobf11.c:1767 | core_command_update_deobf11.c:2157
+0x412A24C0,strict,yes,R1_normal_code,yes,15,15,0x412F0F50;0x41342820;0x4134E3E0;0x41372690;0x4137C3A0;0x413DA5D0;0x41412B40;0x41478390,core_vec24_414b5b00_deobf0.c:30 | core_pool_8870_414b8870_deobf0.c:44 | core_12b40_41412b40_deobf0.c:21 | core_da5d0_413da5d0_deobf0.c:29 | core_72690_41372690_deobf0.c:35
+0x412A25C0,strict,yes,R1_normal_code,yes,2,3,0x413FE770;0x413FE970,core_feedbackreader_413fe970_deobf2.c:714 | core_feedbackreader_413fe970_deobf2.c:716 | core_feedback770_413fe770_deobf0.c:95
+0x412A3310,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x414AC330,core_4ac330_414ac330_deobf0.c:76
+0x412A3500,strict,yes,R1_normal_code,yes,6,6,0x41342820;0x4134E3E0;0x4137C3A0;0x4149B660;0x414AB700;0x414AE530,core_342820_41342820_deobf0.c:48 | core_4ab700_414ab700_deobf1.c:137 | core_4ae530_414ae530_deobf0.c:63 | core_49b660_4149b660_deobf3.c:240 | core_37c3a0_4137c3a0_deobf0.c:14
+0x412A3510,unanalyzed,yes,R1_normal_code,yes,1,2,0x41595380,core_command_update_deobf11.c:1766 | core_command_update_deobf11.c:2158
+0x412A4CE0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41B7DB60,core_b7db60_41b7db60_deobf1.c:81
+0x412A53C0,strict,yes,R1_normal_code,yes,2,12,0x412A6C90;0x41367250,core_antiaim_owner_deobf2.c:1395 | core_antiaim_owner_deobf2.c:1414 | core_antiaim_owner_deobf2.c:1435 | core_antiaim_owner_deobf2.c:1456 | core_antiaim_owner_deobf2.c:1477
+0x412A6430,strict,yes,R1_normal_code,yes,2,3,0x4134E630;0x41477AF0,core_34e630_4134e630_deobf4.c:478 | core_477af0_41477af0_deobf1.c:47 | core_477af0_41477af0_deobf1.c:102
+0x412A6C90,strict,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:513
+0x412AB8A0,new_unanalyzed,yes,R1_normal_code,yes,2,3,0x414CD770;0x41B70940,core_b70940_41b70940_deobf0.c:25 | core_4cd770_414cd770_deobf1.c:108 | core_4cd770_414cd770_deobf1.c:278
+0x412AF300,strict,yes,R1_normal_code,yes,22,33,0x41477AF0;0x4147A2A0;0x4148CAE0;0x4148E8E0;0x4148EC00;0x4148F830;0x41490FA0;0x41491640,core_aimfire_deobf10.c:2758 | core_aimfire_deobf10.c:3684 | core_aimfire_deobf10.c:4610 | core_aimfire_deobf10.c:7064 | core_aimfire_deobf10.c:7918
+0x412B3250,unanalyzed,yes,R1_normal_code,yes,2,3,0x4137B6B0;0x415D7C80,core_37b6b0_4137b6b0_deobf0.c:23 | core_5d7c80_415d7c80_deobf0.c:47 | core_5d7c80_415d7c80_deobf0.c:80
+0x412B6250,unanalyzed,yes,R1_normal_code,yes,1,1,0x41459880,core_459880_41459880_deobf0.c:14
+0x412C0BF0,unanalyzed,yes,R1_normal_code,yes,1,1,0x4149ED20,core_49ed20_4149ed20_deobf0.c:57
+0x412CBF50,unanalyzed,yes,R1_normal_code,yes,3,3,0x4134BAD0;0x41B413A0;0x41B7DB60,core_34bad0_4134bad0_deobf1.c:49 | core_b413a0_41b413a0_deobf1.c:62 | core_b7db60_41b7db60_deobf1.c:136
+0x412CCBF0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41B7DB60,core_b7db60_41b7db60_deobf1.c:84
+0x412CE5F0,unanalyzed,yes,R1_normal_code,yes,3,3,0x41A241F0;0x41B413A0;0x41B7DB60,core_a241f0_41a241f0_deobf0.c:28 | core_b413a0_41b413a0_deobf1.c:144 | core_b7db60_41b7db60_deobf1.c:139
+0x412CEDC0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41382BD0,core_382bd0_41382bd0_deobf0.c:34
+0x412D42F0,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41A241F0,core_a241f0_41a241f0_deobf0.c:26
+0x412E95B0,unanalyzed,yes,R1_normal_code,yes,2,3,0x41B7DB60;0x41BC0660,core_bc0660_41bc0660_deobf0.c:44 | core_b7db60_41b7db60_deobf1.c:121 | core_b7db60_41b7db60_deobf1.c:171
+0x412E9E30,unanalyzed,yes,R1_normal_code,yes,1,3,0x4157105E,core_eventlistener_4157105e_deobf2.c:211 | core_eventlistener_4157105e_deobf2.c:468 | core_eventlistener_4157105e_deobf2.c:488
+0x412EA1B0,strict,yes,R1_normal_code,yes,3,5,0x412A6C90;0x41360E20;0x41367250,core_antiaim_owner_deobf2.c:1380 | core_antiaim_owner_deobf2.c:1531 | core_antiaim_owner_deobf2.c:1545 | core_60e20_41360e20_deobf0.c:138 | core_2a6c90_412a6c90_deobf1.c:125
+0x412EA9C0,unanalyzed,yes,R1_normal_code,yes,2,2,0x413646F0;0x41595380,core_command_update_deobf11.c:1833 | core_646f0_413646f0_deobf1.c:35
+0x412F0F50,strict,yes,R1_normal_code,yes,8,17,0x41335240;0x413FE970;0x41493C80;0x41496430;0x4149F8D0;0x414A5310;0x414AB700;0x414C3840,core_feedbackreader_413fe970_deobf2.c:598 | core_493c80_41493c80_deobf3.c:204 | core_49f8d0_4149f8d0_deobf1.c:66 | core_4a5310_414a5310_deobf1.c:66 | core_496430_41496430_deobf1.c:63
+0x412F2470,unanalyzed,yes,R1_normal_code,yes,1,1,0x41412B40,core_12b40_41412b40_deobf0.c:19
+0x412F6F30,strict,yes,R1_normal_code,yes,1,5,0x413FD8F0,core_helper_413fd8f0_deobf1.c:157 | core_helper_413fd8f0_deobf1.c:182 | core_helper_413fd8f0_deobf1.c:206 | core_helper_413fd8f0_deobf1.c:376 | core_helper_413fd8f0_deobf1.c:377
+0x412FBA90,unanalyzed,yes,R1_normal_code,yes,2,3,0x41382BD0;0x413833B0,core_382bd0_41382bd0_deobf0.c:27 | core_382bd0_41382bd0_deobf0.c:44 | core_3833b0_413833b0_deobf0.c:13
+0x412FF910,unanalyzed,yes,R1_normal_code,yes,1,1,0x41BC0660,core_bc0660_41bc0660_deobf0.c:47
+0x413017B0,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1798
+0x41304340,strict,yes,R1_normal_code,yes,1,2,0x4147A2A0,core_aimfire_deobf10.c:1851 | core_aimfire_deobf10.c:5798
+0x4130B9A0,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x414C4B20,core_c4b20_414c4b20_deobf2.c:59
+0x4130EC50,unanalyzed,yes,R1_normal_code,yes,1,1,0x41A241F0,core_a241f0_41a241f0_deobf0.c:27
+0x413127E0,strict,yes,R1_normal_code,yes,2,2,0x413605B0;0x413646F0,core_605b0_413605b0_deobf1.c:33 | core_646f0_413646f0_deobf1.c:36
+0x413130E0,strict,yes,R1_normal_code,yes,20,36,0x41361E20;0x41365040;0x41367250;0x41399C10;0x413A0E90;0x413FE970;0x4146B2E0;0x4147A2A0,core_command_update_deobf11.c:698 | core_command_update_deobf11.c:865 | core_wrapper_deobf2.c:120 | core_wrapper_deobf2.c:448 | core_wrapper_deobf2.c:696
+0x41314F00,unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1832
+0x4131BFF0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41A241F0,core_a241f0_41a241f0_deobf0.c:23
+0x4131C0B0,unanalyzed,yes,R1_normal_code,yes,1,1,0x419951E0,core_9951e0_419951e0_deobf0.c:115
+0x4132CAB0,strict,yes,R1_normal_code,yes,3,3,0x413EEF10;0x415728F0;0x4159F590,core_3eef10_413eef10_deobf0.c:193 | core_59f590_4159f590_deobf0.c:193 | core_5728f0_415728f0_deobf0.c:225
+0x4132EAB0,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1906
+0x413341E0,strict,yes,R1_normal_code,yes,8,9,0x413F9580;0x413FFE80;0x41478530;0x4147A2A0;0x4149B660;0x4149F8D0;0x414A5530;0x414BA1E0,core_aimfire_deobf10.c:3972 | core_aimfire_deobf10.c:7573 | core_pendingshot_414ba1e0_deobf1.c:263 | core_fe80_413ffe80_deobf4.c:105 | core_4a5530_414a5530_deobf2.c:1357
+0x41334340,strict,yes,R1_normal_code,yes,3,3,0x41494F90;0x414BF4F0;0x415728F0,core_494f90_41494f90_deobf0.c:43 | core_4bf4f0_414bf4f0_deobf0.c:45 | core_5728f0_415728f0_deobf0.c:110
+0x41335240,strict,yes,R1_normal_code,yes,3,7,0x413FE970;0x41496430;0x4149F8D0,core_feedbackreader_413fe970_deobf2.c:609 | core_feedbackreader_413fe970_deobf2.c:612 | core_feedbackreader_413fe970_deobf2.c:615 | core_feedbackreader_413fe970_deobf2.c:617 | core_feedbackreader_413fe970_deobf2.c:722
+0x413353E0,strict,yes,R1_normal_code,yes,1,1,0x413FE970,core_feedbackreader_413fe970_deobf2.c:107
+0x4133A9F0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:785
+0x4133AA00,unanalyzed,yes,R1_normal_code,yes,1,2,0x414C0A50,core_classifier_414c0a50_deobf2.c:435 | core_classifier_414c0a50_deobf2.c:439
+0x41342820,strict,yes,R1_normal_code,yes,1,1,0x41343D00,core_343d00_41343d00_deobf0.c:104
+0x41343200,strict,yes,R1_normal_code,yes,1,1,0x4135F0E0,core_5f0e0_4135f0e0_deobf3.c:60
+0x41343B20,strict,yes,R1_normal_code,yes,16,19,0x413F3AC0;0x413F9580;0x413F9E00;0x413FE970;0x413FFE80;0x41478530;0x4147A2A0;0x4148EC00,core_aimfire_deobf10.c:3954 | core_aimfire_deobf10.c:7551 | core_pendingshot_414ba1e0_deobf1.c:261 | core_classifier_414c0a50_deobf2.c:171 | core_feedbackreader_413fe970_deobf2.c:104
+0x41343D00,strict,yes,R1_normal_code,yes,2,3,0x41478530;0x4148BCF0,core_8bcf0_4148bcf0_deobf1.c:178 | core_78530_41478530_deobf2.c:59 | core_78530_41478530_deobf2.c:70
+0x41346890,strict,yes,R1_normal_code,yes,3,3,0x4149C740;0x414C0A50;0x41B6D170,core_classifier_414c0a50_deobf2.c:836 | core_6d170_41b6d170_deobf2.c:372 | core_49c740_4149c740_deobf1.c:814
+0x41346B50,strict,yes,R1_normal_code,yes,3,3,0x413EEF10;0x415728F0;0x4159F590,core_3eef10_413eef10_deobf0.c:228 | core_59f590_4159f590_deobf0.c:228 | core_5728f0_415728f0_deobf0.c:256
+0x41347260,unanalyzed,yes,R1_normal_code,yes,1,1,0x41334340,core_334340_41334340_deobf0.c:22
+0x41348940,strict,yes,R1_normal_code,yes,1,8,0x4147A2A0,core_aimfire_deobf10.c:3652 | core_aimfire_deobf10.c:3657 | core_aimfire_deobf10.c:3902 | core_aimfire_deobf10.c:3907 | core_aimfire_deobf10.c:6174
+0x41348A60,strict,yes,R1_normal_code,yes,1,1,0x413FE970,core_feedbackreader_413fe970_deobf2.c:101
+0x4134BAD0,strict,yes,R1_normal_code,yes,3,3,0x413EEF10;0x415728F0;0x4159F590,core_3eef10_413eef10_deobf0.c:162 | core_59f590_4159f590_deobf0.c:162 | core_5728f0_415728f0_deobf0.c:193
+0x4134E3E0,strict,yes,R1_normal_code,yes,1,1,0x41343200,core_43200_41343200_deobf0.c:79
+0x41351E00,strict,yes,R1_normal_code,yes,2,2,0x414BA1E0;0x414C0A50,core_pendingshot_414ba1e0_deobf1.c:259 | core_classifier_414c0a50_deobf2.c:549
+0x41352470,attempted_failed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:784
+0x4135F0E0,strict,yes,R1_normal_code,yes,8,9,0x413F9580;0x413FFE80;0x41478530;0x4147A2A0;0x4149B660;0x4149F8D0;0x414A5530;0x414BA1E0,core_aimfire_deobf10.c:3974 | core_aimfire_deobf10.c:7575 | core_pendingshot_414ba1e0_deobf1.c:264 | core_fe80_413ffe80_deobf4.c:107 | core_4a5530_414a5530_deobf2.c:1358
+0x4135F5F0,strict,yes,R1_normal_code,yes,6,12,0x41479120;0x414B4A30;0x414BB150;0x414C4A50;0x415D7C80;0x41A39380,core_bb150_414bb150_deobf0.c:22 | core_c4a50_414c4a50_deobf0.c:13 | core_a39380_41a39380_deobf0.c:122 | core_a39380_41a39380_deobf0.c:184 | core_a39380_41a39380_deobf0.c:186
+0x413602B0,strict,yes,R1_normal_code,yes,3,5,0x41360E20;0x41367250;0x4157105E,core_antiaim_owner_deobf2.c:1381 | core_antiaim_owner_deobf2.c:1532 | core_antiaim_owner_deobf2.c:1546 | core_eventlistener_4157105e_deobf2.c:997 | core_60e20_41360e20_deobf0.c:140
+0x413605B0,strict,yes,R1_normal_code,yes,1,1,0x41367250,core_antiaim_owner_deobf2.c:1176
+0x413609A0,strict,yes,R1_normal_code,yes,1,1,0x41362A50,core_nestedduck_41362a50_deobf2.c:145
+0x41360DE0,strict,yes,R1_normal_code,yes,1,1,0x41367250,core_antiaim_owner_deobf2.c:1133
+0x41360E20,strict,yes,R1_normal_code,yes,1,2,0x41367250,core_antiaim_owner_deobf2.c:1613 | core_antiaim_owner_deobf2.c:1867
+0x413611C0,strict,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1799
+0x41361E20,strict,yes,R1_normal_code,yes,1,1,0x41367250,core_antiaim_owner_deobf2.c:1583
+0x41362A50,strict,yes,R1_normal_code,yes,1,1,0x413611C0,core_prep_413611c0_deobf2.c:39
+0x413646F0,strict,yes,R1_normal_code,yes,1,1,0x41367250,core_antiaim_owner_deobf2.c:1157
+0x41365040,strict,yes,R1_normal_code,yes,1,1,0x413646F0,core_646f0_413646f0_deobf1.c:99
+0x41365CF0,strict,yes,R1_normal_code,yes,1,1,0x41367250,core_antiaim_owner_deobf2.c:169
+0x41365EF0,strict,yes,R1_normal_code,yes,1,1,0x41367250,core_antiaim_owner_deobf2.c:849
+0x41366790,pending_clean,yes,R1_normal_code,yes,1,1,0x41361E20,core_361e20_41361e20_deobf1.c:151
+0x41366D60,strict,yes,R1_normal_code,yes,1,1,0x41367250,core_antiaim_owner_deobf2.c:262
+0x41367250,strict,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1847
+0x4136CC20,strict,yes,R1_normal_code,yes,1,1,0x41370D00,core_370d00_41370d00_deobf1.c:64
+0x4136DC60,strict,yes,R1_normal_code,yes,1,1,0x413646F0,core_646f0_413646f0_deobf1.c:94
+0x4136DF20,strict,yes,R1_normal_code,yes,5,6,0x41365040;0x413FD8F0;0x4149C740;0x414B2B20;0x414BB250,core_helper_413fd8f0_deobf1.c:466 | core_helper_413fd8f0_deobf1.c:490 | core_bb250_414bb250_deobf2.c:139 | core_65040_41365040_deobf2.c:434 | core_4b2b20_414b2b20_deobf4.c:304
+0x4136F1D0,strict,yes,R1_normal_code,yes,1,1,0x4136DF20,core_36df20_4136df20_deobf1.c:200
+0x4136FFA0,strict,yes,R1_normal_code,yes,2,3,0x4136DF20;0x413715B0,core_36df20_4136df20_deobf1.c:184 | core_3715b0_413715b0_deobf1.c:90 | core_3715b0_413715b0_deobf1.c:175
+0x41370710,strict,yes,R1_normal_code,yes,3,13,0x4136DF20;0x41371CA0;0x414A5530,core_4a5530_414a5530_deobf2.c:222 | core_4a5530_414a5530_deobf2.c:224 | core_4a5530_414a5530_deobf2.c:226 | core_4a5530_414a5530_deobf2.c:228 | core_4a5530_414a5530_deobf2.c:230
+0x41370D00,strict,yes,R1_normal_code,yes,4,4,0x4136DF20;0x41371CA0;0x414793D0;0x4148C720,core_36df20_4136df20_deobf1.c:450 | core_371ca0_41371ca0_deobf0.c:10 | core_48c720_4148c720_deobf1.c:63 | core_793d0_414793d0_deobf2.c:94
+0x413715B0,strict,yes,R1_normal_code,yes,1,1,0x41371D00,core_371d00_41371d00_deobf1.c:136
+0x41371CA0,strict,yes,R1_normal_code,yes,1,2,0x4149C740,core_49c740_4149c740_deobf1.c:447 | core_49c740_4149c740_deobf1.c:477
+0x41371D00,strict,yes,R1_normal_code,yes,1,1,0x4136DF20,core_36df20_4136df20_deobf1.c:494
+0x413724B0,strict,yes,R1_normal_code,yes,1,1,0x4136DF20,core_36df20_4136df20_deobf1.c:458
+0x41372690,strict,yes,R1_normal_code,yes,1,1,0x41372890,core_72890_41372890_deobf2.c:176
+0x41372890,strict,yes,R1_normal_code,yes,1,1,0x414C0590,core_pendingconsumer_414c0590_deobf1.c:94
+0x4137B6B0,strict,yes,R1_normal_code,yes,5,5,0x414B5C80;0x414BB980;0x414BC540;0x414BE850;0x414C0A50,core_classifier_414c0a50_deobf2.c:308 | core_b5c80_414b5c80_deobf2.c:271 | core_bb980_414bb980_deobf2.c:214 | core_bc540_414bc540_deobf3.c:410 | core_be850_414be850_deobf2.c:253
+0x4137C3A0,strict,yes,R1_normal_code,yes,3,3,0x413EEF10;0x415728F0;0x4159F590,core_3eef10_413eef10_deobf0.c:86 | core_59f590_4159f590_deobf0.c:86 | core_5728f0_415728f0_deobf0.c:146
+0x4137D0D0,strict,yes,R1_normal_code,yes,1,2,0x4147A2A0,core_aimfire_deobf10.c:3998 | core_aimfire_deobf10.c:7599
+0x41382BD0,strict,yes,R1_normal_code,yes,3,3,0x413EEF10;0x415728F0;0x4159F590,core_3eef10_413eef10_deobf0.c:129 | core_59f590_4159f590_deobf0.c:129 | core_5728f0_415728f0_deobf0.c:162
+0x413833B0,strict,yes,R1_normal_code,yes,2,2,0x413EEF10;0x4159F590,core_3eef10_413eef10_deobf0.c:109 | core_59f590_4159f590_deobf0.c:109
+0x41383BF0,unanalyzed,yes,R1_normal_code,yes,1,1,0x4137C3A0,core_37c3a0_4137c3a0_deobf0.c:36
+0x4138B500,unanalyzed,yes,R1_normal_code,yes,1,1,0x4137D0D0,core_37d0d0_4137d0d0_deobf1.c:66
+0x4138D910,unanalyzed,yes,R1_normal_code,yes,1,1,0x4137B6B0,core_37b6b0_4137b6b0_deobf0.c:12
+0x413919A0,unanalyzed,yes,R1_normal_code,yes,1,1,0x4137B6B0,core_37b6b0_4137b6b0_deobf0.c:22
+0x41394770,strict,yes,R1_normal_code,yes,3,3,0x413EEF10;0x415728F0;0x4159F590,core_3eef10_413eef10_deobf0.c:188 | core_59f590_4159f590_deobf0.c:188 | core_5728f0_415728f0_deobf0.c:219
+0x41395030,strict,yes,R1_normal_code,yes,3,4,0x4147A2A0;0x414A0210;0x41595380,core_command_update_deobf11.c:1851 | core_aimfire_deobf10.c:8527 | core_4a0210_414a0210_deobf1.c:262 | core_4a0210_414a0210_deobf1.c:764
+0x41396300,unanalyzed,yes,R1_normal_code,yes,1,1,0x413999E0,core_3999e0_413999e0_deobf1.c:29
+0x413999E0,strict,yes,R1_normal_code,yes,1,1,0x41395030,core_395030_41395030_deobf4.c:67
+0x41399C10,strict,yes,R1_normal_code,yes,2,2,0x4147A2A0;0x41595380,core_command_update_deobf11.c:527 | core_aimfire_deobf10.c:8522
+0x4139C060,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1801
+0x4139CBE0,strict,yes,R1_normal_code,yes,3,5,0x413A0E90;0x4147A2A0;0x414A5530,core_aimfire_deobf10.c:2743 | core_aimfire_deobf10.c:5126 | core_aimfire_deobf10.c:6835 | core_4a5530_414a5530_deobf2.c:1130 | core_3a0e90_413a0e90_deobf2.c:81
+0x413A0E90,strict,yes,R1_normal_code,yes,3,3,0x41395030;0x4147A2A0;0x41491640,core_aimfire_deobf10.c:887 | core_395030_41395030_deobf4.c:179 | core_491640_41491640_deobf2.c:701
+0x413A1210,unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1980
+0x413A2BA0,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1830
+0x413A47D0,unanalyzed,yes,R1_normal_code,yes,1,1,0x419951E0,core_9951e0_419951e0_deobf0.c:56
+0x413C0960,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1836
+0x413C0CE0,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1800
+0x413C54C0,pending_clean,yes,R1_normal_code,yes,2,2,0x419951E0;0x41BC0660,core_bc0660_41bc0660_deobf0.c:61 | core_9951e0_419951e0_deobf0.c:118
+0x413C7110,unanalyzed,yes,R1_normal_code,yes,1,1,0x41BC0660,core_bc0660_41bc0660_deobf0.c:48
+0x413CEAB0,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41BC0660,core_bc0660_41bc0660_deobf0.c:74
+0x413CFC60,unanalyzed,yes,R1_normal_code,yes,1,1,0x413C54C0,core_3c54c0_413c54c0_deobf0.c:50
+0x413D4550,unanalyzed,yes,R1_normal_code,yes,1,1,0x41479120,core_479120_41479120_deobf0.c:45
+0x413DA130,unanalyzed,yes,R1_normal_code,yes,2,2,0x413EEF10;0x415728F0,core_3eef10_413eef10_deobf0.c:98 | core_5728f0_415728f0_deobf0.c:156
+0x413DA5D0,strict,yes,R1_normal_code,yes,1,1,0x414C0590,core_pendingconsumer_414c0590_deobf1.c:70
+0x413DFD40,unanalyzed,yes,R1_normal_code,yes,2,3,0x41479120;0x414B4A30,core_479120_41479120_deobf0.c:83 | core_479120_41479120_deobf0.c:84 | core_4b4a30_414b4a30_deobf0.c:67
+0x413EEF10,strict,yes,R1_normal_code,yes,6,7,0x4147A2A0;0x414B5C80;0x414BB980;0x414BC540;0x414BE850;0x414C0A50,core_aimfire_deobf10.c:4302 | core_aimfire_deobf10.c:7905 | core_classifier_414c0a50_deobf2.c:995 | core_b5c80_414b5c80_deobf2.c:315 | core_bb980_414bb980_deobf2.c:256
+0x413F3A40,strict,yes,R1_normal_code,yes,2,2,0x4134E630;0x414AB5D0,core_34e630_4134e630_deobf4.c:157 | core_ab5d0_414ab5d0_deobf0.c:47
+0x413F3AC0,strict,yes,R1_normal_code,yes,5,9,0x413F89C0;0x413F9E00;0x413FD8F0;0x4148BCF0;0x414A5530,core_helper_413fd8f0_deobf1.c:150 | core_helper_413fd8f0_deobf1.c:171 | core_helper_413fd8f0_deobf1.c:195 | core_helper_413fd8f0_deobf1.c:342 | core_helper_413fd8f0_deobf1.c:360
+0x413F45C0,strict,yes,R1_normal_code,yes,2,3,0x41478530;0x414AB700,core_78530_41478530_deobf2.c:56 | core_78530_41478530_deobf2.c:67 | core_4ab700_414ab700_deobf1.c:272
+0x413F4620,strict,yes,R1_normal_code,yes,1,1,0x413F9E00,core_3f9e00_413f9e00_deobf1.c:259
+0x413F4A00,strict,yes,R1_normal_code,yes,2,5,0x413F4620;0x413F9E00,core_3f9e00_413f9e00_deobf1.c:244 | core_3f9e00_413f9e00_deobf1.c:251 | core_3f9e00_413f9e00_deobf1.c:256 | core_3f9e00_413f9e00_deobf1.c:269 | core_3f4620_413f4620_deobf0.c:18
+0x413F4D70,strict,yes,R1_normal_code,yes,4,5,0x4147A2A0;0x41496DB0;0x414B99E0;0x414C0A50,core_aimfire_deobf10.c:5015 | core_aimfire_deobf10.c:8514 | core_classifier_414c0a50_deobf2.c:897 | core_b99e0_414b99e0_deobf3.c:85 | core_496db0_41496db0_deobf4.c:1004
+0x413F6B40,strict,yes,R1_normal_code,yes,2,3,0x4147A2A0;0x41496DB0,core_aimfire_deobf10.c:3380 | core_aimfire_deobf10.c:7209 | core_496db0_41496db0_deobf4.c:1248
+0x413F6D50,strict,yes,R1_normal_code,yes,4,4,0x41477AF0;0x4148F180;0x4148F830;0x41496430,core_477af0_41477af0_deobf1.c:66 | core_48f830_4148f830_deobf2.c:325 | core_496430_41496430_deobf1.c:24 | core_48f180_4148f180_deobf1.c:203
+0x413F6DB0,strict,yes,R1_normal_code,yes,7,9,0x41478530;0x4147A2A0;0x4148F180;0x41495850;0x4149C000;0x4149F8D0;0x414C0A50,core_aimfire_deobf10.c:3958 | core_aimfire_deobf10.c:7555 | core_classifier_414c0a50_deobf2.c:442 | core_classifier_414c0a50_deobf2.c:490 | core_78530_41478530_deobf2.c:37
+0x413F77E0,strict,yes,R1_normal_code,yes,5,5,0x413FA900;0x41478530;0x4148BCF0;0x4149C740;0x414B27A0,core_8bcf0_4148bcf0_deobf1.c:72 | core_78530_41478530_deobf2.c:55 | core_3fa900_413fa900_deobf1.c:790 | core_49c740_4149c740_deobf1.c:350 | core_4b27a0_414b27a0_deobf1.c:51
+0x413F8870,strict,yes,R1_normal_code,yes,2,2,0x4134E630;0x414AB5D0,core_34e630_4134e630_deobf4.c:155 | core_ab5d0_414ab5d0_deobf0.c:45
+0x413F89C0,strict,yes,R1_normal_code,yes,3,4,0x413FA900;0x4147A2A0;0x4148BCF0,core_aimfire_deobf10.c:3995 | core_aimfire_deobf10.c:7596 | core_8bcf0_4148bcf0_deobf1.c:177 | core_3fa900_413fa900_deobf1.c:701
+0x413F8AB0,strict,yes,R1_normal_code,yes,4,4,0x41493C80;0x41496DB0;0x414B99E0;0x414C0A50,core_classifier_414c0a50_deobf2.c:415 | core_b99e0_414b99e0_deobf3.c:67 | core_493c80_41493c80_deobf3.c:201 | core_496db0_41496db0_deobf4.c:976
+0x413F94D0,unanalyzed,yes,R1_normal_code,yes,1,2,0x4148F180,core_48f180_4148f180_deobf1.c:206 | core_48f180_4148f180_deobf1.c:235
+0x413F9580,strict,yes,R1_normal_code,yes,1,1,0x413F9E00,core_3f9e00_413f9e00_deobf1.c:174
+0x413F9DD0,strict,yes,R1_normal_code,yes,1,1,0x4147A2A0,core_aimfire_deobf10.c:982
+0x413F9E00,strict,yes,R1_normal_code,yes,3,5,0x4148F180;0x41496430;0x4149F8D0,core_49f8d0_4149f8d0_deobf1.c:57 | core_49f8d0_4149f8d0_deobf1.c:89 | core_496430_41496430_deobf1.c:29 | core_496430_41496430_deobf1.c:44 | core_48f180_4148f180_deobf1.c:272
+0x413FA900,strict,yes,R1_normal_code,yes,5,6,0x4147A2A0;0x41496DB0;0x414B99E0;0x414BAD30;0x414BE620,core_aimfire_deobf10.c:2063 | core_aimfire_deobf10.c:6222 | core_pairselection_414bad30_deobf1.c:98 | core_be620_414be620_deobf1.c:46 | core_b99e0_414b99e0_deobf3.c:73
+0x413FD8F0,strict,yes,R1_normal_code,yes,1,1,0x413FE970,core_feedbackreader_413fe970_deobf2.c:147
+0x413FE710,strict,yes,R1_normal_code,yes,3,6,0x4147A2A0;0x4148F180;0x4149F8D0,core_aimfire_deobf10.c:3402 | core_aimfire_deobf10.c:7228 | core_49f8d0_4149f8d0_deobf1.c:37 | core_48f180_4148f180_deobf1.c:51 | core_48f180_4148f180_deobf1.c:205
+0x413FE770,strict,yes,R1_normal_code,yes,2,2,0x413F8870;0x413FE970,core_feedbackreader_413fe970_deobf2.c:91 | core_f8870_413f8870_deobf0.c:22
+0x413FE970,strict,yes,R1_normal_code,yes,1,1,0x413F3A40,core_f3a40_413f3a40_deobf0.c:21
+0x413FFE80,strict,yes,R1_normal_code,yes,1,1,0x413F3AC0,core_helper_413f3ac0_deobf3.c:92
+0x41400BF0,strict,yes,R1_normal_code,yes,8,10,0x413F9580;0x4148F180;0x4148F830;0x41495850;0x414961E0;0x4149C000;0x414A5310;0x414AB700,core_495850_41495850_deobf3.c:108 | core_48f830_4148f830_deobf2.c:372 | core_49c000_4149c000_deobf0.c:186 | core_4a5310_414a5310_deobf1.c:57 | core_4ab700_414ab700_deobf1.c:255
+0x41407940,partial,yes,R1_normal_code,yes,1,1,0x4157105E,core_eventlistener_4157105e_deobf2.c:1012
+0x4140C710,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1841
+0x41412B40,strict,yes,R1_normal_code,yes,1,1,0x414BA1E0,core_pendingshot_414ba1e0_deobf1.c:123
+0x41412FE0,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1848
+0x414134A0,strict,yes,R1_normal_code,yes,6,8,0x413611C0;0x41367250;0x4147A2A0;0x41495850;0x41496DB0;0x414B2B20,core_aimfire_deobf10.c:332 | core_aimfire_deobf10.c:3144 | core_aimfire_deobf10.c:7145 | core_antiaim_owner_deobf2.c:1572 | core_prep_413611c0_deobf2.c:48
+0x41413F60,unanalyzed,yes,R1_normal_code,yes,1,1,0x414C0A50,core_classifier_414c0a50_deobf2.c:680
+0x414142B0,unanalyzed,yes,R1_normal_code,yes,1,1,0x4157105E,core_eventlistener_4157105e_deobf2.c:200
+0x41418E00,unanalyzed,yes,R1_normal_code,yes,1,1,0x4157105E,core_eventlistener_4157105e_deobf2.c:1013
+0x41419990,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1860
+0x4141CB50,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1755
+0x41427FA0,strict,yes,R1_normal_code,yes,2,6,0x4147A2A0;0x41595380,core_command_update_deobf11.c:1797 | core_command_update_deobf11.c:1849 | core_aimfire_deobf10.c:3591 | core_aimfire_deobf10.c:3841 | core_aimfire_deobf10.c:6113
+0x41428C40,pending_clean,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1850
+0x41429A30,unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:2022
+0x4142C1A0,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1835
+0x414585B0,unanalyzed,yes,R1_normal_code,yes,1,3,0x41595380,core_command_update_deobf11.c:1758 | core_command_update_deobf11.c:2137 | core_command_update_deobf11.c:2197
+0x414595F0,unanalyzed,yes,R1_normal_code,yes,1,3,0x41A39380,core_a39380_41a39380_deobf0.c:215 | core_a39380_41a39380_deobf0.c:222 | core_a39380_41a39380_deobf0.c:240
+0x41459880,strict,yes,R1_normal_code,yes,2,8,0x41927920;0x41A39380,core_927920_41927920_deobf0.c:27 | core_927920_41927920_deobf0.c:44 | core_a39380_41a39380_deobf0.c:121 | core_a39380_41a39380_deobf0.c:131 | core_a39380_41a39380_deobf0.c:136
+0x4145A980,unanalyzed,yes,R1_normal_code,yes,1,3,0x41A39380,core_a39380_41a39380_deobf0.c:91 | core_a39380_41a39380_deobf0.c:114 | core_a39380_41a39380_deobf0.c:246
+0x4145BF00,unanalyzed,yes,R1_normal_code,yes,2,2,0x414B4A30;0x414BB150,core_bb150_414bb150_deobf0.c:31 | core_4b4a30_414b4a30_deobf0.c:96
+0x4145F7F0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41A39380,core_a39380_41a39380_deobf0.c:244
+0x41463D90,unanalyzed,yes,R1_normal_code,yes,1,2,0x41A39380,core_a39380_41a39380_deobf0.c:147 | core_a39380_41a39380_deobf0.c:154
+0x41468BA0,unanalyzed,yes,R1_normal_code,yes,2,2,0x413611C0;0x41491640,core_prep_413611c0_deobf2.c:138 | core_491640_41491640_deobf2.c:315
+0x4146B100,strict,yes,R1_normal_code,yes,1,18,0x4146B2E0,core_6b2e0_4146b2e0_deobf4.c:151 | core_6b2e0_4146b2e0_deobf4.c:671 | core_6b2e0_4146b2e0_deobf4.c:696 | core_6b2e0_4146b2e0_deobf4.c:699 | core_6b2e0_4146b2e0_deobf4.c:748
+0x4146B2E0,strict,yes,R1_normal_code,yes,3,3,0x41343200;0x413611C0;0x41491640,core_prep_413611c0_deobf2.c:142 | core_491640_41491640_deobf2.c:568 | core_43200_41343200_deobf0.c:163
+0x41473900,strict,yes,R1_normal_code,yes,1,1,0x4148CAE0,core_48cae0_4148cae0_deobf3.c:509
+0x41473980,unanalyzed,yes,R1_normal_code,yes,1,1,0x414A5530,core_4a5530_414a5530_deobf2.c:1023
+0x414741E0,unanalyzed,yes,R1_normal_code,yes,1,1,0x4148F830,core_48f830_4148f830_deobf2.c:84
+0x41476160,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1685
+0x41477AF0,strict,yes,R1_normal_code,yes,2,3,0x4147A2A0;0x4148CAE0,core_aimfire_deobf10.c:2047 | core_aimfire_deobf10.c:6206 | core_48cae0_4148cae0_deobf3.c:342
+0x41478390,strict,yes,R1_normal_code,yes,4,10,0x41490FA0;0x41495330;0x4149C450;0x414AC630,core_490fa0_41490fa0_deobf0.c:61 | core_490fa0_41490fa0_deobf0.c:265 | core_495330_41495330_deobf0.c:40 | core_495330_41495330_deobf0.c:135 | core_495330_41495330_deobf0.c:178
+0x41478530,strict,yes,R1_normal_code,yes,1,1,0x414A5530,core_4a5530_414a5530_deobf2.c:255
+0x41479120,strict,yes,R1_normal_code,yes,1,1,0x41494F90,core_494f90_41494f90_deobf0.c:61
+0x414793D0,strict,yes,R1_normal_code,yes,3,5,0x4148EC00;0x414A5530;0x414AB5D0,core_4a5530_414a5530_deobf2.c:1659 | core_48ec00_4148ec00_deobf2.c:49 | core_48ec00_4148ec00_deobf2.c:58 | core_ab5d0_414ab5d0_deobf0.c:26 | core_ab5d0_414ab5d0_deobf0.c:35
+0x414797E0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41496DB0,core_496db0_41496db0_deobf4.c:996
+0x4147A2A0,strict,yes,R1_normal_code,yes,1,1,0x414AE770,core_wrapper_deobf2.c:388
+0x4148B150,strict,yes,R1_normal_code,yes,2,2,0x4148F830;0x41495850,core_495850_41495850_deobf3.c:89 | core_48f830_4148f830_deobf2.c:353
+0x4148B3B0,strict,yes,R1_normal_code,yes,2,2,0x4149B660;0x414A4EC0,core_49b660_4149b660_deobf3.c:204 | core_4a4ec0_414a4ec0_deobf0.c:82
+0x4148BCF0,strict,yes,R1_normal_code,yes,1,1,0x414A5530,core_4a5530_414a5530_deobf2.c:252
+0x4148C480,strict,yes,R1_normal_code,yes,1,2,0x4147A2A0,core_aimfire_deobf10.c:465 | core_aimfire_deobf10.c:5113
+0x4148C720,strict,yes,R1_normal_code,yes,1,1,0x414A5530,core_4a5530_414a5530_deobf2.c:1633
+0x4148C910,unanalyzed,yes,R1_normal_code,yes,1,1,0x4148F830,core_48f830_4148f830_deobf2.c:400
+0x4148CAE0,strict,yes,R1_normal_code,yes,1,2,0x4147A2A0,core_aimfire_deobf10.c:1939 | core_aimfire_deobf10.c:5885
+0x4148E5A0,strict,yes,R1_normal_code,yes,2,4,0x414A4EC0;0x414AE650,core_4ae650_414ae650_deobf0.c:46 | core_4a4ec0_414a4ec0_deobf0.c:93 | core_4a4ec0_414a4ec0_deobf0.c:108 | core_4a4ec0_414a4ec0_deobf0.c:119
+0x4148E8E0,strict,yes,R1_normal_code,yes,3,5,0x41491640;0x4149FB10;0x414A0210,core_49fb10_4149fb10_deobf2.c:61 | core_4a0210_414a0210_deobf1.c:208 | core_491640_41491640_deobf2.c:123 | core_491640_41491640_deobf2.c:723 | core_491640_41491640_deobf2.c:727
+0x4148EB00,strict,yes,R1_normal_code,yes,1,1,0x4149E5F0,core_49e5f0_4149e5f0_deobf0.c:10
+0x4148EC00,strict,yes,R1_normal_code,yes,1,1,0x414A5530,core_4a5530_414a5530_deobf2.c:679
+0x4148F180,pending_clean,yes,R1_normal_code,yes,1,1,0x41496DB0,core_496db0_41496db0_deobf4.c:563
+0x4148F830,strict,yes,R1_normal_code,yes,1,2,0x4147A2A0,core_aimfire_deobf10.c:2674 | core_aimfire_deobf10.c:6825
+0x41490890,strict,yes,R1_normal_code,yes,1,1,0x4149C740,core_49c740_4149c740_deobf1.c:763
+0x41490FA0,strict,yes,R1_normal_code,yes,1,2,0x414A5530,core_4a5530_414a5530_deobf2.c:1478 | core_4a5530_414a5530_deobf2.c:1649
+0x41491640,strict,yes,R1_normal_code,yes,1,1,0x4147A2A0,core_aimfire_deobf10.c:995
+0x41493AF0,unanalyzed,yes,R1_normal_code,yes,2,3,0x414965F0;0x414B2B20,core_4b2b20_414b2b20_deobf4.c:308 | core_4b2b20_414b2b20_deobf4.c:343 | core_4965f0_414965f0_deobf1.c:21
+0x41493C80,strict,yes,R1_normal_code,yes,1,4,0x4147A2A0,core_aimfire_deobf10.c:1870 | core_aimfire_deobf10.c:1930 | core_aimfire_deobf10.c:5818 | core_aimfire_deobf10.c:5876
+0x41494A40,strict,yes,R1_normal_code,yes,1,1,0x414B4220,core_4b4220_414b4220_deobf1.c:225
+0x41494D80,strict,yes,R1_normal_code,yes,2,2,0x4148CAE0;0x41493C80,core_493c80_41493c80_deobf3.c:250 | core_48cae0_4148cae0_deobf3.c:341
+0x41494F90,strict,yes,R1_normal_code,yes,1,2,0x4147A2A0,core_aimfire_deobf10.c:4297 | core_aimfire_deobf10.c:7902
+0x414950C0,strict,yes,R1_normal_code,yes,1,2,0x41493C80,core_493c80_41493c80_deobf3.c:267 | core_493c80_41493c80_deobf3.c:288
+0x41495330,strict,yes,R1_normal_code,yes,1,2,0x414A5530,core_4a5530_414a5530_deobf2.c:1463 | core_4a5530_414a5530_deobf2.c:1640
+0x41495740,unanalyzed,yes,R1_normal_code,yes,1,1,0x4149C740,core_49c740_4149c740_deobf1.c:171
+0x41495850,strict,yes,R1_normal_code,yes,1,1,0x4147A2A0,core_aimfire_deobf10.c:5051
+0x41496100,unanalyzed,yes,R1_normal_code,yes,1,1,0x4149C740,core_49c740_4149c740_deobf1.c:503
+0x414961E0,strict,yes,R1_normal_code,yes,1,1,0x41496430,core_496430_41496430_deobf1.c:26
+0x41496430,strict,yes,R1_normal_code,yes,1,1,0x414B4220,core_4b4220_414b4220_deobf1.c:190
+0x414965B0,strict,yes,R1_normal_code,yes,2,7,0x4147A2A0;0x4148F830,core_aimfire_deobf10.c:2755 | core_aimfire_deobf10.c:3090 | core_aimfire_deobf10.c:4382 | core_aimfire_deobf10.c:7061 | core_aimfire_deobf10.c:8411
+0x414965F0,pending_clean,yes,R1_normal_code,yes,1,1,0x4148F830,core_48f830_4148f830_deobf2.c:399
+0x414969C0,strict,yes,R1_normal_code,yes,1,2,0x4147A2A0,core_aimfire_deobf10.c:2748 | core_aimfire_deobf10.c:6841
+0x41496DB0,strict,yes,R1_normal_code,yes,1,1,0x414AE770,core_wrapper_deobf2.c:190
+0x4149B660,strict,yes,R1_normal_code,yes,2,2,0x4148CAE0;0x41493C80,core_493c80_41493c80_deobf3.c:235 | core_48cae0_4148cae0_deobf3.c:329
+0x4149C000,strict,yes,R1_normal_code,yes,1,1,0x4149B660,core_49b660_4149b660_deobf3.c:220
+0x4149C410,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x414A4EC0,core_4a4ec0_414a4ec0_deobf0.c:147
+0x4149C450,strict,yes,R1_normal_code,yes,1,2,0x414A5530,core_4a5530_414a5530_deobf2.c:1473 | core_4a5530_414a5530_deobf2.c:1646
+0x4149C6B0,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x414A4EC0,core_4a4ec0_414a4ec0_deobf0.c:146
+0x4149C740,strict,yes,R1_normal_code,yes,1,3,0x414A5530,core_4a5530_414a5530_deobf2.c:1487 | core_4a5530_414a5530_deobf2.c:1655 | core_4a5530_414a5530_deobf2.c:1811
+0x4149DE20,strict,yes,R1_normal_code,yes,1,1,0x414950C0,core_4950c0_414950c0_deobf0.c:176
+0x4149DFE0,strict,yes,R1_normal_code,yes,1,1,0x414A5530,core_4a5530_414a5530_deobf2.c:253
+0x4149E5F0,strict,yes,R1_normal_code,yes,5,9,0x41473900;0x4147A2A0;0x41493C80;0x414A4EC0;0x414AE650,core_aimfire_deobf10.c:1886 | core_aimfire_deobf10.c:5832 | core_aimfire_deobf10.c:8540 | core_493c80_41493c80_deobf3.c:78 | core_493c80_41493c80_deobf3.c:273
+0x4149E790,strict,yes,R1_normal_code,yes,1,2,0x414A5530,core_4a5530_414a5530_deobf2.c:1670 | core_4a5530_414a5530_deobf2.c:1813
+0x4149EC50,strict,yes,R1_normal_code,yes,1,1,0x41493C80,core_493c80_41493c80_deobf3.c:94
+0x4149ED20,strict,yes,R1_normal_code,yes,3,3,0x41490FA0;0x41495330;0x414AC630,core_490fa0_41490fa0_deobf0.c:146 | core_495330_41495330_deobf0.c:36 | core_4ac630_414ac630_deobf0.c:235
+0x4149F0B0,strict,yes,R1_normal_code,yes,2,7,0x414AC630;0x414F3560,core_4ac630_414ac630_deobf0.c:363 | core_4ac630_414ac630_deobf0.c:399 | core_4ac630_414ac630_deobf0.c:429 | core_4ac630_414ac630_deobf0.c:456 | core_4ac630_414ac630_deobf0.c:539
+0x4149F8D0,strict,yes,R1_normal_code,yes,1,1,0x414B4220,core_4b4220_414b4220_deobf1.c:50
+0x4149FB10,strict,yes,R1_normal_code,yes,1,1,0x4147A2A0,core_aimfire_deobf10.c:999
+0x414A0210,strict,yes,R1_normal_code,yes,1,1,0x4147A2A0,core_aimfire_deobf10.c:472
+0x414A2530,strict,yes,R1_normal_code,yes,1,2,0x4147A2A0,core_aimfire_deobf10.c:1863 | core_aimfire_deobf10.c:5811
+0x414A4DA0,strict,yes,R1_normal_code,yes,1,2,0x4147A2A0,core_aimfire_deobf10.c:4368 | core_aimfire_deobf10.c:8493
+0x414A4EC0,strict,yes,R1_normal_code,yes,1,1,0x4149B660,core_49b660_4149b660_deobf3.c:201
+0x414A5130,strict,yes,R1_normal_code,yes,3,3,0x4148CAE0;0x414965F0;0x414969C0,core_4969c0_414969c0_deobf2.c:75 | core_48cae0_4148cae0_deobf3.c:131 | core_4965f0_414965f0_deobf1.c:62
+0x414A5310,strict,yes,R1_normal_code,yes,1,2,0x414B4220,core_4b4220_414b4220_deobf1.c:157 | core_4b4220_414b4220_deobf1.c:173
+0x414AB0B0,strict,yes,R1_normal_code,yes,3,3,0x4148CAE0;0x41493C80;0x41495850,core_493c80_41493c80_deobf3.c:112 | core_495850_41495850_deobf3.c:81 | core_48cae0_4148cae0_deobf3.c:317
+0x414AB5D0,strict,yes,R1_normal_code,yes,1,1,0x414A5530,core_4a5530_414a5530_deobf2.c:254
+0x414AB700,strict,yes,R1_normal_code,yes,1,1,0x414B4220,core_4b4220_414b4220_deobf1.c:228
+0x414AC330,strict,yes,R1_normal_code,yes,2,2,0x41494D80;0x414B2930,core_494d80_41494d80_deobf1.c:147 | core_4b2930_414b2930_deobf1.c:128
+0x414AC590,strict,yes,R1_normal_code,yes,1,2,0x4147A2A0,core_aimfire_deobf10.c:2682 | core_aimfire_deobf10.c:7070
+0x414AC630,strict,yes,R1_normal_code,yes,1,2,0x414A5530,core_4a5530_414a5530_deobf2.c:1468 | core_4a5530_414a5530_deobf2.c:1643
+0x414AD260,attempted_failed,yes,R1_normal_code,yes,1,1,0x41496DB0,core_496db0_41496db0_deobf4.c:429
+0x414AE530,strict,yes,R1_normal_code,yes,1,2,0x41494A40,core_494a40_41494a40_deobf1.c:39 | core_494a40_41494a40_deobf1.c:93
+0x414AE650,strict,yes,R1_normal_code,yes,2,2,0x41493C80;0x4149B660,core_493c80_41493c80_deobf3.c:89 | core_49b660_4149b660_deobf3.c:236
+0x414AE770,strict,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1845
+0x414B27A0,strict,yes,R1_normal_code,yes,1,1,0x4149C740,core_49c740_4149c740_deobf1.c:291
+0x414B2930,strict,yes,R1_normal_code,yes,3,8,0x4147A2A0;0x4148CAE0;0x4148F830,core_aimfire_deobf10.c:3058 | core_aimfire_deobf10.c:3071 | core_aimfire_deobf10.c:7037 | core_aimfire_deobf10.c:7050 | core_48f830_4148f830_deobf2.c:307
+0x414B2B20,strict,yes,R1_normal_code,yes,1,2,0x4147A2A0,core_aimfire_deobf10.c:1962 | core_aimfire_deobf10.c:5908
+0x414B3FC0,strict,yes,R1_normal_code,yes,1,1,0x414A5530,core_4a5530_414a5530_deobf2.c:492
+0x414B4220,strict,yes,R1_normal_code,yes,1,1,0x4149B660,core_49b660_4149b660_deobf3.c:156
+0x414B49D0,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1896
+0x414B4A30,pending_clean,yes,R1_normal_code,yes,1,1,0x414BF4F0,core_4bf4f0_414bf4f0_deobf0.c:65
+0x414B4D50,strict,yes,R1_normal_code,yes,1,1,0x41477AF0,core_477af0_41477af0_deobf1.c:63
+0x414B4E50,partial,yes,R1_normal_code,yes,1,1,0x414BC540,core_bc540_414bc540_deobf3.c:290
+0x414B5B00,strict,yes,R1_normal_code,yes,1,4,0x414B6A00,core_feedback_414b6a00_deobf1.c:102 | core_feedback_414b6a00_deobf1.c:166 | core_feedback_414b6a00_deobf1.c:216 | core_feedback_414b6a00_deobf1.c:343
+0x414B5C80,strict,yes,R1_normal_code,yes,1,1,0x414C0590,core_pendingconsumer_414c0590_deobf1.c:25
+0x414B6A00,strict,yes,R1_normal_code,yes,1,1,0x4157105E,core_eventlistener_4157105e_deobf2.c:198
+0x414B8100,strict,yes,R1_normal_code,yes,1,2,0x4147A2A0,core_aimfire_deobf10.c:3421 | core_aimfire_deobf10.c:7247
+0x414B8160,strict,yes,R1_normal_code,yes,4,4,0x414B5C80;0x414BB980;0x414BC540;0x414BE850,core_b5c80_414b5c80_deobf2.c:331 | core_bb980_414bb980_deobf2.c:271 | core_bc540_414bc540_deobf3.c:471 | core_be850_414be850_deobf2.c:313
+0x414B8780,unanalyzed,yes,R1_normal_code,yes,1,2,0x414C0A50,core_classifier_414c0a50_deobf2.c:535 | core_classifier_414c0a50_deobf2.c:540
+0x414B8870,strict,yes,R1_normal_code,yes,1,1,0x414BA1E0,core_pendingshot_414ba1e0_deobf1.c:54
+0x414B8A10,strict,yes,R1_normal_code,yes,2,2,0x414B8870;0x414BA1E0,core_pendingshot_414ba1e0_deobf1.c:58 | core_pool_8870_414b8870_deobf0.c:71
+0x414B99E0,strict,yes,R1_normal_code,yes,2,3,0x4147A2A0;0x41595380,core_command_update_deobf11.c:1903 | core_aimfire_deobf10.c:3950 | core_aimfire_deobf10.c:7547
+0x414BA1E0,strict,yes,R1_normal_code,yes,1,2,0x4147A2A0,core_aimfire_deobf10.c:3946 | core_aimfire_deobf10.c:7543
+0x414BAA50,unanalyzed,yes,R1_normal_code,yes,1,1,0x414C0A50,core_classifier_414c0a50_deobf2.c:344
+0x414BAB70,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x414B8870,core_pool_8870_414b8870_deobf0.c:47
+0x414BABA0,unanalyzed,yes,R1_normal_code,yes,1,2,0x41495850,core_495850_41495850_deobf3.c:129 | core_495850_41495850_deobf3.c:169
+0x414BABE0,unanalyzed,yes,R1_normal_code,yes,1,1,0x414C0A50,core_classifier_414c0a50_deobf2.c:828
+0x414BAD30,strict,yes,R1_normal_code,yes,1,1,0x414C0A50,core_classifier_414c0a50_deobf2.c:736
+0x414BB150,strict,yes,R1_normal_code,yes,1,7,0x414C0A50,core_classifier_414c0a50_deobf2.c:908 | core_classifier_414c0a50_deobf2.c:923 | core_classifier_414c0a50_deobf2.c:938 | core_classifier_414c0a50_deobf2.c:950 | core_classifier_414c0a50_deobf2.c:961
+0x414BB250,strict,yes,R1_normal_code,yes,1,2,0x414B99E0,core_b99e0_414b99e0_deobf3.c:81 | core_b99e0_414b99e0_deobf3.c:165
+0x414BB630,strict,yes,R1_normal_code,yes,1,1,0x414B8160,core_b8160_414b8160_deobf0.c:27
+0x414BB680,strict,yes,R1_normal_code,yes,6,6,0x414B5C80;0x414B8100;0x414BB980;0x414BC540;0x414BE850;0x414C0590,core_pendingconsumer_414c0590_deobf1.c:107 | core_b5c80_414b5c80_deobf2.c:338 | core_bb980_414bb980_deobf2.c:277 | core_bc540_414bc540_deobf3.c:477 | core_be850_414be850_deobf2.c:320
+0x414BB980,strict,yes,R1_normal_code,yes,1,1,0x414C0590,core_pendingconsumer_414c0590_deobf1.c:42
+0x414BC540,strict,yes,R1_normal_code,yes,1,1,0x414C0590,core_pendingconsumer_414c0590_deobf1.c:26
+0x414BD940,unanalyzed,yes,R1_normal_code,yes,1,1,0x414C0A50,core_classifier_414c0a50_deobf2.c:613
+0x414BE620,strict,yes,R1_normal_code,yes,1,3,0x414C0A50,core_classifier_414c0a50_deobf2.c:621 | core_classifier_414c0a50_deobf2.c:745 | core_classifier_414c0a50_deobf2.c:823
+0x414BE850,strict,yes,R1_normal_code,yes,1,1,0x414C0590,core_pendingconsumer_414c0590_deobf1.c:39
+0x414BF4F0,strict,yes,R1_normal_code,yes,3,3,0x414B5C80;0x414BC540;0x414BE850,core_b5c80_414b5c80_deobf2.c:309 | core_bc540_414bc540_deobf3.c:448 | core_be850_414be850_deobf2.c:291
+0x414C01F0,unanalyzed,yes,R1_normal_code,yes,1,1,0x414C57E0,core_c57e0_414c57e0_deobf0.c:125
+0x414C02F0,strict,yes,R1_normal_code,yes,1,1,0x414C0A50,core_classifier_414c0a50_deobf2.c:429
+0x414C04D0,unanalyzed,yes,R1_normal_code,yes,1,1,0x414C0A50,core_classifier_414c0a50_deobf2.c:407
+0x414C0590,strict,yes,R1_normal_code,yes,1,1,0x414C4B20,core_c4b20_414c4b20_deobf2.c:215
+0x414C0920,unanalyzed,yes,R1_normal_code,yes,1,1,0x414BB980,core_bb980_414bb980_deobf2.c:250
+0x414C0A50,strict,yes,R1_normal_code,yes,1,1,0x414C0590,core_pendingconsumer_414c0590_deobf1.c:99
+0x414C3840,strict,yes,R1_normal_code,yes,2,3,0x413FE770;0x413FE970,core_feedbackreader_413fe970_deobf2.c:156 | core_feedbackreader_413fe970_deobf2.c:345 | core_feedback770_413fe770_deobf0.c:26
+0x414C4420,unanalyzed,yes,R1_normal_code,yes,1,1,0x414C57E0,core_c57e0_414c57e0_deobf0.c:67
+0x414C4A50,strict,yes,R1_normal_code,yes,1,2,0x414C0A50,core_classifier_414c0a50_deobf2.c:701 | core_classifier_414c0a50_deobf2.c:709
+0x414C57E0,strict,yes,R1_normal_code,yes,1,1,0x414BB630,core_bb630_414bb630_deobf0.c:6
+0x414C5AF0,unanalyzed,yes,R1_normal_code,yes,1,4,0x414C5BE0,core_4c5be0_414c5be0_deobf4.c:191 | core_4c5be0_414c5be0_deobf4.c:305 | core_4c5be0_414c5be0_deobf4.c:382 | core_4c5be0_414c5be0_deobf4.c:496
+0x414C5B60,unanalyzed,yes,R1_normal_code,yes,1,2,0x414C5BE0,core_4c5be0_414c5be0_deobf4.c:376 | core_4c5be0_414c5be0_deobf4.c:569
+0x414C5BE0,strict,yes,R1_normal_code,yes,1,2,0x4147A2A0,core_aimfire_deobf10.c:5423 | core_aimfire_deobf10.c:5672
+0x414CC370,attempted_failed,yes,R1_normal_code,yes,1,2,0x414C5BE0,core_4c5be0_414c5be0_deobf4.c:258 | core_4c5be0_414c5be0_deobf4.c:449
+0x414CCBA0,unanalyzed,yes,R1_normal_code,yes,1,2,0x414C5BE0,core_4c5be0_414c5be0_deobf4.c:300 | core_4c5be0_414c5be0_deobf4.c:491
+0x414CD770,strict,yes,R1_normal_code,yes,1,2,0x4147A2A0,core_aimfire_deobf10.c:5155 | core_aimfire_deobf10.c:5448
+0x414CE300,unanalyzed,yes,R1_normal_code,yes,1,1,0x414CD770,core_4cd770_414cd770_deobf1.c:362
+0x414CF390,unanalyzed,yes,R1_normal_code,yes,1,4,0x414C5BE0,core_4c5be0_414c5be0_deobf4.c:335 | core_4c5be0_414c5be0_deobf4.c:340 | core_4c5be0_414c5be0_deobf4.c:528 | core_4c5be0_414c5be0_deobf4.c:533
+0x414DDBC0,partial,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:368
+0x414E20F0,strict,yes,R1_normal_code,yes,3,3,0x41366D60;0x4148C480;0x414F2A50,core_f2a50_414f2a50_deobf2.c:86 | core_48c480_4148c480_deobf2.c:74 | core_366d60_41366d60_deobf1.c:62
+0x414E26D0,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1673
+0x414E3000,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1859
+0x414F21D0,strict,yes,R1_normal_code,yes,4,4,0x4148B150;0x4148F180;0x4149C000;0x414B4220,core_49c000_4149c000_deobf0.c:79 | core_4b4220_414b4220_deobf1.c:53 | core_48b150_4148b150_deobf0.c:28 | core_48f180_4148f180_deobf1.c:71
+0x414F2240,strict,yes,R1_normal_code,yes,4,5,0x41366D60;0x4148C480;0x4148EC00;0x414A5530,core_4a5530_414a5530_deobf2.c:731 | core_48c480_4148c480_deobf2.c:48 | core_366d60_41366d60_deobf1.c:59 | core_366d60_41366d60_deobf1.c:120 | core_48ec00_4148ec00_deobf2.c:159
+0x414F22C0,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1756
+0x414F2760,strict,yes,R1_normal_code,yes,1,2,0x414F2A50,core_f2a50_414f2a50_deobf2.c:58 | core_f2a50_414f2a50_deobf2.c:71
+0x414F2A50,strict,yes,R1_normal_code,yes,4,5,0x41367250;0x41496DB0;0x414AE770;0x414F2D80,core_wrapper_deobf2.c:739 | core_antiaim_owner_deobf2.c:571 | core_f2d80_414f2d80_deobf1.c:70 | core_496db0_41496db0_deobf4.c:300 | core_496db0_41496db0_deobf4.c:768
+0x414F2D80,strict,yes,R1_normal_code,yes,3,3,0x413F3AC0;0x413FFE80;0x41400BF0,core_helper_413f3ac0_deobf3.c:117 | core_fe80_413ffe80_deobf4.c:137 | core_400bf0_41400bf0_deobf1.c:30
+0x414F30C0,documented_secondary,yes,R1_normal_code,yes,1,1,0x414AE770,core_wrapper_deobf2.c:222
+0x414F3100,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1682
+0x414F3560,strict,yes,R1_normal_code,yes,1,2,0x414F62C0,core_4f62c0_414f62c0_deobf0.c:81 | core_4f62c0_414f62c0_deobf0.c:115
+0x414F62C0,strict,yes,R1_normal_code,yes,3,9,0x41490890;0x4149C740;0x414B27A0,core_49c740_4149c740_deobf1.c:361 | core_49c740_4149c740_deobf1.c:650 | core_49c740_4149c740_deobf1.c:664 | core_4b27a0_414b27a0_deobf1.c:90 | core_490890_41490890_deobf0.c:229
+0x414FAAE0,unanalyzed,yes,R1_normal_code,yes,1,2,0x4150A130,core_50a130_4150a130_deobf1.c:31 | core_50a130_4150a130_deobf1.c:33
+0x414FCFC0,unanalyzed,yes,R1_normal_code,yes,1,1,0x4157105E,core_eventlistener_4157105e_deobf2.c:1009
+0x414FE0F0,strict,yes,R1_normal_code,yes,1,1,0x414BB250,core_bb250_414bb250_deobf2.c:155
+0x41503480,pending_clean,yes,R1_normal_code,yes,1,1,0x414FE0F0,core_fe0f0_414fe0f0_deobf0.c:15
+0x41503940,unanalyzed,yes,R1_normal_code,yes,1,1,0x4157105E,core_eventlistener_4157105e_deobf2.c:1008
+0x4150A130,strict,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:369
+0x4150BE40,partial,yes,R1_normal_code,yes,2,2,0x41365040;0x414B2B20,core_65040_41365040_deobf2.c:556 | core_4b2b20_414b2b20_deobf4.c:139
+0x4151A440,unanalyzed,yes,R1_normal_code,yes,1,1,0x4157105E,core_eventlistener_4157105e_deobf2.c:1011
+0x41559570,partial,yes,R1_normal_code,yes,1,1,0x41493C80,core_493c80_41493c80_deobf3.c:216
+0x41559590,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1664
+0x415728F0,pending_clean,yes,R1_normal_code,yes,1,1,0x4157105E,core_eventlistener_4157105e_deobf2.c:1010
+0x415730C0,strict,yes,R1_normal_code,yes,3,3,0x4137D0D0;0x413F4A00;0x414C5BE0,core_37d0d0_4137d0d0_deobf1.c:80 | core_4c5be0_414c5be0_deobf4.c:576 | core_3f4a00_413f4a00_deobf0.c:113
+0x41573520,strict,yes,R1_normal_code,yes,1,1,0x413F4A00,core_3f4a00_413f4a00_deobf0.c:78
+0x415736F0,unanalyzed,yes,R1_normal_code,yes,1,2,0x414C5BE0,core_4c5be0_414c5be0_deobf4.c:624 | core_4c5be0_414c5be0_deobf4.c:687
+0x41573730,strict,yes,R1_normal_code,yes,5,12,0x41348A60;0x4147A2A0;0x41496DB0;0x414B2B20;0x41595380,core_command_update_deobf11.c:1796 | core_command_update_deobf11.c:2025 | core_aimfire_deobf10.c:3237 | core_aimfire_deobf10.c:3356 | core_aimfire_deobf10.c:7155
+0x41573C40,strict,yes,R1_normal_code,yes,5,13,0x41348A60;0x41360E20;0x41361E20;0x41367250;0x413F9E00,core_antiaim_owner_deobf2.c:1401 | core_antiaim_owner_deobf2.c:1420 | core_antiaim_owner_deobf2.c:1441 | core_antiaim_owner_deobf2.c:1462 | core_antiaim_owner_deobf2.c:1483
+0x41573E80,strict,yes,R1_normal_code,yes,2,2,0x4149C000;0x414C0A50,core_classifier_414c0a50_deobf2.c:392 | core_49c000_4149c000_deobf0.c:68
+0x41574070,strict,yes,R1_normal_code,yes,6,10,0x41348A60;0x41427FA0;0x4146B2E0;0x4147A2A0;0x414A0210;0x41B6D170,core_aimfire_deobf10.c:1905 | core_aimfire_deobf10.c:4799 | core_aimfire_deobf10.c:5851 | core_6d170_41b6d170_deobf2.c:202 | core_427fa0_41427fa0_deobf1.c:78
+0x41574990,strict,yes,R1_normal_code,yes,1,1,0x413F4A00,core_3f4a00_413f4a00_deobf0.c:112
+0x41574FB0,strict,yes,R1_normal_code,yes,1,2,0x412F6F30,core_helper_412f6f30_deobf2.c:202 | core_helper_412f6f30_deobf2.c:205
+0x41575170,strict,yes,R1_normal_code,yes,7,9,0x41348A60;0x413FD8F0;0x4147A2A0;0x41496DB0;0x4149C000;0x414B2B20;0x414C0A50,core_aimfire_deobf10.c:3142 | core_aimfire_deobf10.c:7143 | core_classifier_414c0a50_deobf2.c:372 | core_classifier_414c0a50_deobf2.c:388 | core_helper_413fd8f0_deobf1.c:307
+0x41575380,strict,yes,R1_normal_code,yes,2,2,0x41496DB0;0x414B99E0,core_b99e0_414b99e0_deobf3.c:148 | core_496db0_41496db0_deobf4.c:598
+0x41575440,strict,yes,R1_normal_code,yes,2,2,0x41343D00;0x413FA900,core_343d00_41343d00_deobf0.c:222 | core_3fa900_413fa900_deobf1.c:875
+0x41575490,unanalyzed,yes,R1_normal_code,yes,1,2,0x41361E20,core_361e20_41361e20_deobf1.c:313 | core_361e20_41361e20_deobf1.c:316
+0x41575580,strict,yes,R1_normal_code,yes,1,3,0x4134E630,core_34e630_4134e630_deobf4.c:317 | core_34e630_4134e630_deobf4.c:509 | core_34e630_4134e630_deobf4.c:511
+0x4157D520,unanalyzed,yes,R1_normal_code,yes,1,1,0x4157105E,core_eventlistener_4157105e_deobf2.c:205
+0x4159F590,strict,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1978
+0x415A8850,unanalyzed,yes,R1_normal_code,yes,1,2,0x415D7C80,core_5d7c80_415d7c80_deobf0.c:46 | core_5d7c80_415d7c80_deobf0.c:79
+0x415A91D0,unanalyzed,yes,R1_normal_code,yes,1,2,0x415D7C80,core_5d7c80_415d7c80_deobf0.c:35 | core_5d7c80_415d7c80_deobf0.c:69
+0x415BCBB0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:2139
+0x415C5B30,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1674
+0x415D7C80,pending_clean,yes,R1_normal_code,yes,1,1,0x4159F590,core_59f590_4159f590_deobf0.c:98
+0x415D87C0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:2138
+0x415D8ED0,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1858
+0x415DBE40,strict,yes,R1_normal_code,yes,1,1,0x415A4C60,core_5a4c60_415a4c60_deobf2.c:76
+0x415E5A70,unanalyzed,yes,R1_normal_code,yes,1,1,0x419951E0,core_9951e0_419951e0_deobf0.c:98
+0x415E8F10,unanalyzed,yes,R1_normal_code,yes,1,2,0x41BC1CF0,core_bc1cf0_41bc1cf0_deobf0.c:81 | core_bc1cf0_41bc1cf0_deobf0.c:132
+0x415E9380,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41BC1CF0,core_bc1cf0_41bc1cf0_deobf0.c:232
+0x415F0D90,unanalyzed,yes,R1_normal_code,yes,1,2,0x41BC1CF0,core_bc1cf0_41bc1cf0_deobf0.c:136 | core_bc1cf0_41bc1cf0_deobf0.c:162
+0x41615F60,partial,yes,R1_normal_code,yes,3,3,0x41372890;0x4137D0D0;0x41493C80,core_72890_41372890_deobf2.c:60 | core_37d0d0_4137d0d0_deobf1.c:25 | core_493c80_41493c80_deobf3.c:213
+0x41927920,strict,yes,R1_normal_code,yes,1,1,0x41A39380,core_a39380_41a39380_deobf0.c:167
+0x41936F10,unanalyzed,yes,R1_normal_code,yes,1,1,0x41A39380,core_a39380_41a39380_deobf0.c:61
+0x41944660,unanalyzed,yes,R1_normal_code,yes,1,1,0x41A39380,core_a39380_41a39380_deobf0.c:53
+0x41945730,unanalyzed,yes,R1_normal_code,yes,1,1,0x41A39380,core_a39380_41a39380_deobf0.c:68
+0x4194ED70,unanalyzed,yes,R1_normal_code,yes,1,1,0x41A39380,core_a39380_41a39380_deobf0.c:65
+0x419951E0,pending_clean,yes,R1_normal_code,yes,1,1,0x41BC0660,core_bc0660_41bc0660_deobf0.c:42
+0x419F5040,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41A241F0,core_a241f0_41a241f0_deobf0.c:25
+0x41A241F0,strict,yes,R1_normal_code,yes,1,1,0x41A39380,core_a39380_41a39380_deobf0.c:49
+0x41A6C9A0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41A39380,core_a39380_41a39380_deobf0.c:57
+0x41B40A20,unanalyzed,yes,R1_normal_code,yes,1,1,0x41BC1CF0,core_bc1cf0_41bc1cf0_deobf0.c:158
+0x41B413A0,strict,yes,R1_normal_code,yes,3,3,0x413EEF10;0x415728F0;0x4159F590,core_3eef10_413eef10_deobf0.c:164 | core_59f590_4159f590_deobf0.c:164 | core_5728f0_415728f0_deobf0.c:195
+0x41B43D30,unanalyzed,yes,R1_normal_code,yes,1,1,0x41B413A0,core_b413a0_41b413a0_deobf1.c:104
+0x41B45B50,unanalyzed,yes,R1_normal_code,yes,1,1,0x41B413A0,core_b413a0_41b413a0_deobf1.c:91
+0x41B45ED0,strict,yes,R1_normal_code,yes,5,5,0x414B5C80;0x414BB980;0x414BC540;0x414BE850;0x414C0A50,core_classifier_414c0a50_deobf2.c:303 | core_b5c80_414b5c80_deobf2.c:266 | core_bb980_414bb980_deobf2.c:209 | core_bc540_414bc540_deobf3.c:405 | core_be850_414be850_deobf2.c:248
+0x41B48490,unanalyzed,yes,R1_normal_code,yes,1,1,0x41B413A0,core_b413a0_41b413a0_deobf1.c:123
+0x41B56660,unanalyzed,yes,R1_normal_code,yes,1,1,0x41B413A0,core_b413a0_41b413a0_deobf1.c:110
+0x41B56B00,partial,yes,R1_normal_code,yes,2,2,0x413EEF10;0x4159F590,core_3eef10_413eef10_deobf0.c:93 | core_59f590_4159f590_deobf0.c:93
+0x41B657C0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41B705A0,core_b705a0_41b705a0_deobf1.c:33
+0x41B65AC0,strict,yes,R1_normal_code,yes,3,4,0x4134E630;0x413F3AC0;0x414C5BE0,core_helper_413f3ac0_deobf3.c:125 | core_34e630_4134e630_deobf4.c:340 | core_34e630_4134e630_deobf4.c:469 | core_4c5be0_414c5be0_deobf4.c:750
+0x41B68870,strict,yes,R1_normal_code,yes,2,2,0x4134E630;0x4147A2A0,core_aimfire_deobf10.c:4878 | core_34e630_4134e630_deobf4.c:156
+0x41B68D70,unanalyzed,yes,R1_normal_code,yes,1,1,0x413A0E90,core_3a0e90_413a0e90_deobf2.c:74
+0x41B68DE0,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x414B2B20,core_4b2b20_414b2b20_deobf4.c:334
+0x41B68FE0,strict,yes,R1_normal_code,yes,17,24,0x41365040;0x41366790;0x41367250;0x413A0E90;0x413FD8F0;0x4146B2E0;0x4147A2A0;0x41496DB0,core_command_update_deobf11.c:716 | core_command_update_deobf11.c:1631 | core_wrapper_deobf2.c:126 | core_wrapper_deobf2.c:698 | core_aimfire_deobf10.c:1557
+0x41B69F10,unanalyzed,yes,R1_normal_code,yes,1,1,0x414CD770,core_4cd770_414cd770_deobf1.c:72
+0x41B6ABD0,strict,yes,R1_normal_code,yes,9,14,0x413609A0;0x413611C0;0x41367250;0x4147A2A0;0x41496DB0;0x414A2530;0x414AE770;0x4150A130,core_command_update_deobf11.c:1690 | core_wrapper_deobf2.c:100 | core_wrapper_deobf2.c:677 | core_aimfire_deobf10.c:1543 | core_aimfire_deobf10.c:4444
+0x41B6C600,strict,yes,R1_normal_code,yes,1,1,0x4134E630,core_34e630_4134e630_deobf4.c:398
+0x41B6C670,strict,yes,R1_normal_code,yes,2,2,0x4136CC20;0x41370D00,core_370d00_41370d00_deobf1.c:109 | core_36cc20_4136cc20_deobf2.c:99
+0x41B6C700,strict,yes,R1_normal_code,yes,2,5,0x4147A2A0;0x41496DB0,core_aimfire_deobf10.c:978 | core_aimfire_deobf10.c:1097 | core_aimfire_deobf10.c:5761 | core_496db0_41496db0_deobf4.c:546 | core_496db0_41496db0_deobf4.c:962
+0x41B6CF80,strict,yes,R1_normal_code,yes,4,9,0x4147A2A0;0x4148F180;0x4149F8D0;0x41595380,core_command_update_deobf11.c:1764 | core_command_update_deobf11.c:2155 | core_aimfire_deobf10.c:986 | core_aimfire_deobf10.c:2004 | core_aimfire_deobf10.c:3390
+0x41B6D170,strict,yes,R1_normal_code,yes,5,16,0x4134E630;0x413F3AC0;0x413FFE80;0x41478530;0x414C5BE0,core_helper_413f3ac0_deobf3.c:218 | core_helper_413f3ac0_deobf3.c:223 | core_helper_413f3ac0_deobf3.c:227 | core_helper_413f3ac0_deobf3.c:233 | core_helper_413f3ac0_deobf3.c:240
+0x41B6DDC0,strict,yes,R1_normal_code,yes,2,3,0x41367250;0x414AE770,core_wrapper_deobf2.c:394 | core_antiaim_owner_deobf2.c:277 | core_antiaim_owner_deobf2.c:1324
+0x41B6EF10,unanalyzed,yes,R1_normal_code,yes,1,1,0x414C5BE0,core_4c5be0_414c5be0_deobf4.c:572
+0x41B6FF10,strict,yes,R1_normal_code,yes,5,6,0x4134E630;0x41365040;0x4136F1D0;0x414BC540;0x41595380,core_command_update_deobf11.c:450 | core_34e630_4134e630_deobf4.c:148 | core_34e630_4134e630_deobf4.c:403 | core_bc540_414bc540_deobf3.c:139 | core_65040_41365040_deobf2.c:193
+0x41B705A0,strict,yes,R1_normal_code,yes,2,3,0x41365EF0;0x41367250,core_antiaim_owner_deobf2.c:965 | core_antiaim_owner_deobf2.c:1123 | core_365ef0_41365ef0_deobf1.c:186
+0x41B70900,partial,yes,R1_normal_code,yes,2,3,0x413A0E90;0x4147A2A0,core_aimfire_deobf10.c:5120 | core_3a0e90_413a0e90_deobf2.c:72 | core_3a0e90_413a0e90_deobf2.c:79
+0x41B70930,strict,yes,R1_normal_code,yes,5,9,0x4134E630;0x41367250;0x4147A2A0;0x41496DB0;0x414A5530,core_aimfire_deobf10.c:975 | core_aimfire_deobf10.c:1094 | core_aimfire_deobf10.c:5758 | core_antiaim_owner_deobf2.c:233 | core_antiaim_owner_deobf2.c:1628
+0x41B70940,strict,yes,R1_normal_code,yes,11,17,0x413611C0;0x41367250;0x41427FA0;0x41428C40;0x4147A2A0;0x41491640;0x4149FB10;0x414A0210,core_wrapper_deobf2.c:99 | core_aimfire_deobf10.c:2406 | core_aimfire_deobf10.c:3608 | core_aimfire_deobf10.c:3858 | core_aimfire_deobf10.c:6130
+0x41B70A30,strict,yes,R1_normal_code,yes,5,7,0x41371D00;0x41372890;0x4147A2A0;0x414AB0B0;0x414B2B20,core_aimfire_deobf10.c:2340 | core_aimfire_deobf10.c:6491 | core_72890_41372890_deobf2.c:64 | core_4b2b20_414b2b20_deobf4.c:133 | core_371d00_41371d00_deobf1.c:81
+0x41B71BB0,unanalyzed,yes,R1_normal_code,yes,1,1,0x414CD770,core_4cd770_414cd770_deobf1.c:74
+0x41B71C00,partial,yes,R1_normal_code,yes,2,2,0x413A0E90;0x4147A2A0,core_aimfire_deobf10.c:5116 | core_3a0e90_413a0e90_deobf2.c:77
+0x41B71C70,partial,yes,R1_normal_code,yes,5,7,0x41367250;0x413F8870;0x413FE970;0x414C0A50;0x41595380,core_command_update_deobf11.c:2023 | core_antiaim_owner_deobf2.c:752 | core_antiaim_owner_deobf2.c:989 | core_antiaim_owner_deobf2.c:1022 | core_classifier_414c0a50_deobf2.c:798
+0x41B71CA0,strict,yes,R1_normal_code,yes,1,1,0x4147A2A0,core_aimfire_deobf10.c:5668
+0x41B71CF0,strict,yes,R1_normal_code,yes,5,8,0x41367250;0x4147A2A0;0x41496DB0;0x414A2530;0x414AE770,core_wrapper_deobf2.c:697 | core_aimfire_deobf10.c:1554 | core_aimfire_deobf10.c:4480 | core_antiaim_owner_deobf2.c:529 | core_4a2530_414a2530_deobf3.c:162
+0x41B72A10,strict,yes,R1_normal_code,yes,1,1,0x414AB5D0,core_ab5d0_414ab5d0_deobf0.c:19
+0x41B73790,strict,yes,R1_normal_code,yes,3,3,0x4134E630;0x413F4D70;0x413FA900,core_34e630_4134e630_deobf4.c:617 | core_3f4d70_413f4d70_deobf2.c:155 | core_3fa900_413fa900_deobf1.c:246
+0x41B739D0,strict,yes,R1_normal_code,yes,3,3,0x41395030;0x413F4D70;0x413FA900,core_3f4d70_413f4d70_deobf2.c:156 | core_395030_41395030_deobf4.c:176 | core_3fa900_413fa900_deobf1.c:247
+0x41B73A30,strict,yes,R1_normal_code,yes,2,2,0x41365EF0;0x41367250,core_antiaim_owner_deobf2.c:206 | core_365ef0_41365ef0_deobf1.c:82
+0x41B74890,strict,yes,R1_normal_code,yes,2,3,0x4134E630;0x414C5BE0,core_34e630_4134e630_deobf4.c:397 | core_34e630_4134e630_deobf4.c:610 | core_4c5be0_414c5be0_deobf4.c:755
+0x41B756D0,strict,yes,R1_normal_code,yes,3,3,0x41365040;0x414AE770;0x41595380,core_command_update_deobf11.c:1712 | core_wrapper_deobf2.c:218 | core_65040_41365040_deobf2.c:196
+0x41B75890,strict,yes,R1_normal_code,yes,1,1,0x4134E630,core_34e630_4134e630_deobf4.c:465
+0x41B75D10,new_unanalyzed,yes,R1_normal_code,yes,1,1,0x41366D60,core_366d60_41366d60_deobf1.c:103
+0x41B77FF0,strict,yes,R1_normal_code,yes,9,22,0x41367250;0x4147A2A0;0x4148CAE0;0x4148F830;0x41491640;0x41496DB0;0x414A2530;0x414A5530,core_wrapper_deobf2.c:319 | core_wrapper_deobf2.c:567 | core_wrapper_deobf2.c:810 | core_wrapper_deobf2.c:936 | core_aimfire_deobf10.c:1378
+0x41B7C710,unanalyzed,yes,R1_normal_code,yes,1,1,0x4137D0D0,core_37d0d0_4137d0d0_deobf1.c:77
+0x41B7D2D0,unanalyzed,yes,R1_normal_code,yes,1,1,0x4137D0D0,core_37d0d0_4137d0d0_deobf1.c:78
+0x41B7DB60,pending_clean,yes,R1_normal_code,yes,1,1,0x414C0A50,core_classifier_414c0a50_deobf2.c:691
+0x41B7E920,unanalyzed,yes,R1_normal_code,yes,1,1,0x41B413A0,core_b413a0_41b413a0_deobf1.c:121
+0x41B7F180,unanalyzed,yes,R1_normal_code,yes,1,1,0x41B7DB60,core_b7db60_41b7db60_deobf1.c:217
+0x41B7FCA0,strict,yes,R1_normal_code,yes,8,10,0x41365040;0x4136DC60;0x413715B0;0x413FD8F0;0x4149C740;0x414A5530;0x414B2B20;0x414BB250,core_helper_413fd8f0_deobf1.c:444 | core_4a5530_414a5530_deobf2.c:394 | core_4a5530_414a5530_deobf2.c:841 | core_bb250_414bb250_deobf2.c:137 | core_6dc60_4136dc60_deobf1.c:67
+0x41B86230,strict,yes,R1_normal_code,yes,1,2,0x414C5BE0,core_4c5be0_414c5be0_deobf4.c:322 | core_4c5be0_414c5be0_deobf4.c:515
+0x41B87690,unanalyzed,yes,R1_normal_code,yes,1,1,0x414A4DA0,core_4a4da0_414a4da0_deobf0.c:13
+0x41B876A0,unanalyzed,yes,R1_normal_code,yes,1,1,0x414A4DA0,core_4a4da0_414a4da0_deobf0.c:28
+0x41B876B0,pending_clean,yes,R1_normal_code,yes,1,14,0x414A4DA0,core_4a4da0_414a4da0_deobf0.c:14 | core_4a4da0_414a4da0_deobf0.c:15 | core_4a4da0_414a4da0_deobf0.c:16 | core_4a4da0_414a4da0_deobf0.c:17 | core_4a4da0_414a4da0_deobf0.c:18
+0x41B89240,strict,yes,R1_normal_code,yes,1,1,0x41B89800,core_b89800_41b89800_deobf0.c:17
+0x41B89800,strict,yes,R1_normal_code,yes,95,569,0x412F6F30;0x41304340;0x41348A60;0x4134E630;0x413605B0;0x413609A0;0x413611C0;0x41361E20,core_command_update_deobf11.c:465 | core_command_update_deobf11.c:549 | core_command_update_deobf11.c:578 | core_command_update_deobf11.c:650 | core_command_update_deobf11.c:746
+0x41B8AD90,strict,yes,R1_normal_code,yes,11,16,0x41348A60;0x41360DE0;0x41367250;0x413F3AC0;0x413F89C0;0x413FD8F0;0x41478530;0x4147A2A0,core_aimfire_deobf10.c:3961 | core_aimfire_deobf10.c:7558 | core_antiaim_owner_deobf2.c:1576 | core_helper_413fd8f0_deobf1.c:151 | core_helper_413fd8f0_deobf1.c:172
+0x41B91120,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DAB660,core_dab660_41dab660_deobf0.c:21
+0x41B9113F,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DAB660,core_dab660_41dab660_deobf0.c:19
+0x41B91289,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DB9E10,core_db9e10_41db9e10_deobf0.c:28
+0x41BC0660,strict,yes,R1_normal_code,yes,36,79,0x412F6F30;0x41348A60;0x4134E630;0x41362A50;0x4136CC20;0x4136DF20;0x4136F1D0;0x41370D00,core_command_update_deobf11.c:687 | core_aimfire_deobf10.c:881 | core_aimfire_deobf10.c:2580 | core_aimfire_deobf10.c:5373 | core_aimfire_deobf10.c:5662
+0x41BC0980,unanalyzed,yes,R1_normal_code,yes,1,1,0x41595380,core_command_update_deobf11.c:1984
+0x41BC1010,unanalyzed,yes,R1_normal_code,yes,1,1,0x41BC1CF0,core_bc1cf0_41bc1cf0_deobf0.c:112
+0x41BC1CF0,pending_clean,yes,R1_normal_code,yes,1,1,0x41BC0660,core_bc0660_41bc0660_deobf0.c:32
+0x41C60FA0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41B7DB60,core_b7db60_41b7db60_deobf1.c:75
+0x41DA7B7C,strict,yes,R1_normal_code,yes,21,36,0x412F0F50;0x4134BAD0;0x4134E3E0;0x41372690;0x4137C3A0;0x413DA5D0;0x41412B40;0x41478390,core_pendingshot_414ba1e0_deobf1.c:135 | core_vec24_414b5b00_deobf0.c:42 | core_vec24_414b5b00_deobf0.c:47 | core_12b40_41412b40_deobf0.c:32 | core_12b40_41412b40_deobf0.c:36
+0x41DA7BAC,strict,yes,R1_normal_code,yes,2,2,0x41342820;0x414B8870,core_pool_8870_414b8870_deobf0.c:63 | core_342820_41342820_deobf0.c:29
+0x41DA7BE0,unanalyzed,yes,R1_normal_code,yes,2,2,0x413C54C0;0x41DA7BE5,core_da7be5_41da7be5_deobf0.c:6 | core_3c54c0_413c54c0_deobf0.c:86
+0x41DA7BE5,strict,yes,R1_normal_code,yes,30,43,0x412A25C0;0x412F0F50;0x4132CAB0;0x41346B50;0x4134E3E0;0x41372690;0x413DA5D0;0x413EEF10,core_aimfire_deobf10.c:8555 | core_aimfire_deobf10.c:8564 | core_vec24_414b5b00_deobf0.c:81 | core_feedbackreader_413fe970_deobf2.c:222 | core_feedbackreader_413fe970_deobf2.c:582
+0x41DA7BF3,strict,yes,R1_normal_code,yes,6,16,0x41342820;0x4148EB00;0x414950C0;0x4149DE20;0x4149E5F0;0x414B8870,core_pool_8870_414b8870_deobf0.c:86 | core_49e5f0_4149e5f0_deobf0.c:14 | core_49e5f0_4149e5f0_deobf0.c:22 | core_49e5f0_4149e5f0_deobf0.c:30 | core_49e5f0_4149e5f0_deobf0.c:38
+0x41DA7C05,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DA7BF3,core_da7bf3_41da7bf3_deobf0.c:6
+0x41DA7C5C,strict,yes,R1_normal_code,yes,57,57,0x412A53C0;0x412EA1B0;0x413127E0;0x413130E0;0x413341E0;0x41351E00;0x4135F0E0;0x413602B0,core_eventlistener_4157105e_deobf2.c:1014 | core_feedback_414b6a00_deobf1.c:403 | core_pendingconsumer_414c0590_deobf1.c:120 | core_pairselection_414bad30_deobf1.c:157 | core_helper_413fd8f0_deobf1.c:501
+0x41DA7C6A,strict,yes,R1_normal_code,yes,106,1202,0x412A53C0;0x412A6C90;0x412EA1B0;0x412F6F30;0x41304340;0x41348A60;0x4134E630;0x413602B0,core_command_update_deobf11.c:339 | core_command_update_deobf11.c:454 | core_command_update_deobf11.c:457 | core_command_update_deobf11.c:538 | core_command_update_deobf11.c:541
+0x41DA7CB9,strict,yes,R1_normal_code,yes,2,2,0x41477AF0;0x414B2B20,core_477af0_41477af0_deobf1.c:103 | core_4b2b20_414b2b20_deobf4.c:349
+0x41DA7CE4,strict,yes,R1_normal_code,yes,106,1196,0x412A53C0;0x412A6C90;0x412EA1B0;0x412F6F30;0x41304340;0x41348A60;0x4134E630;0x413602B0,core_command_update_deobf11.c:355 | core_command_update_deobf11.c:462 | core_command_update_deobf11.c:466 | core_command_update_deobf11.c:546 | core_command_update_deobf11.c:550
+0x41DA7D35,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DA7C6A,core_da7c6a_41da7c6a_deobf0.c:23
+0x41DA7E70,strict,yes,R1_normal_code,yes,6,6,0x41478530;0x41494D80;0x414B2930;0x414B99E0;0x414C0A50;0x414C5BE0,core_classifier_414c0a50_deobf2.c:152 | core_78530_41478530_deobf2.c:17 | core_b99e0_414b99e0_deobf3.c:38 | core_494d80_41494d80_deobf1.c:73 | core_4b2930_414b2930_deobf1.c:65
+0x41DA7E9B,strict,yes,R1_normal_code,yes,95,589,0x412F6F30;0x41304340;0x41348A60;0x4134E630;0x413605B0;0x413609A0;0x413611C0;0x41361E20,core_command_update_deobf11.c:461 | core_command_update_deobf11.c:545 | core_command_update_deobf11.c:574 | core_command_update_deobf11.c:646 | core_command_update_deobf11.c:741
+0x41DA7EB0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DA7E9B,core_da7e9b_41da7e9b_deobf0.c:8
+0x41DA83A6,unanalyzed,yes,R1_normal_code,yes,1,1,0x41BC0660,core_bc0660_41bc0660_deobf0.c:64
+0x41DA865C,unanalyzed,yes,R1_normal_code,yes,1,1,0x419951E0,core_9951e0_419951e0_deobf0.c:74
+0x41DA8937,strict,yes,R1_normal_code,yes,2,2,0x41DA7B7C;0x41DA7BAC,core_da7b7c_41da7b7c_deobf0.c:25 | core_da7bac_41da7bac_deobf0.c:27
+0x41DA8AFC,strict,yes,R1_normal_code,yes,9,18,0x41372890;0x413EEF10;0x414B5C80;0x414BB980;0x414BC540;0x414BE850;0x414C0A50;0x415728F0,core_classifier_414c0a50_deobf2.c:223 | core_classifier_414c0a50_deobf2.c:228 | core_3eef10_413eef10_deobf0.c:213 | core_3eef10_413eef10_deobf0.c:219 | core_b5c80_414b5c80_deobf2.c:166
+0x41DA8B31,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DA8AFC,core_da8afc_41da8afc_deobf0.c:10
+0x41DA8B37,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DA8AFC,core_da8afc_41da8afc_deobf0.c:11
+0x41DA8C98,strict,yes,R1_normal_code,yes,2,2,0x41DA7B7C;0x41DA7BAC,core_da7b7c_41da7b7c_deobf0.c:32 | core_da7bac_41da7bac_deobf0.c:34
+0x41DA8CED,unanalyzed,yes,R1_normal_code,yes,1,1,0x412A3500,core_2a3500_412a3500_deobf0.c:8
+0x41DA8D0D,strict,yes,R1_normal_code,yes,3,3,0x412A6430;0x412AF300;0x41346890,core_2a6430_412a6430_deobf0.c:8 | core_2af300_412af300_deobf0.c:8 | core_346890_41346890_deobf0.c:8
+0x41DA8D4D,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DA8DAC,core_da8dac_41da8dac_deobf0.c:9
+0x41DA8DAC,strict,yes,R1_normal_code,yes,2,2,0x413EEF10;0x4159F590,core_3eef10_413eef10_deobf0.c:223 | core_59f590_4159f590_deobf0.c:223
+0x41DA8E3D,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DA8D0D,core_da8d0d_41da8d0d_deobf0.c:9
+0x41DAA472,strict,yes,R1_normal_code,yes,9,9,0x41372890;0x413EEF10;0x414B5C80;0x414BB980;0x414BC540;0x414BE850;0x414C0A50;0x415728F0,core_classifier_414c0a50_deobf2.c:218 | core_3eef10_413eef10_deobf0.c:60 | core_b5c80_414b5c80_deobf2.c:162 | core_bb980_414bb980_deobf2.c:131 | core_bc540_414bc540_deobf3.c:299
+0x41DAA4A4,strict,yes,R1_normal_code,yes,9,9,0x41372890;0x413EEF10;0x414B5C80;0x414BB980;0x414BC540;0x414BE850;0x414C0A50;0x415728F0,core_classifier_414c0a50_deobf2.c:1004 | core_3eef10_413eef10_deobf0.c:199 | core_b5c80_414b5c80_deobf2.c:328 | core_bb980_414bb980_deobf2.c:268 | core_bc540_414bc540_deobf3.c:467
+0x41DAA4E5,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DAA472,core_daa472_41daa472_deobf0.c:6
+0x41DAB660,strict,yes,R1_normal_code,yes,5,5,0x41DB90D0;0x41DB97B0;0x41DB9910;0x41DB9B80;0x41DB9BE0,core_db9910_41db9910_deobf0.c:59 | core_db9be0_41db9be0_deobf0.c:42 | core_db90d0_41db90d0_deobf0.c:41 | core_db97b0_41db97b0_deobf0.c:39 | core_db9b80_41db9b80_deobf0.c:53
+0x41DAB870,strict,yes,R1_normal_code,yes,7,9,0x41DB90D0;0x41DB97B0;0x41DB9910;0x41DB9B80;0x41DB9BE0;0x41E035F0;0x41E08700,core_db9910_41db9910_deobf0.c:61 | core_db9be0_41db9be0_deobf0.c:44 | core_db90d0_41db90d0_deobf0.c:43 | core_db97b0_41db97b0_deobf0.c:41 | core_db9b80_41db9b80_deobf0.c:55
+0x41DAB910,unanalyzed,yes,R1_normal_code,yes,1,1,0x41E08700,core_e08700_41e08700_deobf0.c:114
+0x41DABA70,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DAC0C0,core_dac0c0_41dac0c0_deobf0.c:10
+0x41DABCC0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DAB660,core_dab660_41dab660_deobf0.c:17
+0x41DABF60,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DAB870,core_dab870_41dab870_deobf0.c:8
+0x41DAC0C0,strict,yes,R1_normal_code,yes,11,30,0x41334340;0x4135F5F0;0x4137B6B0;0x413833B0;0x41459880;0x41479120;0x414B4A30;0x414C4A50,core_35f5f0_4135f5f0_deobf0.c:11 | core_c4a50_414c4a50_deobf0.c:22 | core_927920_41927920_deobf0.c:30 | core_927920_41927920_deobf0.c:47 | core_a39380_41a39380_deobf0.c:86
+0x41DAC370,strict,yes,R1_normal_code,yes,3,3,0x41DB9620;0x41DB9910;0x41DB9BE0,core_db9910_41db9910_deobf0.c:15 | core_db9be0_41db9be0_deobf0.c:14 | core_db9620_41db9620_deobf0.c:21
+0x41DACB00,unanalyzed,yes,R1_normal_code,yes,2,2,0x41DBE330;0x41E035F0,core_dbe330_41dbe330_deobf0.c:16 | core_e035f0_41e035f0_deobf0.c:81
+0x41DACBF0,unanalyzed,yes,R1_normal_code,yes,1,3,0x41DAC370,core_dac370_41dac370_deobf0.c:36 | core_dac370_41dac370_deobf0.c:40 | core_dac370_41dac370_deobf0.c:44
+0x41DACCF0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DAC370,core_dac370_41dac370_deobf0.c:46
+0x41DAD210,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DAC370,core_dac370_41dac370_deobf0.c:57
+0x41DAD6D0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DAC370,core_dac370_41dac370_deobf0.c:81
+0x41DAD770,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DAC370,core_dac370_41dac370_deobf0.c:72
+0x41DAD8D0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DAC370,core_dac370_41dac370_deobf0.c:110
+0x41DAD9C0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DAC370,core_dac370_41dac370_deobf0.c:61
+0x41DB00F0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DB9910,core_db9910_41db9910_deobf0.c:24
+0x41DB9040,strict,yes,R1_normal_code,yes,9,17,0x41394770;0x41479120;0x414B4A30;0x414BB150;0x414C4A50;0x415D7C80;0x41A39380;0x41DBD570,core_bb150_414bb150_deobf0.c:25 | core_c4a50_414c4a50_deobf0.c:16 | core_394770_41394770_deobf0.c:17 | core_394770_41394770_deobf0.c:24 | core_394770_41394770_deobf0.c:28
+0x41DB9050,strict,yes,R1_normal_code,yes,11,17,0x4137B6B0;0x41394770;0x41479120;0x41494F90;0x414B4A30;0x414BB150;0x414BF4F0;0x414C4A50,core_bb150_414bb150_deobf0.c:34 | core_bb150_414bb150_deobf0.c:35 | core_c4a50_414c4a50_deobf0.c:26 | core_c4a50_414c4a50_deobf0.c:27 | core_494f90_41494f90_deobf0.c:62
+0x41DB90D0,strict,yes,R1_normal_code,yes,4,7,0x41334340;0x4137B6B0;0x413833B0;0x41A39380,core_a39380_41a39380_deobf0.c:88 | core_a39380_41a39380_deobf0.c:111 | core_a39380_41a39380_deobf0.c:197 | core_a39380_41a39380_deobf0.c:232 | core_37b6b0_4137b6b0_deobf0.c:30
+0x41DB9110,unanalyzed,yes,R1_normal_code,yes,2,2,0x41394770;0x415D7C80,core_394770_41394770_deobf0.c:33 | core_5d7c80_415d7c80_deobf0.c:63
+0x41DB91F0,strict,yes,R1_normal_code,yes,11,31,0x41334340;0x4135F5F0;0x4137B6B0;0x413833B0;0x41459880;0x41479120;0x414B4A30;0x414C4A50,core_35f5f0_4135f5f0_deobf0.c:9 | core_c4a50_414c4a50_deobf0.c:20 | core_927920_41927920_deobf0.c:28 | core_927920_41927920_deobf0.c:45 | core_a39380_41a39380_deobf0.c:84
+0x41DB9240,unanalyzed,yes,R1_normal_code,yes,1,1,0x4135F5F0,core_35f5f0_4135f5f0_deobf0.c:20
+0x41DB9350,unanalyzed,yes,R1_normal_code,yes,5,7,0x41334340;0x4135F5F0;0x41382BD0;0x413833B0;0x41DBD570,core_35f5f0_4135f5f0_deobf0.c:18 | core_334340_41334340_deobf0.c:20 | core_382bd0_41382bd0_deobf0.c:26 | core_382bd0_41382bd0_deobf0.c:32 | core_382bd0_41382bd0_deobf0.c:45
+0x41DB95A0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DBD570,core_dbd570_41dbd570_deobf0.c:18
+0x41DB9620,strict,yes,R1_normal_code,yes,2,2,0x41459880;0x41A39380,core_a39380_41a39380_deobf0.c:77 | core_459880_41459880_deobf0.c:27
+0x41DB96A0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DBD570,core_dbd570_41dbd570_deobf0.c:21
+0x41DB9790,unanalyzed,yes,R1_normal_code,yes,1,1,0x4135F5F0,core_35f5f0_4135f5f0_deobf0.c:14
+0x41DB97B0,strict,yes,R1_normal_code,yes,3,12,0x41479120;0x414B4A30;0x414C4A50,core_c4a50_414c4a50_deobf0.c:24 | core_479120_41479120_deobf0.c:41 | core_479120_41479120_deobf0.c:53 | core_479120_41479120_deobf0.c:62 | core_479120_41479120_deobf0.c:71
+0x41DB97F0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DBD620,core_dbd620_41dbd620_deobf0.c:15
+0x41DB9820,unanalyzed,yes,R1_normal_code,yes,1,1,0x41459880,core_459880_41459880_deobf0.c:26
+0x41DB9870,unanalyzed,yes,R1_normal_code,yes,1,1,0x41A39380,core_a39380_41a39380_deobf0.c:76
+0x41DB9910,strict,yes,R1_normal_code,yes,2,3,0x41927920;0x41A39380,core_927920_41927920_deobf0.c:32 | core_927920_41927920_deobf0.c:49 | core_a39380_41a39380_deobf0.c:143
+0x41DB99D0,unanalyzed,yes,R1_normal_code,yes,1,3,0x41A39380,core_a39380_41a39380_deobf0.c:152 | core_a39380_41a39380_deobf0.c:159 | core_a39380_41a39380_deobf0.c:178
+0x41DB9B80,strict,yes,R1_normal_code,yes,3,4,0x4135F5F0;0x41DBD570;0x41DBD620,core_35f5f0_4135f5f0_deobf0.c:17 | core_dbd620_41dbd620_deobf0.c:13 | core_dbd570_41dbd570_deobf0.c:17 | core_dbd570_41dbd570_deobf0.c:25
+0x41DB9BE0,strict,yes,R1_normal_code,yes,4,4,0x41494F90;0x414BF4F0;0x415728F0;0x41A39380,core_494f90_41494f90_deobf0.c:41 | core_a39380_41a39380_deobf0.c:97 | core_4bf4f0_414bf4f0_deobf0.c:43 | core_5728f0_415728f0_deobf0.c:105
+0x41DB9E10,strict,yes,R1_normal_code,yes,5,16,0x41479120;0x414B4A30;0x414BB150;0x414C4A50;0x41A39380,core_bb150_414bb150_deobf0.c:33 | core_c4a50_414c4a50_deobf0.c:25 | core_a39380_41a39380_deobf0.c:78 | core_479120_41479120_deobf0.c:43 | core_479120_41479120_deobf0.c:54
+0x41DB9EB0,strict,yes,R1_normal_code,yes,2,9,0x41927920;0x41A39380,core_927920_41927920_deobf0.c:33 | core_927920_41927920_deobf0.c:50 | core_a39380_41a39380_deobf0.c:124 | core_a39380_41a39380_deobf0.c:145 | core_a39380_41a39380_deobf0.c:153
+0x41DB9F00,unanalyzed,yes,R1_normal_code,yes,2,5,0x41DBD570;0x41DBD620,core_dbd620_41dbd620_deobf0.c:14 | core_dbd620_41dbd620_deobf0.c:16 | core_dbd570_41dbd570_deobf0.c:22 | core_dbd570_41dbd570_deobf0.c:26 | core_dbd570_41dbd570_deobf0.c:27
+0x41DB9F70,unanalyzed,yes,R1_normal_code,yes,1,1,0x41A39380,core_a39380_41a39380_deobf0.c:198
+0x41DBA150,unanalyzed,yes,R1_normal_code,yes,1,2,0x415D7C80,core_5d7c80_415d7c80_deobf0.c:55 | core_5d7c80_415d7c80_deobf0.c:87
+0x41DBA520,strict,yes,R1_normal_code,yes,5,6,0x41DB90D0;0x41DB9620;0x41DB9B80;0x41DB9E10;0x41DB9EB0,core_db9e10_41db9e10_deobf0.c:14 | core_db9eb0_41db9eb0_deobf0.c:13 | core_db90d0_41db90d0_deobf0.c:14 | core_db9620_41db9620_deobf0.c:9 | core_db9620_41db9620_deobf0.c:23
+0x41DBAA20,unanalyzed,yes,R1_normal_code,yes,1,1,0x41A39380,core_a39380_41a39380_deobf0.c:74
+0x41DBD570,strict,yes,R1_normal_code,yes,4,5,0x41334340;0x4137B6B0;0x413833B0;0x41A39380,core_a39380_41a39380_deobf0.c:89 | core_a39380_41a39380_deobf0.c:112 | core_37b6b0_4137b6b0_deobf0.c:31 | core_334340_41334340_deobf0.c:18 | core_3833b0_413833b0_deobf0.c:22
+0x41DBD620,strict,yes,R1_normal_code,yes,11,25,0x4132CAB0;0x413EEF10;0x4147A2A0;0x414B5C80;0x414BB980;0x414BC540;0x414BE850;0x414C0A50,core_aimfire_deobf10.c:4310 | core_aimfire_deobf10.c:7913 | core_classifier_414c0a50_deobf2.c:233 | core_classifier_414c0a50_deobf2.c:350 | core_classifier_414c0a50_deobf2.c:999
+0x41DBE1C0,unanalyzed,yes,R1_normal_code,yes,2,2,0x41DB9050;0x41DB91F0,core_db91f0_41db91f0_deobf0.c:11 | core_db9050_41db9050_deobf0.c:20
+0x41DBE220,unanalyzed,yes,R1_normal_code,yes,1,1,0x41E04AB0,core_e04ab0_41e04ab0_deobf0.c:97
+0x41DBE330,strict,yes,R1_normal_code,yes,5,5,0x41DB90D0;0x41DB97B0;0x41DB9910;0x41DB9B80;0x41DB9BE0,core_db9910_41db9910_deobf0.c:53 | core_db9be0_41db9be0_deobf0.c:36 | core_db90d0_41db90d0_deobf0.c:35 | core_db97b0_41db97b0_deobf0.c:33 | core_db9b80_41db9b80_deobf0.c:47
+0x41E026DE,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DA7C5C,core_da7c5c_41da7c5c_deobf0.c:84
+0x41E03320,unanalyzed,yes,R1_normal_code,yes,2,2,0x41DAC370;0x41E035F0,core_dac370_41dac370_deobf0.c:87 | core_e035f0_41e035f0_deobf0.c:108
+0x41E035F0,pending_clean,yes,R1_normal_code,yes,2,2,0x41DB9E10;0x41E04AB0,core_db9e10_41db9e10_deobf0.c:20 | core_e04ab0_41e04ab0_deobf0.c:91
+0x41E03890,unanalyzed,yes,R1_normal_code,yes,1,1,0x41E035F0,core_e035f0_41e035f0_deobf0.c:32
+0x41E03910,unanalyzed,yes,R1_normal_code,yes,1,1,0x41E035F0,core_e035f0_41e035f0_deobf0.c:39
+0x41E039A0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41E035F0,core_e035f0_41e035f0_deobf0.c:77
+0x41E03AA0,unanalyzed,yes,R1_normal_code,yes,1,2,0x41E04AB0,core_e04ab0_41e04ab0_deobf0.c:26 | core_e04ab0_41e04ab0_deobf0.c:88
+0x41E03D60,unanalyzed,yes,R1_normal_code,yes,1,1,0x41E04AB0,core_e04ab0_41e04ab0_deobf0.c:85
+0x41E03F50,unanalyzed,yes,R1_normal_code,yes,1,2,0x41E04AB0,core_e04ab0_41e04ab0_deobf0.c:43 | core_e04ab0_41e04ab0_deobf0.c:47
+0x41E04920,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DB9620,core_db9620_41db9620_deobf0.c:24
+0x41E04AB0,pending_clean,yes,R1_normal_code,yes,1,1,0x41DAC0C0,core_dac0c0_41dac0c0_deobf0.c:9
+0x41E04F90,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DB9BE0,core_db9be0_41db9be0_deobf0.c:16
+0x41E05280,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DAC370,core_dac370_41dac370_deobf0.c:102
+0x41E05520,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DB9B80,core_db9b80_41db9b80_deobf0.c:20
+0x41E055B0,unanalyzed,yes,R1_normal_code,yes,1,2,0x41E08700,core_e08700_41e08700_deobf0.c:37 | core_e08700_41e08700_deobf0.c:71
+0x41E055E0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41E08700,core_e08700_41e08700_deobf0.c:23
+0x41E056A0,unanalyzed,yes,R1_normal_code,yes,1,1,0x41E08700,core_e08700_41e08700_deobf0.c:53
+0x41E05930,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DB9EB0,core_db9eb0_41db9eb0_deobf0.c:16
+0x41E07D30,unanalyzed,yes,R1_normal_code,yes,1,3,0x41E04AB0,core_e04ab0_41e04ab0_deobf0.c:34 | core_e04ab0_41e04ab0_deobf0.c:72 | core_e04ab0_41e04ab0_deobf0.c:83
+0x41E07F20,unanalyzed,yes,R1_normal_code,yes,1,2,0x41E04AB0,core_e04ab0_41e04ab0_deobf0.c:39 | core_e04ab0_41e04ab0_deobf0.c:65
+0x41E08700,pending_clean,yes,R1_normal_code,yes,1,1,0x41DB9E10,core_db9e10_41db9e10_deobf0.c:22
+0x41E0DA40,unanalyzed,yes,R1_normal_code,yes,1,1,0x41E04AB0,core_e04ab0_41e04ab0_deobf0.c:51
+0x41E0F550,unanalyzed,yes,R1_normal_code,yes,1,1,0x41E035F0,core_e035f0_41e035f0_deobf0.c:91
+0x4200A118,strict,yes,R1_normal_code,yes,10,12,0x412A24C0;0x414965B0;0x414A4EC0;0x414B8870;0x419951E0;0x41DA7B7C;0x41DA7BAC;0x41DA8AFC,core_pool_8870_414b8870_deobf0.c:48 | core_4965b0_414965b0_deobf0.c:18 | core_4a4ec0_414a4ec0_deobf0.c:148 | core_2a24c0_412a24c0_deobf0.c:18 | core_da7b7c_41da7b7c_deobf0.c:26
+0x4200A7CE,unanalyzed,yes,R1_normal_code,yes,1,2,0x414BB250,core_bb250_414bb250_deobf2.c:144 | core_bb250_414bb250_deobf2.c:150
+0x4200AC82,unanalyzed,yes,R1_normal_code,yes,2,2,0x4134BAD0;0x41382BD0,core_34bad0_4134bad0_deobf1.c:31 | core_382bd0_41382bd0_deobf0.c:54
+0x4200ACE5,strict,yes,R1_normal_code,yes,6,6,0x41346B50;0x4134BAD0;0x413EEF10;0x415728F0;0x4159F590;0x41B413A0,core_3eef10_413eef10_deobf0.c:185 | core_59f590_4159f590_deobf0.c:185 | core_346b50_41346b50_deobf0.c:35 | core_34bad0_4134bad0_deobf1.c:51 | core_b413a0_41b413a0_deobf1.c:154
+0x4200AD63,unanalyzed,yes,R1_normal_code,yes,1,4,0x414BB250,core_bb250_414bb250_deobf2.c:145 | core_bb250_414bb250_deobf2.c:146 | core_bb250_414bb250_deobf2.c:151 | core_bb250_414bb250_deobf2.c:152
+0x4200C9A0,partial,yes,R1_normal_code,yes,31,59,0x412F0F50;0x41342820;0x4134BAD0;0x4134E3E0;0x4134E630;0x41372690;0x4137D0D0;0x413DA5D0,core_pendingshot_414ba1e0_deobf1.c:113 | core_vec24_414b5b00_deobf0.c:67 | core_vec24_414b5b00_deobf0.c:71 | core_classifier_414c0a50_deobf2.c:605 | core_helper_413f3ac0_deobf3.c:215
+0x4200CF20,strict,yes,R1_normal_code,yes,15,22,0x41342820;0x41343200;0x41343D00;0x4134E3E0;0x4137D0D0;0x41412B40;0x4147A2A0;0x4148CAE0,core_aimfire_deobf10.c:3023 | core_aimfire_deobf10.c:7001 | core_eventlistener_4157105e_deobf2.c:215 | core_eventlistener_4157105e_deobf2.c:473 | core_12b40_41412b40_deobf0.c:52
+0x4200D2F0,strict,yes,R1_normal_code,yes,2,2,0x414B8A10;0x415A4C60,core_pool_8a10_414b8a10_deobf1.c:681 | core_5a4c60_415a4c60_deobf2.c:72
+0x42010242,unanalyzed,yes,R1_normal_code,yes,1,1,0x41B7DB60,core_b7db60_41b7db60_deobf1.c:122
+0x420102C4,unanalyzed,yes,R1_normal_code,yes,2,2,0x41B7DB60;0x41BC0660,core_bc0660_41bc0660_deobf0.c:45 | core_b7db60_41b7db60_deobf1.c:172
+0x42025D15,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DA7BAC,core_da7bac_41da7bac_deobf0.c:17
+0x42025F67,strict,yes,R1_normal_code,yes,2,2,0x41DA7B7C;0x41DA7BAC,core_da7b7c_41da7b7c_deobf0.c:21 | core_da7bac_41da7bac_deobf0.c:23
+0x42025FA2,unanalyzed,yes,R1_normal_code,yes,1,1,0x42025F67,core_025f67_42025f67_deobf0.c:12
+0x42026D1B,strict,yes,R1_normal_code,yes,19,146,0x41343200;0x41348A60;0x41360E20;0x41361E20;0x41367250;0x4137D0D0;0x413F4A00;0x413FD8F0,core_wrapper_deobf2.c:1002 | core_wrapper_deobf2.c:1009 | core_wrapper_deobf2.c:1022 | core_wrapper_deobf2.c:1029 | core_wrapper_deobf2.c:1042
+0x42026FB4,unanalyzed,yes,R1_normal_code,yes,1,2,0x420454D7,core_0454d7_420454d7_deobf0.c:108 | core_0454d7_420454d7_deobf0.c:123
+0x42027064,unanalyzed,yes,R1_normal_code,yes,2,2,0x42030090;0x42030F40,core_030090_42030090_deobf0.c:65 | core_030f40_42030f40_deobf0.c:65
+0x42028CEF,strict,yes,R1_normal_code,yes,30,30,0x412A25C0;0x412F0F50;0x4132CAB0;0x41346B50;0x4134E3E0;0x41372690;0x413DA5D0;0x413EEF10,core_aimfire_deobf10.c:8577 | core_vec24_414b5b00_deobf0.c:32 | core_feedbackreader_413fe970_deobf2.c:558 | core_feedback770_413fe770_deobf0.c:94 | core_12b40_41412b40_deobf0.c:23
+0x42028D0C,unanalyzed,yes,R1_normal_code,yes,1,1,0x42028CEF,core_028cef_42028cef_deobf0.c:9
+0x42028F2E,unanalyzed,yes,R1_normal_code,yes,1,1,0x42028CEF,core_028cef_42028cef_deobf0.c:8
+0x4202F7D0,strict,yes,R1_normal_code,yes,11,16,0x41348A60;0x413605B0;0x413646F0;0x41367250;0x413FE970;0x41491640;0x414A0210;0x414BA1E0,core_antiaim_owner_deobf2.c:1340 | core_pendingshot_414ba1e0_deobf1.c:206 | core_feedbackreader_413fe970_deobf2.c:444 | core_575170_41575170_deobf0.c:20 | core_575170_41575170_deobf0.c:24
+0x42030090,strict,yes,R1_normal_code,yes,1,2,0x4149DFE0,core_9dfe0_4149dfe0_deobf1.c:252 | core_9dfe0_4149dfe0_deobf1.c:255
+0x42030390,strict,yes,R1_normal_code,yes,7,17,0x412A6C90;0x414A0210;0x415730C0;0x41573520;0x41574070;0x41574FB0;0x41575380,core_74fb0_41574fb0_deobf0.c:24 | core_74fb0_41574fb0_deobf0.c:29 | core_74fb0_41574fb0_deobf0.c:34 | core_4a0210_414a0210_deobf1.c:648 | core_2a6c90_412a6c90_deobf1.c:137
+0x42030751,unanalyzed,yes,R1_normal_code,yes,1,1,0x413C54C0,core_3c54c0_413c54c0_deobf0.c:51
+0x42030F40,pending_clean,yes,R1_normal_code,yes,1,1,0x414A0210,core_4a0210_414a0210_deobf1.c:559
+0x42031040,strict,yes,R1_normal_code,yes,18,68,0x41343200;0x41348A60;0x41360E20;0x41361E20;0x41367250;0x413F4A00;0x413FD8F0;0x413FE970,core_wrapper_deobf2.c:1013 | core_wrapper_deobf2.c:1033 | core_wrapper_deobf2.c:1053 | core_aimfire_deobf10.c:3179 | core_aimfire_deobf10.c:3207
+0x4203168A,unanalyzed,yes,R1_normal_code,yes,1,1,0x4200ACE5,core_00ace5_4200ace5_deobf0.c:7
+0x42032493,unanalyzed,yes,R1_normal_code,yes,1,1,0x41DA7B7C,core_da7b7c_41da7b7c_deobf0.c:15
+0x42032780,strict,yes,R1_normal_code,yes,4,6,0x41304340;0x4136DF20;0x413724B0;0x414793D0,core_304340_41304340_deobf2.c:93 | core_304340_41304340_deobf2.c:96 | core_36df20_4136df20_deobf1.c:433 | core_36df20_4136df20_deobf1.c:466 | core_3724b0_413724b0_deobf0.c:62
+0x420338D0,strict,yes,R1_normal_code,yes,8,23,0x412A6C90;0x4149ED20;0x414A0210;0x415730C0;0x41573520;0x41574070;0x41574FB0;0x41575380,core_74fb0_41574fb0_deobf0.c:22 | core_74fb0_41574fb0_deobf0.c:27 | core_74fb0_41574fb0_deobf0.c:32 | core_4a0210_414a0210_deobf1.c:645 | core_49ed20_4149ed20_deobf0.c:53
+0x42033BB0,strict,yes,R1_normal_code,yes,7,11,0x414B6A00;0x414B8A10;0x414C0A50;0x415728F0;0x41B413A0;0x41BC0660;0x41BC1CF0,core_feedback_414b6a00_deobf1.c:51 | core_feedback_414b6a00_deobf1.c:276 | core_feedback_414b6a00_deobf1.c:366 | core_classifier_414c0a50_deobf2.c:679 | core_pool_8a10_414b8a10_deobf1.c:641
+0x42034E8A,unanalyzed,yes,R1_normal_code,yes,1,3,0x41BC1CF0,core_bc1cf0_41bc1cf0_deobf0.c:130 | core_bc1cf0_41bc1cf0_deobf0.c:133 | core_bc1cf0_41bc1cf0_deobf0.c:159
+0x420447EF,unanalyzed,yes,R1_normal_code,yes,2,2,0x42030090;0x42030F40,core_030090_42030090_deobf0.c:45 | core_030f40_42030f40_deobf0.c:45
+0x42044935,unanalyzed,yes,R1_normal_code,yes,2,6,0x42030090;0x42030F40,core_030090_42030090_deobf0.c:43 | core_030090_42030090_deobf0.c:47 | core_030090_42030090_deobf0.c:58 | core_030f40_42030f40_deobf0.c:43 | core_030f40_42030f40_deobf0.c:47
+0x420454D7,strict,yes,R1_normal_code,yes,2,2,0x42030090;0x42032780,core_032780_42032780_deobf0.c:552 | core_030090_42030090_deobf0.c:39
+0x42046331,unanalyzed,yes,R1_normal_code,yes,1,2,0x42032780,core_032780_42032780_deobf0.c:118 | core_032780_42032780_deobf0.c:164
+0x4204884A,strict,yes,R1_normal_code,yes,3,3,0x4202F7D0;0x42031040;0x42048809,core_31040_42031040_deobf0.c:9 | core_2f7d0_4202f7d0_deobf0.c:9 | core_48809_42048809_deobf0.c:9
+0x420489CB,strict,yes,R1_normal_code,yes,3,6,0x4202F7D0;0x42031040;0x42048809,core_31040_42031040_deobf0.c:6 | core_31040_42031040_deobf0.c:7 | core_2f7d0_4202f7d0_deobf0.c:6 | core_2f7d0_4202f7d0_deobf0.c:7 | core_48809_42048809_deobf0.c:6
+0x42050725,partial,yes,R1_normal_code,yes,3,3,0x4202F7D0;0x42031040;0x42048809,core_31040_42031040_deobf0.c:8 | core_2f7d0_4202f7d0_deobf0.c:8 | core_48809_42048809_deobf0.c:8
+0x42050910,unanalyzed,yes,R1_normal_code,yes,1,2,0x42032780,core_032780_42032780_deobf0.c:156 | core_032780_42032780_deobf0.c:207
+0x42050927,strict,yes,R1_normal_code,yes,2,4,0x42030390;0x420338D0,core_030390_42030390_deobf0.c:59 | core_030390_42030390_deobf0.c:68 | core_0338d0_420338d0_deobf0.c:60 | core_0338d0_420338d0_deobf0.c:69
+0x42050970,unanalyzed,yes,R1_normal_code,yes,1,1,0x42032780,core_032780_42032780_deobf0.c:128
+0x42050985,unanalyzed,yes,R1_normal_code,yes,1,1,0x42032780,core_032780_42032780_deobf0.c:81
+0x420509B5,strict,yes,R1_normal_code,yes,3,6,0x42030390;0x42032780;0x420338D0,core_030390_42030390_deobf0.c:38 | core_032780_42032780_deobf0.c:76 | core_032780_42032780_deobf0.c:89 | core_032780_42032780_deobf0.c:97 | core_032780_42032780_deobf0.c:111
+0x42050EAE,unanalyzed,yes,R1_normal_code,yes,1,1,0x42032780,core_032780_42032780_deobf0.c:198
+0x42051423,unanalyzed,yes,R1_normal_code,yes,2,2,0x4204884A;0x42050927,core_050927_42050927_deobf0.c:8 | core_4884a_4204884a_deobf0.c:69
+0x42051533,unanalyzed,yes,R1_normal_code,yes,2,2,0x42030090;0x42030F40,core_030090_42030090_deobf0.c:55 | core_030f40_42030f40_deobf0.c:56
+0x43354DCB,new_unanalyzed,yes,R3_obfuscated_code,yes,1,1,0x412A0A00,entry stub call eax (eax=0x43354DCB) at 0x412A0A24
+0x44790A00,new_unanalyzed,yes,R6_tail_crt,yes,1,1,0x412A0A00,entry stub call eax (eax=0x44790A00) at 0x412A0A0B
+0x44791061,new_unanalyzed,yes,R6_tail_crt,yes,1,1,0x4479134A,tail function direct call at 0x44791350
+0x447911C8,new_unanalyzed,yes,R6_tail_crt,yes,1,1,0x4479134A,tail function tail jump at 0x44791357
+0x4479134A,new_unanalyzed,yes,R6_tail_crt,yes,1,1,0x4479135C,tail DllMain-like wrapper direct call at 0x44791368
+0x4479135C,new_unanalyzed,yes,R6_tail_crt,yes,1,1,0x44790A00,tail stub call eax (eax=0x4479135C) at 0x44790A1D
+0xBFC8F2C8,not_in_N27_entries,no,OUTSIDE,no,1,1,0x41494D80,core_494d80_41494d80_deobf1.c:97

@@ -1,0 +1,10 @@
+region_id,name,start_va,end_va,size_bytes,class,evidence_notes,n1_entries,new_prologue_entries,seh_entries,explicit_entries,call_target_entries,page_count,code_evidence_pages,unknown_pages,data_pages,zero_pages
+R0_head_zero,head_zero,0x412A0000,0x412A0A00,2560,ZERO,zero header/prefix,0,0,0,0,0,1,1,0,0,0
+R1_normal_code,normal_code,0x412A0A00,0x42059400,14387712,CODE_BROAD,"normal x86 code-bearing mixed region (entry stub, functions, embedded tables)",4777,7372,340,2,32,3514,2063,1451,0,0
+R2_data_gap,data_gap,0x42059400,0x4252B000,5053440,DATA_MIXED,data/rodata and zero gap,3,0,0,0,0,1234,1,0,1111,119
+R3_obfuscated_code,obfuscated_code,0x4252B000,0x43612000,17723392,CODE_BROAD,obfuscated/VM code-bearing candidate region,7000,223,1,1,0,4327,2763,1562,0,2
+R4_after_data,after_data,0x43612000,0x43865000,2437120,DATA_MIXED,data/rodata and zero gap after obfuscated region,1,0,0,0,0,595,0,0,434,160
+R5_large_zero,large_zero,0x43865000,0x44790A00,15907328,ZERO,large zero gap,0,0,0,0,0,3884,1,0,0,3883
+R6_tail_crt,tail_crt,0x44790A00,0x447913C8,2504,CODE_BROAD,tail CRT/stub code region,0,7,0,1,0,2,2,0,0,0
+R7_tail_data,tail_data,0x447913C8,0x447A0000,60472,DATA_MIXED,tail data/imports/zero,0,0,0,0,0,15,1,0,3,11
+R8_trailing_fill,trailing_fill,0x447A0000,0x447A1000,4096,FILL,0x47 trailing fill,0,0,0,0,0,1,0,0,0,0
