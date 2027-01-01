@@ -16,8 +16,11 @@ Neverlose CS:GO legacy 核心（资源 **BINARY/101**）的静态逆向重建进
 
 ## 当前进度
 
+统一口径（N25）：strict 321；pending_clean 17；partial 12；documented_secondary 2；attempted_failed 3；merged universe 11,781。
+
 - 严格 CFG 清洁函数：**321 个唯一函数**，见 [`docs/CORE_CONTROL_GRAPH_2026-12-31.md`](docs/CORE_CONTROL_GRAPH_2026-12-31.md)。
 - 验证结果：`table rows 321 unique addrs 321`、`problems 0`。
+- canonical section 2 共 323 行 = 321 strict + 2 `documented_secondary`；`partial` 12 项不计入 strict。
 - 全部 321 个函数日志中无 `pcode error` / `decompile failed` / `overlaps instruction` / `Bad instruction` / `Could not follow`。
 - 剩余 partial（未计入严格表）：`0x42050725`、`0x41B71C70`、`0x4200C9A0`、`0x41559570`、`0x41B70900`、`0x41B71C00`、`0x41615F60`、`0x41407940`、`0x414B4E50`、`0x414DDBC0`、`0x4150BE40`、`0x41B56B00`。
 - Round 25-26 再补入 27 个 Lua/CRT/runtime 支持函数，当前 321 个 strict 函数；另有 2 个新 partial 记录；详见 [`PROGRESS.md`](PROGRESS.md)。
@@ -40,6 +43,7 @@ Neverlose CS:GO legacy 核心（资源 **BINARY/101**）的静态逆向重建进
 - [`baseline/N4_struct_field_registry.csv`](baseline/N4_struct_field_registry.csv)：candidate/point/pending-shot/global state 字段与记录布局候选登记（52 行）。
 - [`baseline/N4_interface_registry.csv`](baseline/N4_interface_registry.csv)：canonical 伪代码中的 `iRam<addr>+slot` 间接接口调用（37 组）。
 - [`baseline/N4_semantic_conflicts.md`](baseline/N4_semantic_conflicts.md)：字段语义、接口对象身份和函数边界的未确认项。
+- [`docs/N25_PROJECT_DATA_CONSISTENCY_2027-01-01.md`](docs/N25_PROJECT_DATA_CONSISTENCY_2027-01-01.md)：N25 数据一致性审计，统一 README/PROGRESS/核心报告口径并解释 294/296 与 6/10 历史差异。
 
 ## 目录
 

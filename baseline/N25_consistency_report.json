@@ -1,0 +1,137 @@
+{
+  "audit": "N25_project_data_consistency",
+  "date": "2027-01-01",
+  "source_of_truth": "baseline/N0_status.json",
+  "expected": {
+    "strict": 321,
+    "pending_clean": 17,
+    "partial": 12,
+    "documented_secondary": 2,
+    "attempted_failed": 3,
+    "merged_universe": 11781,
+    "unanalyzed": 11426
+  },
+  "overall": "pass",
+  "checks": [
+    {
+      "name": "counts_sum_to_universe",
+      "passed": true,
+      "detail": "321+17+12+2+3+11426 = 11781"
+    },
+    {
+      "name": "partial_list_unique",
+      "passed": true,
+      "detail": "rows=12 unique=12 expected=12"
+    },
+    {
+      "name": "pending_clean_list_unique",
+      "passed": true,
+      "detail": "rows=17 unique=17 expected=17"
+    },
+    {
+      "name": "attempted_failed_list_unique",
+      "passed": true,
+      "detail": "rows=3 unique=3 expected=3"
+    },
+    {
+      "name": "documented_secondary_list_unique",
+      "passed": true,
+      "detail": "rows=2 unique=2 expected=2"
+    },
+    {
+      "name": "README.md_unified_line",
+      "passed": true,
+      "detail": "统一口径（N25）：strict 321；pending_clean 17；partial 12；documented_secondary 2；attempted_failed 3；merged universe 11,781。"
+    },
+    {
+      "name": "PROGRESS.md_unified_line",
+      "passed": true,
+      "detail": "统一口径（N25）：strict 321；pending_clean 17；partial 12；documented_secondary 2；attempted_failed 3；merged universe 11,781。"
+    },
+    {
+      "name": "docs/CORE_CONTROL_GRAPH_2026-12-31.md_unified_line",
+      "passed": true,
+      "detail": "统一口径（N25）：strict 321；pending_clean 17；partial 12；documented_secondary 2；attempted_failed 3；merged universe 11,781。"
+    },
+    {
+      "name": "README_partial_set",
+      "passed": true,
+      "detail": "same 12 partial addresses"
+    },
+    {
+      "name": "PROGRESS_partial_set",
+      "passed": true,
+      "detail": "same 12 partial addresses"
+    },
+    {
+      "name": "CORE_graph_partial_set",
+      "passed": true,
+      "detail": "same 12 partial addresses"
+    },
+    {
+      "name": "README.md_no_stale_6_partial",
+      "passed": true,
+      "detail": "6 个 partial absent"
+    },
+    {
+      "name": "README.md_no_stale_294_strict",
+      "passed": true,
+      "detail": "294 个唯一函数 absent"
+    },
+    {
+      "name": "PROGRESS.md_no_stale_6_partial",
+      "passed": true,
+      "detail": "6 个 partial absent"
+    },
+    {
+      "name": "PROGRESS.md_no_stale_294_strict",
+      "passed": true,
+      "detail": "294 个唯一函数 absent"
+    },
+    {
+      "name": "docs/CORE_CONTROL_GRAPH_2026-12-31.md_no_stale_6_partial",
+      "passed": true,
+      "detail": "6 个 partial absent"
+    },
+    {
+      "name": "docs/CORE_CONTROL_GRAPH_2026-12-31.md_no_stale_294_strict",
+      "passed": true,
+      "detail": "294 个唯一函数 absent"
+    },
+    {
+      "name": "historical_final_status_banner",
+      "passed": true,
+      "detail": "Round-60 124/3 report marked historical"
+    },
+    {
+      "name": "historical_final_status_not_current",
+      "passed": true,
+      "detail": "points to current 321/12"
+    },
+    {
+      "name": "reconciliation_has_6_10_12",
+      "passed": true,
+      "detail": "6/10/12 partial history documented"
+    },
+    {
+      "name": "N1_universe_rows",
+      "passed": true,
+      "detail": "11781 rows"
+    },
+    {
+      "name": "N2_clean_rows",
+      "passed": true,
+      "detail": "338 rows"
+    },
+    {
+      "name": "core_functions_csv_rows",
+      "passed": true,
+      "detail": "11767 rows"
+    },
+    {
+      "name": "known_starts_absent",
+      "passed": true,
+      "detail": "14 addresses"
+    }
+  ]
+}

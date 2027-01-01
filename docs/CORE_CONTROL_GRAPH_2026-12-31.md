@@ -4,6 +4,10 @@
 身份：资源 101，55,578,624 字节，`682ce73b371349f87da6fd9365f8550e240dcdb97951e80445e70286275ad96e`，基址 `0x412A0000`。  
 说明：本图只记录已经通过原始字节 / 反编译伪代码 / 直接调用点交叉确认的关系；三百二十一个唯一已拆函数的伪代码严格清理掉了 pcode error，但字段命名与部分分支语义仍需继续确认。另 `0x42050725`、`0x41B71C70`、`0x4200C9A0`、`0x41559570`、`0x41B70900`、`0x41B71C00`、`0x41615F60`、`0x41407940`、`0x414B4E50`、`0x414DDBC0`、`0x4150BE40`、`0x41B56B00` 作为部分完成记录，不计入严格表。
 
+统一口径（N25）：strict 321；pending_clean 17；partial 12；documented_secondary 2；attempted_failed 3；merged universe 11,781。
+
+> 本文件是当前 canonical 核心报告；`docs/CORE_RECONSTRUCTION_FINAL_STATUS_2026-12-31.md` 中的 124 strict / 3 partial 是第 60 轮历史快照，不代表当前状态。统计定义与状态源见 `baseline/N0_status.json` 和 `docs/N25_PROJECT_DATA_CONSISTENCY_2027-01-01.md`。
+
 ## 1. 顶层调用图
 
 ```text

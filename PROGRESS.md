@@ -3,6 +3,8 @@
 生成时间：2026-12-31（Asia/Shanghai）  
 核心锚点：资源 101，55,578,624 字节，SHA-256 `682ce73b371349f87da6fd9365f8550e240dcdb97951e80445e70286275ad96e`，基址 `0x412A0000`。
 
+统一口径（N25）：strict 321；pending_clean 17；partial 12；documented_secondary 2；attempted_failed 3；merged universe 11,781。
+
 ## Canonical strict 表
 
 - 文件：`docs/CORE_CONTROL_GRAPH_2026-12-31.md`
@@ -18,6 +20,7 @@
 - N3 生命周期审计已生成：`baseline/N3_lifecycle_map.md`、`N3_global_object_registry.csv`、`N3_callback_registration_map.csv`；已记录 command shim→command update→aim/fire/anti-aim 调用链、event listener→feedback collector、event hash dispatcher→0x42500864 监听器表、Lua writer registration 链和 TLS/runtime 原语；DllMain/导出入口/完整退出链仍未定位。
 - N3 第 30 轮校正：`core_functions.csv` 存在 function-start 缺口，之前把最近的 function start 误当作事件 dispatcher/selector 的 nonstrict caller；现已改为保留 raw call site 或只列由伪代码确认的 caller。`0x419F7C80` 已 clean 反编译，确认调用 `0x41A241F0` 并 6 次调用 `0x41A39380`，但尚未并入 canonical strict。
 - N4 字段/接口登记已生成：`baseline/N4_struct_field_registry.csv`（52 行字段/布局候选）、`N4_interface_registry.csv`（37 组 canonical 伪代码中的 `iRam+slot` 间接接口调用）、`N4_semantic_conflicts.md`（字段、接口对象和函数边界的不确定性）。
+- N25 项目数据一致性审计已生成：`docs/N25_PROJECT_DATA_CONSISTENCY_2027-01-01.md`；README、PROGRESS、canonical graph 统一采用 `baseline/N0_status.json` 的 strict 321 / partial 12 / pending_clean 17 / secondary 2 / attempted_failed 3 / universe 11,781 口径；294/296 为 section 5 与 section 2 的表格范围差异，6/10 分别为初始备份与报告快照的历史 partial 数，当前为 12。
 
 ## Round 25-26 新并入（27 个）
 
@@ -181,6 +184,6 @@ History matrix 2 个：
 ## 继续工作建议
 
 1. 继续补齐 Blue 文档中尚未覆盖的函数以及其他 core candidate 函数，进一步扩展 `core_functions.csv` 中的重建覆盖。
-2. 处理 6 个 partial 中剩余的跳转表与重叠指令。
+2. 处理 12 个 partial 中剩余的跳转表与重叠指令。
 3. 核对 point construction/ray trace 与 point calculator 之间的字段/调用契约。
 4. 继续检索原版源码/PDB，但只把验证过的材料当作原码。

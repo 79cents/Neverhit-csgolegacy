@@ -1,7 +1,9 @@
-# Neverlose CS:GO 核心逆向重建最终状态（第 60 轮）
+# Neverlose CS:GO 核心逆向重建历史状态（第 60 轮）
 
 日期：2026-12-31  
 唯一身份锚点：资源 101，55,578,624 字节，SHA-256 `682ce73b371349f87da6fd9365f8550e240dcdb97951e80445e70286275ad96e`，映像基址 `0x412A0000`。
+
+> 历史快照（非当前口径）：本文件记录第 60 轮达到 **124 strict / 3 partial** 时的结构；因此文中“最终状态”是当时命名。当前统一口径为 **321 strict / 12 partial**，以 `baseline/N0_status.json` 和 `docs/CORE_CONTROL_GRAPH_2026-12-31.md` 为准。
 
 ## 1. 身份与约束核验
 
