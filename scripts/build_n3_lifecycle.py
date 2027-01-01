@@ -68,12 +68,12 @@ with open(OUT / "N3_global_object_registry.csv", "w", newline="", encoding="utf-
 
 # callback/registration map
 callback_rows = [
-    ["0x415AB8E0", "command shim", "command_callback", "0x415AB8ED", "0x41597511;0x415CB3FA;0x415CB429", "0x41595380;0x415CAEDA", "high for shim->update; medium for storage role", "command shim calls 0x41595380 at 0x415AB8ED; command update checks [eax+0xC]==0x415AB8E0 at 0x41597511; pointer stores at 0x415CB3FA/0x415CB429"],
+    ["0x415AB8E0", "command shim", "command_callback", "0x415AB8ED", "0x41597511;0x415CB3FA;0x415CB429", "0x41595380", "high for shim->update; medium for storage role", "command shim calls 0x41595380 at 0x415AB8ED; command update checks [eax+0xC]==0x415AB8E0 at 0x41597511; store owner candidate 0x415CAEDA decompile failed/unverified"],
     ["0x4157105E", "event listener", "event_callback", "0x4157105E", "", "", "medium", "first call at 0x4157105E targets 0x414B6A00; no direct caller or raw absolute function pointer found"],
-    ["0x413EEF10", "event hash dispatcher", "event_dispatch", hexlist(direct_sites[0x413EEF10]), "0x42500864 listener table", "0x413D4550;0x413DFD40;0x413E5B10;0x414814C1;0x41484342;0x414B5C80;0x414BB980;0x414BC540;0x414BE850;0x414C0A50;0x41598982;0x41B5F930", "high", "13 direct call sites; aim_ack hash 0x2B687D4A used by five strict callers"],
+    ["0x413EEF10", "event hash dispatcher", "event_dispatch", hexlist(direct_sites[0x413EEF10]), "0x42500864 listener table", "0x414B5C80;0x414BB980;0x414BC540;0x414BE850;0x414C0A50", "high", "13 direct call sites; 5 strict callers verified; 8 nonstrict raw call sites unresolved due CSV function-start gap; aim_ack hash 0x2B687D4A used by five strict callers"],
     ["0x42500864", "event listener table", "global_table", "", "19 raw references", "see N3_lifecycle_map.md", "high", "listener table base referenced by dispatcher and multiple registration/event sites"],
     ["0x41927920", "member-registration visitor", "Lua_metatable_registration", "0x41A396DA", "", "0x41A39380", "high", "called by wider writer registrar 0x41A39380; handles 0x10000/0x8000000 metatable variants"],
-    ["0x41A241F0", "selector-1 writer descriptor", "Lua_writer_descriptor", hexlist(direct_sites[0x41A241F0]), "", "0x4193A490;0x41958D20;0x4197C3E0;0x419F7C80;0x41A39380", "high", "six direct call sites; selector-1 voice writer pointer-class descriptor"],
+    ["0x41A241F0", "selector-1 writer descriptor", "Lua_writer_descriptor", hexlist(direct_sites[0x41A241F0]), "", "0x419F7C80;0x41A39380", "medium", "6 raw call sites; 2 callers verified by pseudocode (0x419F7DE6 and 0x41A393CA); other 4 containing functions unresolved"],
     ["0x41A39380", "wider writer registrar", "Lua_writer_registrar", hexlist(direct_sites[0x41A39380]), "", "0x419F7C80", "high", "six direct call sites in 0x419F7C80; calls 0x41A241F0 and 0x41927920"],
     ["0x419F7C80", "Lua registration caller candidate", "registration_caller", "0x419F7DE6;0x419F7FFE;0x419F800B;0x419F8018;0x419F8025;0x419F8032;0x419F8043", "", "", "medium", "non-strict caller function; selects descriptor and invokes wider registrar; needs decompilation"],
 ]
@@ -106,10 +106,10 @@ lifecycle = """# N3 Lifecycle Map
 | `0x413EEF10` 事件哈希派发 | 13 个直接 call site；table `0x42500864` | dispatcher 查监听器表并回调；`aim_ack` 哈希 `0x2B687D4A` 被 `0x414B5C80`/`0x414BB980`/`0x414BC540`/`0x414BE850`/`0x414C0A50` 使用 |
 | `0x42500864` 监听器表 | 19 个 raw 4-byte reference | 事件监听器表基址；引用者包括 strict 和 nonstrict 函数，完整写/注册路径尚未全部确认 |
 
-已知 dispatcher 直接调用者（作为函数起点列出）：
+已知 dispatcher 直接调用者：
 
-- strict：`0x414B5C80`、`0x414BB980`、`0x414BC540`、`0x414BE850`、`0x414C0A50`
-- nonstrict 候选：`0x413D4550`、`0x413DFD40`、`0x413E5B10`、`0x414814C1`、`0x41484342`、`0x41598982`、`0x41B5F930`
+- strict（已由伪代码确认）：`0x414B5C80`、`0x414BB980`、`0x414BC540`、`0x414BE850`、`0x414C0A50`
+- 另有 8 个 raw call site：`0x413D6669`、`0x413E1C57`、`0x413E9755`、`0x41481FBC`、`0x41484EA7`、`0x4159EEF9`、`0x4159EF2F`、`0x41B623BF`。其 nonstrict containing function 尚未解析；`core_functions.csv` 的 function-start 缺口使 nearest-start 映射不可靠。
 
 `0x4157105E` 本身没有找到直接 caller 或 raw absolute pointer reference；事件监听器如何被注册仍是生命周期缺口。
 
@@ -120,7 +120,7 @@ lifecycle = """# N3 Lifecycle Map
 | `0x419F7C80` → `0x41A39380` | 6 call sites `0x419F7FFE`..`0x419F8043` | wider writer registrar 被 selector/registration caller 多次调用 |
 | `0x41A39380` → `0x41A241F0` | call at `0x41A393CA` | selector-1 writer descriptor |
 | `0x41A39380` → `0x41927920` | call at `0x41A396DA` | member-registration visitor |
-| `0x41A241F0` | 6 direct callers：`0x4193A490`、`0x41958D20`(2)、`0x4197C3E0`、`0x419F7C80`、`0x41A39380` | selector-1 descriptor 从多个 selector 路径被调用 |
+| `0x41A241F0` | verified callers：`0x419F7C80`、`0x41A39380`；另有 raw call sites `0x4193B304`、`0x41958EDC`、`0x41958F74`、`0x4197D108` 的 containing function 尚未解析 | `0x419F7C80` 的伪代码确认调用 `0x41A241F0`；其余只保留 raw call site |
 | `0x41927920` → Lua APIs | strict pseudocode | 0x10000/0x8000000 metatable 分支，调用 `0x41459880`/`0x41DB91F0`/`0x41DB9910`/`0x41DAC0C0`/`0x41DB9EB0` |
 
 ## 4. Runtime / TLS lifecycle primitives
@@ -147,7 +147,7 @@ lifecycle = """# N3 Lifecycle Map
 - 未定位 DllMain、导出入口或完整初始化/退出链。
 - `0x4157105E` event listener 的注册 caller 未确认。
 - `0x415CB3FA`/`0x415CB429` 所在 command registration storage 函数未拆解（nearest start `0x415CAEDA`，unanalyzed）。
-- `0x419F7C80` 等 Lua registration caller 未进入 strict；其 selector/注册语义仍待确认。
+- `0x419F7C80` 已完成 clean 反编译但尚未进入 canonical strict；其 selector/注册语义仍待确认。事件哈希派发器的 8 个 nonstrict raw call site 也缺少可靠的 containing-function 解析。
 - 没有完整 virtual/interface lifetime 表，也没有核心线程/TLS 入口链。
 """
 

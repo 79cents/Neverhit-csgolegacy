@@ -22,10 +22,10 @@
 | `0x413EEF10` 事件哈希派发 | 13 个直接 call site；table `0x42500864` | dispatcher 查监听器表并回调；`aim_ack` 哈希 `0x2B687D4A` 被 `0x414B5C80`/`0x414BB980`/`0x414BC540`/`0x414BE850`/`0x414C0A50` 使用 |
 | `0x42500864` 监听器表 | 19 个 raw 4-byte reference | 事件监听器表基址；引用者包括 strict 和 nonstrict 函数，完整写/注册路径尚未全部确认 |
 
-已知 dispatcher 直接调用者（作为函数起点列出）：
+已知 dispatcher 直接调用者：
 
-- strict：`0x414B5C80`、`0x414BB980`、`0x414BC540`、`0x414BE850`、`0x414C0A50`
-- nonstrict 候选：`0x413D4550`、`0x413DFD40`、`0x413E5B10`、`0x414814C1`、`0x41484342`、`0x41598982`、`0x41B5F930`
+- strict（已由伪代码确认）：`0x414B5C80`、`0x414BB980`、`0x414BC540`、`0x414BE850`、`0x414C0A50`
+- 另有 8 个 raw call site：`0x413D6669`、`0x413E1C57`、`0x413E9755`、`0x41481FBC`、`0x41484EA7`、`0x4159EEF9`、`0x4159EF2F`、`0x41B623BF`。其 nonstrict containing function 尚未解析；`core_functions.csv` 的 function-start 缺口使 nearest-start 映射不可靠。
 
 `0x4157105E` 本身没有找到直接 caller 或 raw absolute pointer reference；事件监听器如何被注册仍是生命周期缺口。
 
@@ -36,7 +36,7 @@
 | `0x419F7C80` → `0x41A39380` | 6 call sites `0x419F7FFE`..`0x419F8043` | wider writer registrar 被 selector/registration caller 多次调用 |
 | `0x41A39380` → `0x41A241F0` | call at `0x41A393CA` | selector-1 writer descriptor |
 | `0x41A39380` → `0x41927920` | call at `0x41A396DA` | member-registration visitor |
-| `0x41A241F0` | 6 direct callers：`0x4193A490`、`0x41958D20`(2)、`0x4197C3E0`、`0x419F7C80`、`0x41A39380` | selector-1 descriptor 从多个 selector 路径被调用 |
+| `0x41A241F0` | verified callers：`0x419F7C80`、`0x41A39380`；另有 raw call sites `0x4193B304`、`0x41958EDC`、`0x41958F74`、`0x4197D108` 的 containing function 尚未解析 | `0x419F7C80` 的伪代码确认调用 `0x41A241F0`；其余只保留 raw call site |
 | `0x41927920` → Lua APIs | strict pseudocode | 0x10000/0x8000000 metatable 分支，调用 `0x41459880`/`0x41DB91F0`/`0x41DB9910`/`0x41DAC0C0`/`0x41DB9EB0` |
 
 ## 4. Runtime / TLS lifecycle primitives
@@ -63,5 +63,5 @@
 - 未定位 DllMain、导出入口或完整初始化/退出链。
 - `0x4157105E` event listener 的注册 caller 未确认。
 - `0x415CB3FA`/`0x415CB429` 所在 command registration storage 函数未拆解（nearest start `0x415CAEDA`，unanalyzed）。
-- `0x419F7C80` 等 Lua registration caller 未进入 strict；其 selector/注册语义仍待确认。
+- `0x419F7C80` 已完成 clean 反编译但尚未进入 canonical strict；其 selector/注册语义仍待确认。事件哈希派发器的 8 个 nonstrict raw call site 也缺少可靠的 containing-function 解析。
 - 没有完整 virtual/interface lifetime 表，也没有核心线程/TLS 入口链。
