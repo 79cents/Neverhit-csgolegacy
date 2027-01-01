@@ -37,6 +37,9 @@ Neverlose CS:GO legacy 核心（资源 **BINARY/101**）的静态逆向重建进
 - [`baseline/N3_lifecycle_map.md`](baseline/N3_lifecycle_map.md)：command/event/Lua/TLS/runtime 生命周期静态证据链与缺口。
 - [`baseline/N3_global_object_registry.csv`](baseline/N3_global_object_registry.csv)：全局对象/接口候选、引用次数与证据。
 - [`baseline/N3_callback_registration_map.csv`](baseline/N3_callback_registration_map.csv)：command/event/Lua 注册与派发锚点及直接调用证据。
+- [`baseline/N4_struct_field_registry.csv`](baseline/N4_struct_field_registry.csv)：candidate/point/pending-shot/global state 字段与记录布局候选登记（52 行）。
+- [`baseline/N4_interface_registry.csv`](baseline/N4_interface_registry.csv)：canonical 伪代码中的 `iRam<addr>+slot` 间接接口调用（37 组）。
+- [`baseline/N4_semantic_conflicts.md`](baseline/N4_semantic_conflicts.md)：字段语义、接口对象身份和函数边界的未确认项。
 
 ## 目录
 

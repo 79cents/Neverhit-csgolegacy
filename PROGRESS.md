@@ -17,6 +17,7 @@
 - N2 候选模块图已生成：`baseline/N2_module_function_map.csv`（338 个 CFG-clean 函数：321 strict + 17 pending_clean）、`N2_module_dependency_graph.md`、`N2_unknown_module_gaps.md`。模块边界为证据聚类，不是最终架构确认。
 - N3 生命周期审计已生成：`baseline/N3_lifecycle_map.md`、`N3_global_object_registry.csv`、`N3_callback_registration_map.csv`；已记录 command shim→command update→aim/fire/anti-aim 调用链、event listener→feedback collector、event hash dispatcher→0x42500864 监听器表、Lua writer registration 链和 TLS/runtime 原语；DllMain/导出入口/完整退出链仍未定位。
 - N3 第 30 轮校正：`core_functions.csv` 存在 function-start 缺口，之前把最近的 function start 误当作事件 dispatcher/selector 的 nonstrict caller；现已改为保留 raw call site 或只列由伪代码确认的 caller。`0x419F7C80` 已 clean 反编译，确认调用 `0x41A241F0` 并 6 次调用 `0x41A39380`，但尚未并入 canonical strict。
+- N4 字段/接口登记已生成：`baseline/N4_struct_field_registry.csv`（52 行字段/布局候选）、`N4_interface_registry.csv`（37 组 canonical 伪代码中的 `iRam+slot` 间接接口调用）、`N4_semantic_conflicts.md`（字段、接口对象和函数边界的不确定性）。
 
 ## Round 25-26 新并入（27 个）
 

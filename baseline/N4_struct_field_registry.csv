@@ -1,0 +1,53 @@
+struct_name,struct_size,field_offset,width,semantic_candidate,access,evidence_functions,confidence,evidence_notes
+candidate_record,0x170,0x04,4,entry token/index (not dereferenced),write,0x4149C000;0x4148EB00;0x4149DE20,high,CANDIDATE_GEOMETRY/POPULATION: token at +4
+candidate_record,0x170,0x08,12,center vec3 (x/y/z),write,0x4149C000;0x4148EB00;0x4149DE20,high,CANDIDATE_GEOMETRY/POPULATION: center at +8/+C/+10
+candidate_record,0x170,0x14,1,population flag byte,write,0x4149C000;0x4148EB00;0x4149DE20,medium,CANDIDATE_POPULATION: +14/+15/+16/+17 fast-path flags
+candidate_record,0x170,0x15,1,window result flag byte,write,0x4149C000;0x4148EB00;0x4149DE20,medium,CANDIDATE_POPULATION: window byte output
+candidate_record,0x170,0x16,1,entry bit4/context flag,write,0x4149C000;0x4148EB00;0x4149DE20,medium,CANDIDATE_POPULATION: +16 zero/fast path
+candidate_record,0x170,0x17,1,context lookup flag,write,0x4149C000;0x4148EB00;0x4149DE20,medium,CANDIDATE_POPULATION: only true path sets +17=1
+candidate_record,0x170,0xD0,4,distance,write,0x4149C000;0x4148EB00;0x4149DE20,high,CANDIDATE_POPULATION distance at +D0
+candidate_record,0x170,0xD4,4,angular metric,write,0x4149C000;0x4148EB00;0x4149DE20,high,CANDIDATE_POPULATION angular metric at +D4
+candidate_record,0x170,0xD8,4,mode/raw entry-bit-dependent value,write,0x4149C000;0x4148EB00;0x4149DE20,medium,CANDIDATE_POPULATION mode/value at +D8
+candidate_record,0x170,0xDC,4,pose skip index,read,0x4149C000;0x4148EB00;0x4149DE20,low,POINT_SAMPLES_AND_POSES: candidate +DC pose skip; external doc only
+candidate_record,0x170,0xF8,12,vector descriptor 1 (begin/end/cap),read/write,0x4149C000;0x4148EB00;0x4149DE20,high,CANDIDATE_STORAGE: five main vectors at +F8/+104/+110/+11C/+128
+candidate_record,0x170,0x104,12,vector descriptor 2,read/write,0x4149C000;0x4148EB00;0x4149DE20,high,CANDIDATE_STORAGE
+candidate_record,0x170,0x110,12,vector descriptor 3,read/write,0x4149C000;0x4148EB00;0x4149DE20,high,CANDIDATE_STORAGE
+candidate_record,0x170,0x11C,12,vector descriptor 4,read/write,0x4149C000;0x4148EB00;0x4149DE20,high,CANDIDATE_STORAGE
+candidate_record,0x170,0x128,12,vector descriptor 5,read/write,0x4149C000;0x4148EB00;0x4149DE20,high,CANDIDATE_STORAGE
+candidate_record,0x170,0x13C,0x30,nested four-vector object,read/write,0x4149C000;0x4148EB00;0x4149DE20,high,CANDIDATE_STORAGE: four nested descriptors at +13C
+point_record,0x50,0x21,1,"first-center flag (1 for first point, 0 later)",write,0x41478390,medium,POINT_CONSTRUCTION: first center sets +21=1
+point_record,0x50,0x22,1,retained zero flag,write,0x41478390,medium,POINT_CONSTRUCTION: all generators retain +22=0
+point_record,0x50,0x2C,4,sentinel -1,write,0x41478390,high,POINT_CONSTRUCTION: DWORD +2C
+point_record,0x50,0x30,4,INT_MAX sentinel,write,0x41478390,high,POINT_CONSTRUCTION: DWORD +30
+point_record,0x50,0x34,4,binary32 -1,write,0x41478390,high,POINT_CONSTRUCTION: +34/+38/+3C
+point_record,0x50,0x38,4,binary32 -1,write,0x41478390,high,POINT_CONSTRUCTION: +34/+38/+3C
+point_record,0x50,0x3C,4,binary32 -1,write,0x41478390,high,POINT_CONSTRUCTION: +34/+38/+3C
+pending_shot_record,0xF1A0,0x00,0x20,"shot identity block (origin/aim point, target, command, creation tick)",read,0x414B8A10;0x414B5C80;0x414B4D50,high,FemboyLose ragebot_misses.h ShotKey copies shot[0..0x1F]; external host corroboration
+pending_shot_record,0xF1A0,0x24,4,additional shot key dword,read,0x414B8A10,medium,FemboyLose ShotKey copies shot+0x24
+pending_shot_record,0xF1A0,0x95,1,shot valid/direct flag,read,0x414C0A50;0x414BA1E0,medium,FemboyLose Prepare checks shot[0x95]
+pending_shot_record,0xF1A0,0xC4,4,trace integer argument,read,0x414BA1E0;0x414C0A50,medium,FemboyLose TraceArgumentsGuard reads shot+0xC4
+pending_shot_record,0xF1A0,0xC8,4,trace integer argument,read,0x414BA1E0;0x414C0A50,medium,FemboyLose TraceArgumentsGuard reads shot+0xC8
+pending_shot_record,0xF1A0,0xD0,0xF0C0,matrix/correction subrecord,read/write,0x414BA1E0;0x414B4D50;0x414C0590,high,RecordSize=0xF0C0 copied from shot+0xD0; FemboyLose and core stride 0xF1A0
+pending_shot_matrix_block,0xF0C0,0xC0,0x7800,original matrices,read/write,0x414BA8C9;0x414C225C;0x414C2655,high,"FemboyLose constants: OriginalMatrices=0xC0, MatrixBytes=0x7800; original core hook addresses corroborate"
+pending_shot_matrix_block,0xF0C0,0x78C0,0x7800,corrected matrices,read/write,0x414BA8C9;0x414C225C,high,FemboyLose constants: CorrectedMatrices=0x78C0
+anti_aim_drop_context,,0x2AC,4,current tick/time comparison,read,0x415A4C60;0x41365CF0,high,0x415A4C60 checks ctx+0x2AC == _DAT_424F4B18
+anti_aim_drop_context,,0x2B0,4,drop token,read/write,0x415A4C60;0x41365CF0,high,0x415A4C60 writes; 0x41365CF0 compares/clears
+anti_aim_drop_context,,0x2B4,1,drop flag byte,read/write,0x415A4C60;0x41365CF0,high,0x415A4C60 tests zero; 0x41365CF0 sets 1
+global_core_state,,0x16C,4,current tick/time candidate,read,0x415A4C60;0x4148C480;0x413999E0,medium,compare entry+0x84 in 0x4149F8D0/0x41496430/0x4149C740
+global_core_state,,0x174,4,state/interface value,read,0x415A4C60;0x4148C480;0x413999E0,low,used as argument in 0x413999E0 error/time path
+global_core_state,,0x4D2C,4,drop token source/current tick,read,0x415A4C60;0x4148C480;0x413999E0,high,0x415A4C60 writes cfg+0x2B0 = state+0x4D2C; 0x41365CF0 compares
+global_core_state,,0x4D30,4,adjacent timing/index state,read,0x415A4C60;0x4148C480;0x413999E0,medium,0x4148C480 history index correction reads it
+global_core_state,,0x4D34,4,state time base,read,0x415A4C60;0x4148C480;0x413999E0,medium,0x413999E0 compares param+4-1 vs state+0x4D34
+global_config_controller,,0x111C,4,pointer to config subobject (+0x2CC),read,0x4148E8E0;0x4149ED20;0x414F21D0;0x4149E790,medium,0x4148E8E0 reads *(cfg+0x111C)+0x2CC
+global_config_controller,,0x5D64,4,pointer to scale/settings subobject,read,0x4148E8E0;0x4149ED20;0x414F21D0;0x4149E790,medium,0x4149ED20 reads *(cfg+0x5D64)+0x2CC
+global_config_controller,,0xB48,4,pointer to object with +0x184 array,read,0x4148E8E0;0x4149ED20;0x414F21D0;0x4149E790,medium,0x414F21D0/0x414F2240
+global_config_controller,,0x1012C,4,config index,read,0x4148E8E0;0x4149ED20;0x414F21D0;0x4149E790,medium,0x4149E790 uses cfg+0x1012C
+global_config_controller,,0x10424,4,table entry/stride 0x5D8,read,0x4148E8E0;0x4149ED20;0x414F21D0;0x4149E790,medium,0x4149E790 reads cfg+0x10424 with 0x5D8 stride
+global_config_controller,,0xB8D,1,flag byte selector,read,0x4148E8E0;0x4149ED20;0x414F21D0;0x4149E790,medium,0x414F21D0/0x414F2240
+global_config_controller,,0xB8E,1,selector byte,read,0x4148E8E0;0x4149ED20;0x414F21D0;0x4149E790,medium,0x414F21D0/0x414F2240
+global_config_controller,,0xC7D,1,flag byte selector,read,0x4148E8E0;0x4149ED20;0x414F21D0;0x4149E790,medium,0x414F21D0/0x414F2240
+global_config_controller,,0xC7E,1,selector byte,read,0x4148E8E0;0x4149ED20;0x414F21D0;0x4149E790,medium,0x414F21D0/0x414F2240
+history_sample_row,0x18,whole,0x18,record layout/size only,layout,0x412A6C90,medium,two radial + four angle-derived values; exact field offsets not mapped
+event_queue_record,0x18,whole,0x18,record layout/size only,layout,0x414B5B00,medium,24-byte queue append; field offsets not mapped
+trace_result_record,0x18,whole,0x18,record layout/size only,layout,0x414FE0F0,medium,0x18-byte trace result append; field offsets not mapped
+history_container_record,0x38,whole,0x38,record layout/size only,layout,0x4134E3E0,medium,0x38 historical container resize/grow; field offsets not mapped
